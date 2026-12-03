@@ -12,6 +12,8 @@ Curadoria conferida em 3 de dezembro de 2026. Comece pelo edital do campus, moda
 | **IFMG**, *Decifrando a prova do IFMG* | Material institucional de apoio para conhecer a prova da instituição. [PDF](https://www.ifmg.edu.br/portal/processo-seletivo/arquivos/arquivos-complementares/decifrando-a-prova-do-ifmg_final.pdf) |
 | **MEC/Inep · Encceja**, *Livro do Estudante — Ensino Fundamental* | Quatro volumes para revisar a base escolar. [Português](https://download.inep.gov.br/educacao_basica/encceja/material_estudo/livro_estudante/lingua_portuguesa.pdf) · [Matemática](https://download.inep.gov.br/educacao_basica/encceja/material_estudo/livro_estudante/matematica_ens_fund.pdf) · [Ciências](https://download.inep.gov.br/educacao_basica/encceja/material_estudo/livro_estudante/ciencias_fund.pdf) · [História e Geografia](https://download.inep.gov.br/educacao_basica/encceja/material_estudo/livro_estudante/historia_e_geografia.pdf) |
 
+No acervo de [cursinhos populares](CURSINHOS-PRE-VESTIBULARES.md#usp-e-cursinhos-populares), o tomo Impulso Inicial da ACEPUSP complementa a base de Português e Matemática. O [PNLD dos anos finais](EDITAIS-E-MEC.md#livros-e-cadernos-do-mec-e-do-fnde) ajuda a consultar a progressão escolar.
+
 ## Editais, provas e gabaritos por instituto
 
 | Instituto | Onde consultar |

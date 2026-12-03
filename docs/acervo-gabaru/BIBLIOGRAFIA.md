@@ -2,6 +2,8 @@
 
 - [ENEM](referencias/ENEM.md) — apostilas por matéria, redação, matriz, provas e gabaritos.
 - [Institutos Federais](referencias/INSTITUTOS-FEDERAIS.md) — apostilas para o técnico integrado e acervos oficiais por instituto.
+- [Editais e acervos do MEC](referencias/EDITAIS-E-MEC.md) — ENEM, Encceja, Vestibulinho ETEC, MEC Livros e PNLD.
+- [Apostilas de cursinhos e pré-vestibulares](referencias/CURSINHOS-PRE-VESTIBULARES.md) — ACEPUSP, Cecierj, UFSC e outras coleções.
 
 O [catálogo](catalogo.csv) registra as referências locais por arquivo, inclusive os PDFs de terceiros e os itens a identificar. O [mapa de fontes da coleção](../../bibliografia-pdfs/MAPA-FONTES.json) relaciona referências aos capítulos da coleção IFs e ETEC.
 

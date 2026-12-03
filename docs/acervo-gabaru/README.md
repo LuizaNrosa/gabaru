@@ -2,6 +2,8 @@
 
 - [ENEM](referencias/ENEM.md) — apostilas por matéria, redação, matriz, provas e gabaritos.
 - [Institutos Federais](referencias/INSTITUTOS-FEDERAIS.md) — apostilas para o técnico integrado e acervos oficiais por instituto.
+- [Editais e acervos do MEC](referencias/EDITAIS-E-MEC.md) — ENEM, Encceja, Vestibulinho ETEC, MEC Livros e PNLD.
+- [Apostilas de cursinhos e pré-vestibulares](referencias/CURSINHOS-PRE-VESTIBULARES.md) — ACEPUSP, Cecierj, UFSC e outras coleções.
 
 Inventário da pasta de trabalho **ETEC - GABARU**, conferido em 3 de dezembro de 2026 contra a árvore e o manifesto da branch principal.
 

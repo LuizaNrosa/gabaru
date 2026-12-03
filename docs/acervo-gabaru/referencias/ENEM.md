@@ -37,6 +37,8 @@ Os quatro volumes são do **Livro do Estudante do Encceja**, Ensino Médio, publ
 
 [Catálogo dos livros do Encceja — Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja/materiais-de-estudo)
 
+Veja também os [editais do ENEM e os livros do MEC](EDITAIS-E-MEC.md#enem) e a [coleção de cursinhos pré-vestibulares](CURSINHOS-PRE-VESTIBULARES.md).
+
 ## Matriz, provas e gabaritos
 
 - **Inep. Matriz de Referência do ENEM.** Competências, habilidades e objetos de conhecimento das quatro áreas. [Matriz oficial em PDF](https://download.inep.gov.br/download/enem/matriz_referencia.pdf)

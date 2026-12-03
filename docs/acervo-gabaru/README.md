@@ -1,5 +1,8 @@
 # Acervo editorial Gabaru
 
+- [ENEM](referencias/ENEM.md) — apostilas por matéria, redação, matriz, provas e gabaritos.
+- [Institutos Federais](referencias/INSTITUTOS-FEDERAIS.md) — apostilas para o técnico integrado e acervos oficiais por instituto.
+
 Inventário da pasta de trabalho **ETEC - GABARU**, conferido em 3 de dezembro de 2026 contra a árvore e o manifesto da branch principal.
 
 - [Catálogo por arquivo](catalogo.csv) com área, formato, páginas de PDFs abertos, situação, vínculo com o GitHub e duplicatas locais.

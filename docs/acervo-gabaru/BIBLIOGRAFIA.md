@@ -1,5 +1,8 @@
 # Bibliografia editorial do acervo
 
+- [ENEM](referencias/ENEM.md) — apostilas por matéria, redação, matriz, provas e gabaritos.
+- [Institutos Federais](referencias/INSTITUTOS-FEDERAIS.md) — apostilas para o técnico integrado e acervos oficiais por instituto.
+
 O [catálogo](catalogo.csv) registra as referências locais por arquivo, inclusive os PDFs de terceiros e os itens a identificar. O [mapa de fontes da coleção](../../bibliografia-pdfs/MAPA-FONTES.json) relaciona referências aos capítulos da coleção IFs e ETEC.
 
 ## Ciências da Natureza

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 335" role="img" aria-labelledby="title desc">
+  <title id="title">Quatro forças atuam sobre o carrinho</title>
+  <desc id="desc">Normal e peso de 20 N apontam para cima e para baixo. Tração de 12 N e resistência de 4 N apontam para a direita e para a esquerda. O saldo é 8 N para a direita.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#242c24"/></marker>
+    <marker id="red" markerWidth="11" markerHeight="11" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#a7281b"/></marker>
+  </defs>
+  <style>text{font-family:Arial,sans-serif;fill:#202620;font-size:19px} .small{font-size:16px} .label{font-weight:bold} .muted{fill:#634e3a} .line{stroke:#242c24;stroke-width:2;fill:none} .guide{fill:none;stroke:#b6aa95;stroke-width:1.4;stroke-dasharray:4 5} .accent{stroke:#a7281b;stroke-width:4;fill:none} .track{stroke:#2f5948;stroke-width:4;fill:none}</style>
+  <rect x="1" y="1" width="798" height="333" rx="15" fill="#fbf8ef" stroke="#b6aa95"/>
+  <text x="43" y="32" class="label">Forças que o carrinho recebe</text>
+  <path d="M219 166H566" stroke="#bdac94" stroke-width="2"/>
+  <rect x="343" y="113" width="114" height="37" rx="6" fill="#ecdcc6" stroke="#242c24" stroke-width="2"/>
+  <circle cx="368" cy="154" r="9" fill="#242c24"/><circle cx="433" cy="154" r="9" fill="#242c24"/>
+  <path class="track" d="M400 130V53" marker-end="url(#arrow)"/><path class="track" d="M400 130V208" marker-end="url(#arrow)"/>
+  <path class="accent" d="M400 130H547" marker-end="url(#red)"/><path class="accent" d="M400 130H284" marker-end="url(#red)"/>
+  <text x="416" y="60">Normal: 20 N</text><text x="416" y="211">Peso: 20 N</text>
+  <text x="572" y="137">Tração: 12 N</text><text x="269" y="137" text-anchor="end">Resistência: 4 N</text>
+  <path class="guide" d="M43 234H759"/>
+  <text x="43" y="274" class="label">Resultante</text><text x="43" y="299" class="small">Soma das quatro forças</text>
+  <path class="accent" d="M400 281H547" marker-end="url(#red)"/>
+  <text x="572" y="287">8 N para a direita</text>
+  <text x="756" y="316" text-anchor="end" class="small muted">Setas fora de escala</text>
+</svg>

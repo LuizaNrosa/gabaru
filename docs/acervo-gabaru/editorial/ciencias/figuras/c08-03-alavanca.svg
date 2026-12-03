@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 335" role="img" aria-labelledby="title desc">
+  <title id="title">Equilíbrio em uma alavanca</title>
+  <desc id="desc">A carga empurra para baixo com 60 N a 20 cm à esquerda do apoio. O esforço de 20 N a 60 cm à direita equilibra a carga.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#242c24"/></marker>
+    <marker id="red" markerWidth="11" markerHeight="11" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#a7281b"/></marker>
+  </defs>
+  <style>text{font-family:Arial,sans-serif;fill:#202620;font-size:19px} .small{font-size:16px} .label{font-weight:bold} .muted{fill:#634e3a} .line{stroke:#242c24;stroke-width:2;fill:none} .guide{fill:none;stroke:#b6aa95;stroke-width:1.4;stroke-dasharray:4 5} .accent{stroke:#a7281b;stroke-width:4;fill:none} .track{stroke:#2f5948;stroke-width:4;fill:none}</style>
+  <rect x="1" y="1" width="798" height="333" rx="15" fill="#fbf8ef" stroke="#b6aa95"/>
+  <text x="43" y="33" class="label">Alavanca com o apoio no meio</text>
+  <rect x="110" y="147" width="605" height="22" rx="4" fill="#ecdcc6" stroke="#242c24" stroke-width="2"/>
+  <path d="M282 170L250 222H314Z" fill="#d0e2d7" stroke="#242c24" stroke-width="2"/>
+  <path class="accent" d="M158 81V145" marker-end="url(#red)"/><path class="accent" d="M654 81V145" marker-end="url(#red)"/>
+  <text x="158" y="71" text-anchor="middle">Carga: 60 N</text><text x="654" y="71" text-anchor="middle">Esforço: 20 N</text>
+  <text x="282" y="244" text-anchor="middle" class="label">Apoio</text>
+  <path class="guide" d="M158 170v112m124-35v35m372-112v112"/>
+  <path class="line" d="M158 269H282m0 0H654M158 263v12m124-12v12m372-12v12"/>
+  <text x="220" y="301" text-anchor="middle">20 cm</text><text x="468" y="301" text-anchor="middle">60 cm</text>
+</svg>

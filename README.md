@@ -74,3 +74,7 @@ gabaritos e listas oficiais pertencem às suas instituições e são sempre
 citados com a fonte.
 
 
+
+## Acervo editorial
+
+Consulte o [acervo Gabaru](docs/acervo-gabaru/README.md) para localizar a bibliografia, os materiais de produção e as pendências por arquivo.

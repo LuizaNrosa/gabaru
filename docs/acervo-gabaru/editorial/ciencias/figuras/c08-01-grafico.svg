@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 422" role="img" aria-labelledby="title desc">
+  <title id="title">Percurso e gráfico posição por tempo</title>
+  <desc id="desc">O carrinho parte da posição 2 m, atinge 14 m em 4 s e volta a 8 m em 6 s. O primeiro segmento do gráfico tem inclinação positiva e o segundo tem inclinação negativa.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#242c24"/></marker>
+    <marker id="red" markerWidth="11" markerHeight="11" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#a7281b"/></marker>
+  </defs>
+  <style>text{font-family:Arial,sans-serif;fill:#202620;font-size:19px} .small{font-size:16px} .label{font-weight:bold} .muted{fill:#634e3a} .line{stroke:#242c24;stroke-width:2;fill:none} .guide{fill:none;stroke:#b6aa95;stroke-width:1.4;stroke-dasharray:4 5} .accent{stroke:#a7281b;stroke-width:4;fill:none} .track{stroke:#2f5948;stroke-width:4;fill:none}</style>
+  <rect x="1" y="1" width="798" height="420" rx="15" fill="#fbf8ef" stroke="#b6aa95"/>
+  <text x="43" y="30" class="label">Percurso na pista</text>
+  <path class="line" d="M87 87H708" marker-end="url(#arrow)"/>
+  <path class="line" d="M152 80v14m215-14v14m215-14v14"/>
+  <text x="152" y="114" text-anchor="middle">2 m</text><text x="367" y="114" text-anchor="middle">8 m</text><text x="582" y="114" text-anchor="middle">14 m</text>
+  <path class="accent" d="M152 55H581" marker-end="url(#red)"/>
+  <text x="355" y="48" class="small">Ida: 12 m</text>
+  <path class="track" d="M580 133H368" marker-end="url(#arrow)"/>
+  <text x="475" y="155" text-anchor="middle" class="small">Volta: 6 m</text>
+  <path class="guide" d="M43 171H759"/>
+  <text x="43" y="203" class="label">Posição × tempo</text>
+  <text x="105" y="232" class="small">Posição (m)</text>
+  <path class="line" d="M219 367H709" marker-end="url(#arrow)"/><path class="line" d="M219 367V222" marker-end="url(#arrow)"/>
+  <path class="guide" d="M219 239H499V367M219 294H639V367M219 349H639"/>
+  <path class="accent" d="M219 349L499 239L639 294"/>
+  <g fill="#a7281b"><circle cx="219" cy="349" r="5"/><circle cx="499" cy="239" r="5"/><circle cx="639" cy="294" r="5"/></g>
+  <text x="200" y="245" text-anchor="end" class="small">14</text><text x="200" y="300" text-anchor="end" class="small">8</text><text x="200" y="355" text-anchor="end" class="small">2</text>
+  <text x="219" y="390" text-anchor="middle" class="small">0</text><text x="499" y="390" text-anchor="middle" class="small">4</text><text x="639" y="390" text-anchor="middle" class="small">6</text>
+  <text x="753" y="399" text-anchor="end" class="small">Tempo (s)</text>
+</svg>

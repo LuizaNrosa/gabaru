@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { TreinoApp } from "@/components/treino-app";
 import { metaPagina } from "@/lib/seo";
 
@@ -40,9 +41,9 @@ export default function Treino() {
         <p className="gb-notice mt-8">
           Este treino interativo precisa de JavaScript. Para estudar sem
           JavaScript, use o{" "}
-          <a href="/questoes" className="font-semibold underline">
+          <Link href="/questoes" prefetch={false} className="font-semibold underline">
             banco de questões em texto
-          </a>
+          </Link>
           , que traz enunciados, alternativas e resoluções lidas pela
           plataforma.
         </p>

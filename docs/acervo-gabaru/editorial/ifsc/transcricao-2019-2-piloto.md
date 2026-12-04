@@ -1,6 +1,6 @@
 # IFSC 2019/2 — piloto de transcrição
 
-**Situação:** rascunho editorial. As questões 01 a 10 de Matemática foram transcritas das páginas 3 a 12 e confrontadas com o gabarito oficial. A prova tem 20 questões. A revisão independente e a integração ao catálogo estão pendentes.
+**Situação:** rascunho editorial. As 20 questões foram preparadas em texto e confrontadas com o gabarito oficial. As questões de Português mantêm referências aos textos-base, e alguns comandos foram adaptados para remeter ao trecho no PDF. A revisão independente e a integração ao catálogo estão pendentes.
 
 - [Caderno oficial do IFSC](https://www.ifsc.edu.br/documents/177207/1101478/PROVA+2019.2+-+FINAL.pdf/659b526b-4f0a-4efe-b7e5-37e5d88fda5b), SHA-256 `2f431ae9c18df35ced22700cb9019d34c8425bb187fdcec68ddd1f1fb312c3bb`.
 - [Gabarito final do IFSC](https://www.ifsc.edu.br/documents/177207/1617992/GABARITO+FINAL++2019+2.pdf/a0a611b6-b547-4755-99ab-2560b34136e1), SHA-256 `c896ade1203a392b21597844e9adc29fb616b07b8031ad47307d5de0a714d954`.
@@ -162,3 +162,157 @@ Se a área do retângulo ABCD é 8 m², então a área do círculo é:
 - E. 10π m²
 
 **Gabarito oficial: A.** Com raio r, a área do retângulo é 2r × r = 2r². Portanto r² = 4 e a área do círculo é 4π m².
+
+## Português — referências dos textos-base
+
+- **Texto I**, página 13. “Mães presas apesar de proibição legal”, Human Rights Watch. O caderno indica [a publicação do El País Brasil](https://brasil.elpais.com/brasil/2019/05/12/politica/1557696833_169304.html). A questão 11 depende desse texto.
+- **Texto II**, páginas 16 e 17. “Gravidez na Adolescência”, Drauzio Varella, versão adaptada no caderno. As questões 13 a 16 usam a numeração de linhas do PDF oficial.
+- **Texto III**, páginas 20 e 21. “Cientistas também lutam contra as notícias falsas”, em versão adaptada no caderno. A fonte indicada é [Exame](https://exame.com/ciencia/cientistas-tambem-lutam-contra-as-noticias-falsas/). É a base das questões 17 a 20.
+
+Os artigos completos seguem vinculados à fonte. A integração acessível precisa conferir autorização para republicação e disponibilizar um caminho em texto equivalente para as questões dependentes.
+
+## Questão 11 — página 14
+
+Assinale a alternativa correta em relação ao texto I.
+
+- A. Todas as mulheres mencionadas no texto foram presas porque praticaram crimes violentos.
+- B. A nova lei assegura prisão domiciliar a todas as gestantes, mães de pessoas com deficiência e mães de crianças de até 12 anos, independentemente do crime cometido.
+- C. A maioria dos tribunais respeita as proteções legais destinadas às mães e mulheres grávidas.
+- D. De acordo com o direito internacional, a prisão preventiva deve ocorrer assim que houver risco de fuga da mãe.
+- E. Se uma mãe comete um atentado contra seus dependentes, ela pode perder o direito à prisão domiciliar.
+
+**Gabarito oficial: E.** A resposta interpreta o texto da prova de 2019. O texto prevê exceção para crimes contra dependentes e apresenta a prisão preventiva como último recurso.
+
+## Questão 12 — página 15
+
+Observe o meme e assinale a alternativa correta.
+
+**Descrição da imagem:** numa sala de cinema, a pessoa do centro está sozinha, abraçada a um objeto amarelo, enquanto os pares ao lado se beijam. O meme pergunta “Como tá a vida amorosa?” e a resposta diz “Tá boa, tia! Sqn”, seguida de um rosto chorando.
+
+- A. Se a expressão Sqn (só que não) fosse apagada da frase, o meme perderia a ironia.
+- B. A interjeição Sqn (só que não) assinala uma quebra de expectativa em relação a tudo que foi dito anteriormente.
+- C. O humor do meme depende exclusivamente da expressão Sqn (só que não).
+- D. O meme acima utiliza a norma padrão da Língua Portuguesa.
+- E. Se o trecho “Tá boa, tia! Sqn (só que não)” fosse trocado por “Não tá boa, tia!”, o meme, ainda assim, teria o mesmo efeito.
+
+**Gabarito oficial: B.** A sigla desfaz a resposta otimista. A imagem e o emoji reforçam a quebra da expectativa.
+
+## Questão 13 — página 17
+
+Assinale a alternativa correta de acordo com o texto II.
+
+- A. A idade da primeira menstruação diminuiu muito devido ao desenvolvimento científico e tecnológico.
+- B. A idade da primeira menstruação das moças de hoje é maior do que era no início do século XX.
+- C. A idade da primeira menstruação diminuiu muito nos últimos anos.
+- D. A partir da década de 90 houve diminuição na taxa de gravidez na adolescência no Brasil.
+- E. A gravidez na adolescência é um problema exclusivo das regiões mais pobres do Brasil.
+
+**Gabarito oficial: C.** A alternativa apresenta o sentido da comparação feita no início do texto entre o início do século XX e a época descrita.
+
+## Questão 14 — página 18
+
+Leia as afirmações em relação ao texto II.
+
+1. Hoje em dia alguns casais planejam com cuidado o número de filhos.
+2. No início do século XX, as mulheres tinham mais filhos do que têm hoje.
+3. Na atualidade, algumas mulheres optam por ter filhos mais tarde.
+4. O problema da gravidez na adolescência agravou-se com o início precoce da idade fértil das mulheres.
+
+Assinale a alternativa correta.
+
+- A. Apenas as afirmações I e II estão corretas.
+- B. Apenas as afirmações I, II e III estão corretas.
+- C. Apenas a afirmação III está correta.
+- D. Apenas a afirmação IV está correta.
+- E. Todas as afirmações são verdadeiras.
+
+**Gabarito oficial: E.** As quatro afirmações correspondem às comparações e aos argumentos apresentados no texto-base.
+
+## Questão 15 — página 18
+
+Assinale V (verdadeiro) ou F (falso) de acordo com o texto II.
+
+1. A taxa de gravidez na adolescência é mais alta nas regiões mais pobres do país.
+2. O índice de gravidez na adolescência é mais baixo nas regiões mais pobres do país.
+3. Nas regiões Sul e Sudeste, a taxa de gravidez na adolescência é de 10%.
+4. O número de adolescentes grávidas nas regiões Sul e Sudeste é muito baixo.
+
+- A. V – F – F – F
+- B. V – V – F – F
+- C. F – V – V – V
+- D. F – V – F – V
+- E. V – V – V – F
+
+**Gabarito oficial: A.** O texto descreve maior incidência nas regiões mais pobres e não sustenta as demais afirmações.
+
+## Questão 16 — página 19
+
+Assinale V (verdadeiro) ou F (falso) de acordo com o texto II. A referência às linhas segue o caderno original.
+
+1. Nas linhas 1 a 2, os termos destacados “a” e “o” são artigos.
+2. Nas linhas 3 a 4, os números destacados “1900”, “17”, “11” e “12” são numerais ordinais.
+3. Nas linhas 12 a 14, “consome” e “planejam” são verbos no presente do indicativo.
+4. Nas linhas 15 a 16, “mulheres” e “tendência” são substantivos.
+5. Nas mesmas linhas, “brasileiras” e “internacional” são adjetivos.
+
+- A. F – F – F – V – F
+- B. V – V – V – F – V
+- C. F – F – V – V – V
+- D. V – F – V – V – V
+- E. V – V – V – V – V
+
+**Gabarito oficial: anulada.** Nenhuma alternativa é atribuída como resposta oficial.
+
+## Questão 17 — página 21
+
+Assinale a alternativa correta de acordo com o texto III.
+
+- A. A ideia principal do texto é mostrar que as notícias falsas não se propagam pela internet.
+- B. Segundo as ideias presentes no texto, é possível depreender que, por trás de notícias falsas sobre o clima, há interesses comerciais.
+- C. O texto nos permite inferir que as teorias conspiratórias não são aceitas por grande parte do público.
+- D. O texto compara as notícias falsas na área da Ciência com as fake news em geral, atribuindo maior importância a esta última.
+- E. O texto apresenta pontos de vista contraditórios sobre o impacto das notícias falsas na Ciência.
+
+**Gabarito oficial: B.** O texto inclui interesses econômicos entre as motivações dos propagadores de notícias falsas.
+
+## Questão 18 — página 21
+
+No excerto sobre a dificuldade de separar informação verificável e opinião em temas científicos, a palavra em destaque é “Discernir”. Assinale a substituição que preserva o sentido.
+
+- A. Decidir
+- B. Optar
+- C. Divergir
+- D. Distinguir
+- E. Situar-se
+
+**Gabarito oficial: D.** No contexto, discernir significa distinguir uma informação verificável de uma opinião.
+
+## Questão 19 — página 22
+
+Leia o excerto da questão no caderno oficial, que começa com “Paralelamente”. Assinale V (verdadeiro) ou F (falso).
+
+1. “anglo-saxã” tem papel de substantivo na frase.
+2. “esbarrar” é um verbo transitivo direto.
+3. O verbo “continham” concorda com “informações falsas” e por isso está no plural.
+4. “Paralelamente” pertence à classe dos advérbios.
+5. “embora” pertence à classe das conjunções.
+
+- A. F – F – F – V – V
+- B. V – F – F – V – V
+- C. F – F – V – V – V
+- D. F – V – F – V – F
+- E. V – V – F – V – V
+
+**Gabarito oficial: A.** “Anglo-saxã” caracteriza “imprensa”. No trecho, “esbarra” rege “em”. “Continham” concorda com “artigos”, seu sujeito. “Paralelamente” é advérbio, e “embora” é conjunção.
+
+## Questão 20 — página 22
+
+Leia o excerto da questão no caderno oficial, que começa com “O método mais eficaz”, e assinale a alternativa correta sobre acentuação.
+
+- A. O sinal gráfico usado em “versão” tem como função indicar a pronúncia fechada da vogal a.
+- B. O acento gráfico utilizado em “incoerências” serve para marcar a pronúncia aberta da vogal.
+- C. O acento gráfico utilizado em “método” tem como função marcar a sílaba tônica da palavra.
+- D. O acento gráfico em “máximo” se justifica pela regra das paroxítonas terminadas em a(s).
+- E. A palavra “sobre” deveria receber acento circunflexo no trecho.
+
+**Gabarito oficial: C.** “Método” é proparoxítona. O acento marca a sílaba tônica “mé”.

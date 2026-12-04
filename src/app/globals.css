@@ -1116,7 +1116,7 @@ button,select,.gb-button,.v2-button,summary { min-block-size:44px; }
 button { min-inline-size:44px; }
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid var(--color-ink); outline-offset:4px; }
 .gb-container { max-inline-size:1280px; }
-.v2-statement,.v2-text-base,.v2-resolution { max-inline-size:68ch; }
+.v2-statement,.v2-text-base,.v2-resolution { max-inline-size:min(100%, 68ch); }
 .v2-options label { min-block-size:44px; padding-block:12px; }
 .v2-clock,.v2-numbers,.gb-dashboard td { font-variant-numeric:tabular-nums; }
 .gb-reader-layout { display:grid; grid-template-columns:minmax(12rem,18rem) minmax(0,1fr); gap:48px; margin-block-start:32px; align-items:start; }

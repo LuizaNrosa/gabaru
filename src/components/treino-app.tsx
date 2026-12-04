@@ -58,7 +58,8 @@ export function TreinoApp() {
   const [respondidas, setRespondidas] = useState(0);
   // Gestão de foco: ao trocar de fase ou de questão, o botão que tinha o
   // foco sai do DOM e o foco se perderia no corpo da página. Levamos o
-  // foco ao título da nova vista (h1 de cada fase), sem roubar o foco na
+  // foco ao título da nova vista (h1 estático do servidor na fase de
+  // escolha; h2 da vista atual nas demais), sem roubar o foco na
   // montagem inicial.
   const tituloRef = useRef<HTMLHeadingElement>(null);
   const montou = useRef(false);
@@ -67,7 +68,10 @@ export function TreinoApp() {
       montou.current = true;
       return;
     }
-    tituloRef.current?.focus();
+    const titulo =
+      tituloRef.current ??
+      document.getElementById("treino-titulo");
+    titulo?.focus();
   }, [fase, posicao, erro]);
 
   useEffect(() => {
@@ -146,9 +150,9 @@ export function TreinoApp() {
   if (erro) {
     return (
       <div className="rounded-2xl border border-n2 bg-white/70 p-8">
-        <h1 ref={tituloRef} tabIndex={-1} className="text-2xl font-bold">
+        <h2 ref={tituloRef} tabIndex={-1} className="text-2xl font-bold">
           Não foi possível carregar o treino.
-        </h1>
+        </h2>
         <p className="mt-3 text-n5">
           Não foi possível carregar as questões ou não há itens para esses
           filtros.
@@ -177,17 +181,6 @@ export function TreinoApp() {
   if (fase === "escolha") {
     return (
       <div>
-        <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-n4">
-          Treino grátis
-        </p>
-        <h1 className="mt-3 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-          Treino do dia
-        </h1>
-        <p className="mt-4 text-lg text-n5">
-          Escolha quantas questões quer fazer hoje e a disciplina. Sem cadastro
-          para começar.
-        </p>
-
         <div className="mt-10 rounded-2xl border border-n2 bg-white/70 p-6 sm:p-8">
           <fieldset>
             <legend className="font-semibold">Quantas questões hoje?</legend>
@@ -218,7 +211,7 @@ export function TreinoApp() {
               id="disciplina"
               value={disciplina}
               onChange={(e) => setDisciplina(e.target.value)}
-              className="mt-3 min-h-14 w-full rounded-xl border-2 border-n2 bg-paper px-4 text-lg focus:border-ink"
+              className="mt-3 min-h-14 w-full rounded-xl border-2 border-n4 bg-paper px-4 text-lg focus:border-ink"
             >
               <option value="todas">Todas as disciplinas</option>
               {disciplinas.map((d) => (
@@ -241,7 +234,7 @@ export function TreinoApp() {
               id="ano"
               value={ano}
               onChange={(e) => setAno(e.target.value)}
-              className="mt-3 min-h-14 w-full rounded-xl border-2 border-n2 bg-paper px-4"
+              className="mt-3 min-h-14 w-full rounded-xl border-2 border-n4 bg-paper px-4"
             >
               <option value="">Todos os anos</option>
               {catalog?.years.map((y) => (
@@ -268,6 +261,14 @@ export function TreinoApp() {
           gabaritos oficiais. Por enquanto, você seleciona respostas e conclui a
           sessão, sem correção ou explicações.
         </p>
+        <p className="mt-4 text-sm text-n4">
+          As questões deste treino são as imagens oficiais dos cadernos do
+          ENEM. Se você usa leitor de tela ou prefere texto, treine no{" "}
+          <Link href="/questoes" className="font-semibold underline">
+            banco de questões em texto
+          </Link>
+          , com enunciados, alternativas e resoluções lidas pela plataforma.
+        </p>
       </div>
     );
   }
@@ -278,13 +279,13 @@ export function TreinoApp() {
         <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-n4">
           Treino concluído
         </p>
-        <h1
+        <h2
           ref={tituloRef}
           tabIndex={-1}
           className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl"
         >
           Você fez {respondidas} questões.
-        </h1>
+        </h2>
         <p className="mx-auto mt-4 max-w-md text-lg text-n5">
           Sua sessão foi concluída. O histórico e o plano individual ainda estão
           em desenvolvimento; as respostas desta sessão não são salvas.
@@ -320,13 +321,13 @@ export function TreinoApp() {
   return (
     <div>
       <div className="flex items-center justify-between gap-4">
-        <h1
+        <h2
           ref={tituloRef}
           tabIndex={-1}
           className="font-mono text-sm font-bold text-n5"
         >
           Questão {posicao + 1} de {fila.length}
-        </h1>
+        </h2>
         <button
           type="button"
           onClick={() => setFase("escolha")}
@@ -369,7 +370,7 @@ export function TreinoApp() {
             src={q.img}
             width={q.w}
             height={q.h}
-            alt={`Questão ${q.numero} do ENEM ${q.ano}`}
+            alt={`Imagem oficial da questão ${q.numero} do ENEM ${q.ano}, disciplina de ${NOMES[q.disciplina] ?? q.disciplina}: ${q.tema}. O enunciado e as alternativas estão na imagem; consulte o banco de questões se preferir treinar em texto.`}
             className="mx-auto h-auto max-w-full"
           />
         </div>

@@ -150,6 +150,7 @@ export default function NotaDeCorteIfsc() {
         </p>
         <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="nci-edicoes">
           <table className="w-full min-w-[760px] border-collapse bg-[#fffdf7] text-left text-sm">
+            <caption className="sr-only">Demanda e notas de corte do IFSC por edição</caption>
             <thead>
               <tr className="border-b-2 border-ink font-mono text-[11px] uppercase tracking-wider">
                 <th scope="col" className="p-4">Edição</th>

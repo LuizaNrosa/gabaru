@@ -1,3 +1,116 @@
-'use client';
-import {useRef,useState} from 'react';import {useAuth} from '@/context/auth-context';import type {BillingPlan,CheckoutResult} from '@/lib/billing/types';
-export function BillingCheckout({prices}:{prices:Partial<Record<BillingPlan,number>>}){const {user}=useAuth(),[plan,setPlan]=useState<BillingPlan>('pix-30'),[result,setResult]=useState<CheckoutResult|null>(null),[error,setError]=useState(''),[pending,setPending]=useState(false),id=useRef('');const labels:Record<BillingPlan,string>={'pix-30':'Pix: 30 dias','pix-90':'Pix: 90 dias','pix-365':'Pix: 365 dias','cartao-mensal':'Cartão: mensal','cartao-anual':'Cartão: anual'};async function buy(){if(!user){setError('Entre na sua conta para pagar.');return;}setPending(true);setError('');id.current||=crypto.randomUUID();try{const r=await fetch('/api/billing/checkout',{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${await user.getIdToken()}`},body:JSON.stringify({plan,requestId:id.current})});const data=await r.json();if(!r.ok)throw Error(data.error);setResult(data);}catch(e){setError(e instanceof Error?e.message:'Não foi possível iniciar o pagamento.');}finally{setPending(false);}}return <section className="gb-content-card" aria-labelledby="checkout-title"><h2 id="checkout-title">Escolha como acessar</h2><p>Pix é pré-pago, sem renovação automática. A assinatura no cartão renova até você cancelar.</p><label>Forma e período<select value={plan} onChange={e=>{setPlan(e.target.value as BillingPlan);id.current='';setResult(null);}}>{Object.entries(labels).map(([value,label])=><option value={value} key={value} disabled={!prices[value as BillingPlan]}>{label}{prices[value as BillingPlan]?` — ${(prices[value as BillingPlan]!/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}`:' — indisponível'}</option>)}</select></label><button type="button" className="gb-button" disabled={pending||!prices[plan]} onClick={buy}>{pending?'Preparando pagamento…':plan.startsWith('pix-')?'Gerar Pix':'Iniciar assinatura no cartão'}</button>{result?.kind==='pix'&&<div><p>Seu acesso será liberado após a confirmação do pagamento.</p>{result.qrCodeBase64&&<> {/* eslint-disable-next-line @next/next/no-img-element */}<img width={256} height={256} src={`data:image/png;base64,${result.qrCodeBase64}`} alt="QR Code Pix. O código Copia e Cola está no campo abaixo."/></>}<label>Pix Copia e Cola<textarea readOnly value={result.qrCode??''}/></label><button type="button" onClick={()=>navigator.clipboard.writeText(result.qrCode??'').catch(()=>setError('Selecione e copie o código no campo acima.'))}>Copiar código Pix</button></div>}{result?.checkoutUrl&&<a href={result.checkoutUrl} rel="noopener noreferrer">Autorizar assinatura no Mercado Pago</a>}{error&&<p role="alert">{error}</p>}</section>;}
+"use client";
+
+import { useRef, useState } from "react";
+import { useAuth } from "@/context/auth-context";
+import type { BillingPlan, CheckoutResult } from "@/lib/billing/types";
+
+const labels: Record<BillingPlan, string> = {
+  "pix-30": "Pix: 30 dias",
+  "pix-90": "Pix: 90 dias",
+  "pix-365": "Pix: 365 dias",
+  "cartao-mensal": "Cartão: mensal",
+  "cartao-anual": "Cartão: anual",
+};
+
+export function BillingCheckout({ prices }: { prices: Partial<Record<BillingPlan, number>> }) {
+  const { user } = useAuth();
+  const [plan, setPlan] = useState<BillingPlan>("pix-30");
+  const [result, setResult] = useState<CheckoutResult | null>(null);
+  const [error, setError] = useState("");
+  const [pending, setPending] = useState(false);
+  const [copyStatus, setCopyStatus] = useState("");
+  const id = useRef("");
+
+  function changePlan(nextPlan: BillingPlan) {
+    setPlan(nextPlan);
+    id.current = "";
+    setResult(null);
+    setError("");
+    setCopyStatus("");
+  }
+
+  async function buy() {
+    if (!user) {
+      setError("Entre na sua conta para pagar.");
+      return;
+    }
+
+    setPending(true);
+    setError("");
+    setCopyStatus("");
+    id.current ||= crypto.randomUUID();
+    try {
+      const response = await fetch("/api/billing/checkout", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${await user.getIdToken()}`,
+        },
+        body: JSON.stringify({ plan, requestId: id.current }),
+      });
+      const data = await response.json();
+      if (!response.ok) throw Error(data.error);
+      setResult(data);
+    } catch (error) {
+      setError(error instanceof Error ? error.message : "Não foi possível iniciar o pagamento.");
+    } finally {
+      setPending(false);
+    }
+  }
+
+  async function copyPix(code: string) {
+    setCopyStatus("");
+    try {
+      await navigator.clipboard.writeText(code);
+      setCopyStatus("Código copiado para a área de transferência.");
+    } catch {
+      setCopyStatus("Não foi possível copiar automaticamente. Selecione e copie o código no campo acima.");
+    }
+  }
+
+  return (
+    <section className="gb-content-card" aria-labelledby="checkout-title">
+      <h2 id="checkout-title">Escolha como acessar</h2>
+      <p>Pix é pré-pago, sem renovação automática. A assinatura no cartão renova até você cancelar.</p>
+      <label>
+        Forma e período
+        <select value={plan} disabled={pending} onChange={event => changePlan(event.target.value as BillingPlan)}>
+          {Object.entries(labels).map(([value, label]) => {
+            const price = prices[value as BillingPlan];
+            return (
+              <option value={value} key={value} disabled={!price}>
+                {label}{price ? ` — ${(price / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}` : " — indisponível"}
+              </option>
+            );
+          })}
+        </select>
+      </label>
+      <button type="button" className="gb-button" disabled={pending || !prices[plan]} onClick={buy}>
+        {pending ? "Preparando pagamento…" : plan.startsWith("pix-") ? "Gerar Pix" : "Iniciar assinatura no cartão"}
+      </button>
+      {result?.kind === "pix" && (
+        <div>
+          <p>Seu acesso será liberado após a confirmação do pagamento.</p>
+          {result.qrCodeBase64 && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              width={256}
+              height={256}
+              src={`data:image/png;base64,${result.qrCodeBase64}`}
+              alt="QR Code Pix. O código Copia e Cola está no campo abaixo."
+            />
+          )}
+          <label>Pix Copia e Cola<textarea readOnly value={result.qrCode ?? ""} /></label>
+          <button type="button" disabled={!result.qrCode} onClick={() => copyPix(result.qrCode ?? "")}>
+            Copiar código Pix
+          </button>
+          <p role="status" className="text-sm mt-2">{copyStatus}</p>
+        </div>
+      )}
+      {result?.checkoutUrl && (
+        <a href={result.checkoutUrl} rel="noopener noreferrer">Autorizar assinatura no Mercado Pago</a>
+      )}
+      {error && <p role="alert">{error}</p>}
+    </section>
+  );
+}

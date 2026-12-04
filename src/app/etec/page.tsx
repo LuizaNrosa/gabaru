@@ -18,6 +18,7 @@ export default function EtecPage() {
         <div className="gb-actions">
           <Link href="/provas/etec" className="gb-button">Consultar o catálogo de provas</Link>
           <Link href="/nota-de-corte/etec" className="gb-text-link">Consultar nota de corte e demanda</Link>
+          <Link href="/quanto-custa-cursinho-etec" className="gb-text-link">Comparar custos de cursinhos</Link>
         </div>
         <p className="gb-footnote">{exams.length} cadernos no catálogo do Gabaru.</p>
       </PageHero>

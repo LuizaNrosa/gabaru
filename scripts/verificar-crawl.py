@@ -26,10 +26,12 @@ def verify_sitemaps():
     parts = [entry.text for entry in root.findall("s:sitemap/s:loc", NS)]
     assert len(parts) == len(set(parts)), "Partes duplicadas no índice"
 
+    editorial_dates = json.loads(Path("src/data/editorial/atualizacoes-publicas.json").read_text(encoding="utf-8"))
     seen = set()
+    dated = 0
     expected_parts = set()
     for family, records in manifest["families"].items():
-        expected = {ORIGIN + record["loc"]: record["lastmod"] for record in records}
+        expected = {ORIGIN + record["loc"]: editorial_dates.get(record["loc"]) for record in records}
         actual = {}
         for offset in range(0, len(records), 2000):
             index = offset // 2000
@@ -47,14 +49,15 @@ def verify_sitemaps():
                 lastmod = entry.findtext("s:lastmod", namespaces=NS)
                 assert url and url.startswith(ORIGIN + "/") and "?" not in url, url
                 assert url not in seen, f"URL duplicada: {url}"
-                assert lastmod, f"Sem lastmod: {url}"
-                datetime.fromisoformat(lastmod.replace("Z", "+00:00"))
+                if lastmod is not None:
+                    datetime.fromisoformat(lastmod.replace("Z", "+00:00"))
+                    dated += 1
                 seen.add(url)
                 actual[url] = lastmod
         assert actual == expected, f"URLs ou datas divergentes na família {family}"
         print(f"{family}: {len(actual)} URLs canônicas")
     assert set(parts) == expected_parts, "Índice aponta para partes inesperadas ou omite partes"
-    print(f"Sitemap: {len(parts)} partes e {len(seen)} URLs únicas")
+    print(f"Sitemap: {len(parts)} partes e {len(seen)} URLs únicas, {dated} com data editorial")
 
 
 def verify_robots_and_llms():

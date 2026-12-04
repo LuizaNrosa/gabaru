@@ -10,6 +10,10 @@ Linha de base de 4 de dezembro de 2026. Os testes cobrem o domínio público e d
 - Acessibilidade. O [axe-core](https://github.com/dequelabs/axe-core) rodou em 26 rotas, com larguras de 320 e 1.440 pixels. O teste de teclado segue a [técnica G1 do W3C](https://github.com/w3c/wcag/blob/2766fae25fc8/techniques/general/G1.html). Sete rotas usam agora um alvo de foco explícito para o atalho de pular navegação, com regressão Playwright sem JavaScript. A [coleção Web Accessibility](https://github.com/collections/web-accessibility) e [Accessibility-Master](https://github.com/Laura-A11y/Accessibility-Master) orientam a escolha de ferramentas para os próximos fluxos.
 - Links. O [Linkinator](https://github.com/JustinBeckwith/linkinator) conferiu 692 referências internas e 11 externas com sucesso, incluindo fragmentos na amostra. Cinco verificações de URLs do Centro Paula Souza terminaram sem status HTTP e exigem nova tentativa por outra origem. O rodapé dá acesso direto ao Vestibulinho ETEC e ao guia gratuito.
 
+## Datas no sitemap
+
+A exportação inicial tinha 3.393 URLs com a mesma data do último deploy. O XML agora usa `src/data/editorial/atualizacoes-publicas.json` apenas onde a data da alteração foi conferida no Git. A publicação de 4/12 vem dos PRs #155 e #156. As demais URLs continuam no sitemap, com o campo de data omitido. Registre novas datas nesta lista quando mudar conteúdo que importa para busca.
+
 ## Repetição da auditoria
 
 1. Gere o build, inicie o servidor e execute `npm run validar:crawl` com `VERIFY_BASE_URL` apontando para ele. O teste compara o índice e as seis partes com o manifesto, confere acesso a rotas públicas por agentes de busca e valida os links Markdown do `llms.txt`.

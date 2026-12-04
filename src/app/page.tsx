@@ -28,19 +28,21 @@ export default function Home() {
           <p className="gb-footnote">Grátis para começar, sem cadastro.</p>
         </div>
         <div className="gb-hero-board">
-          <div className="gb-hero-choice" aria-label="Escolha seu objetivo">
+          {/* section nomeada por título (1.3.1): aria-label em div é ignorado
+              por leitores de tela; a região precisa de um papel semântico. */}
+          <section className="gb-hero-choice" aria-labelledby="gb-titulo-escolha">
             <div className="gb-hero-choice-heading">
               <p className="gb-eyebrow">ESCOLHA SEU CAMINHO</p>
               <Simbolo />
             </div>
-            <h2>Qual é a sua próxima prova?</h2>
+            <h2 id="gb-titulo-escolha">Qual é a sua próxima prova?</h2>
             <div className="gb-choice-list">
               {caminhos.map((item) => <Link key={item.href} href={item.href} className="gb-choice">
                 <span><strong>{item.titulo}</strong><small>{item.texto}</small></span>
                 <span className="gb-choice-arrow" aria-hidden="true"><ArrowRight size={20} strokeWidth={2.25} /></span>
               </Link>)}
             </div>
-          </div>
+          </section>
         </div>
       </section>
       <section className="gb-home-proof" aria-label="O que você encontra no Gabaru">

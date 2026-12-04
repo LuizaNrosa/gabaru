@@ -50,6 +50,9 @@ export function FolhaDeRespostas({
   const [questaoAtual, setQuestaoAtual] = useState(1);
   const [finalizado, setFinalizado] = useState(false);
   const [carregado, setCarregado] = useState(false);
+  // 4.1.3 (mensagens de status): o resultado da cópia é anunciado por
+  // região de status, não apenas pela mudança silenciosa do botão.
+  const [copiado, setCopiado] = useState<"ok" | "falha" | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -136,7 +139,7 @@ export function FolhaDeRespostas({
       <label className="mt-5 flex flex-wrap items-center gap-3 text-sm font-semibold">
         Número de questões
         <select disabled={automatico}
-          className="min-h-12 rounded border border-n2 bg-white px-3"
+          className="min-h-12 rounded border border-n4 bg-white px-3"
           value={total}
           onChange={(e) => setTotal(Number(e.currentTarget.value))}
         >
@@ -155,7 +158,7 @@ export function FolhaDeRespostas({
       {invalidas.length > 0 && <p className="gb-notice mt-3" role="alert">Revise as marcações fora das alternativas desta prova: {invalidas.join(", ")}. Selecione uma alternativa válida antes de corrigir.</p>}
       {compacto && <p className="mt-3 text-sm text-n5">Selecione o mesmo número da questão que está lendo no caderno.</p>}
       {compacto && <label className="mt-4 flex items-center gap-3 font-semibold">Questão
-        <select className="min-h-12 rounded border border-n2 bg-white px-3" value={questaoAtual} onChange={e => setQuestaoAtual(Number(e.currentTarget.value))}>
+        <select className="min-h-12 rounded border border-n4 bg-white px-3" value={questaoAtual} onChange={e => setQuestaoAtual(Number(e.currentTarget.value))}>
           {Array.from({length: total}, (_,i) => <option value={i+1} key={i+1}>{i+1}{anulada(i+1) ? " · anulada" : respostas[i+1] ? " · respondida" : ""}</option>)}
         </select> de {total}</label>}
       {compacto && anulada(questaoAtual) && <div className="gb-notice mt-3 flex flex-wrap items-center gap-3" role="status"><span className="gb-stamp gb-stamp-sm">Questão anulada</span><span>No gabarito oficial; não entra nos acertos, erros ou questões em branco.</span></div>}
@@ -226,16 +229,27 @@ export function FolhaDeRespostas({
           <button
             type="button"
             className="min-h-12 rounded bg-ink px-4 font-semibold text-white"
-            onClick={() => {
-              void navigator.clipboard?.writeText(
-                `Minhas respostas — ${titulo}: ${lista}`,
-              );
+            onClick={async () => {
+              setCopiado(null);
+              try {
+                await navigator.clipboard.writeText(`Minhas respostas — ${titulo}: ${lista}`);
+                setCopiado("ok");
+              } catch {
+                setCopiado("falha");
+              }
             }}
           >
             Copiar respostas
           </button>
         )}
       </div>
+      <p role="status" aria-live="polite" className="mt-3 text-sm">
+        {copiado === "ok"
+          ? "Respostas copiadas para a área de transferência."
+          : copiado === "falha"
+            ? "Não foi possível copiar automaticamente. Anote suas marcações ou use o botão com o navegador aberto na área visível."
+            : ""}
+      </p>
     </section>
   );
 }

@@ -152,6 +152,7 @@ export default function NotaDeCorteColuni() {
         </p>
         <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="ncc-serie">
           <table className="w-full min-w-[640px] border-collapse bg-[#fffdf7] text-left text-sm">
+            <caption className="sr-only">Ampla concorrência, 2022 a 2026: edição, inscritos, demanda oficial, corte derivado de 1.ª chamada e piso das chamadas</caption>
             <thead>
               <tr className="border-b-2 border-ink font-mono text-[11px] uppercase tracking-wider">
                 <th scope="col" className="p-4">Edição</th>
@@ -221,6 +222,7 @@ export default function NotaDeCorteColuni() {
         </p>
         <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="ncc-historico">
           <table className="w-full min-w-[720px] border-collapse bg-[#fffdf7] text-left text-sm">
+            <caption className="sr-only">Histórico até 2021: edição, escala ou bônus, demanda oficial, corte derivado geral de 1.ª chamada, piso das chamadas e fronteira de espera</caption>
             <thead>
               <tr className="border-b-2 border-ink font-mono text-[11px] uppercase tracking-wider">
                 <th scope="col" className="p-4">Edição</th>

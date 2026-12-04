@@ -7,7 +7,7 @@ Referência de planejamento: pacote Gabaru v6.2, comparativo de cursinhos e esta
 | Etapa | Entrega e situação | Critério de conclusão |
 | --- | --- | --- |
 | 0 · Acessibilidade | PR #149 mesclado. Treino com título e alternativa sem JavaScript, contraste de controles, alertas, feedback de cópia e melhorias nas tabelas e leitores. | A amostra de 12 rotas passou na auditoria SSR. O axe passou nas 36 combinações locais. Login e Pix foram testados com serviços simulados. Falta a conferência manual com leitor de tela e a medição pós-deploy. |
-| 1 · Fundação técnica | Lotes 1 a 7 mesclados. Rota ETEC, cabeçalhos de APIs e PDFs auxiliares, robots, tokens, rotina GSC e correções do acervo no Windows. O piloto de transcrição avançou para 3 de 20 questões do IFSC 2019/2. | Publicar transcrições com proveniência, revisão independente, conferência do gabarito e compatibilidade com o catálogo. Espelho GitLab e caixa do domínio exigem acesso externo. |
+| 1 · Fundação técnica | Lotes 1 a 7 mesclados. Rota ETEC, cabeçalhos de APIs e PDFs auxiliares, robots, tokens, rotina GSC e correções do acervo no Windows. As 20 questões do IFSC 2019/2 estão em rascunho, com gabarito conferido e textos-base referenciados. As questões 06 e 16 permanecem anuladas. | Publicar transcrições com proveniência, revisão independente, conferência do gabarito e compatibilidade com o catálogo. Espelho GitLab e caixa do domínio exigem acesso externo. |
 | 2 · Descoberta ETEC | PR #150 mesclado com comparativo de preços, guias de Campinas e São José dos Campos, favicon Carimbo e ajuste para distinguir zero de campo vazio na calculadora existente. | A página compara valores publicados e data da consulta. Os guias apontam para o CPS e o edital, sem projetar vagas ou notas. Rever os preços semanalmente quando o comparativo estiver publicado. |
 | 3 · Livro e aprendizagem | O pacote fornece dois rascunhos de capítulos e um roteiro de 12. A apostila já existente é a referência de estrutura, acesso e slugs. O piloto IFSC é material de treino em preparação. | Mapear sobreposição, revisar exemplos e incidência, conferir os links de questões, formar cada capítulo com objetivo, teoria, exemplo, checklist e uma ação seguinte. Reservar o capítulo 7 na S8. Manter a publicação condicionada à revisão editorial. |
 | 4 · Verificação de fontes | O piloto IFSC registra hash, edição, páginas, letras oficiais e resoluções editoriais. O código do Motor Bibliografia permanece em avaliação. | Validar o contrato e executar lote fechado com fonte oficial por questão. Registrar divergências ou resultados inconclusivos. Um selo público exige fonte localizada, citação conferida e o critério de confiança definido pelo motor. |
@@ -17,11 +17,23 @@ Referência de planejamento: pacote Gabaru v6.2, comparativo de cursinhos e esta
 ### Ordem para continuar
 
 1. Fechar as verificações dos PRs em andamento e conferir as novas rotas depois do deploy de produção.
-2. Concluir a transcrição do caderno IFSC 2019/2, com prioridade para fórmulas, figuras, alternativas e as questões anuladas.
+2. Revisar a transcrição do caderno IFSC 2019/2 e garantir uma alternativa em texto para as questões que dependem dos artigos e das figuras de terceiros.
 3. Revisar os dois rascunhos ETEC do pacote contra a apostila e o acervo editorial já existentes, antes de escolher o destino de cada capítulo.
 4. Com o comparativo publicado, conferir a primeira janela real do GSC. As linhas de demonstração do CSV ficam identificadas como exemplos.
 5. Validar um lote bibliográfico com fonte oficial e operar a revisão de divergências antes de habilitar selo ou processamento recorrente.
 6. Reavaliar o roadmap pelo retorno medido. As janelas de uma semana, nove semanas e longo prazo do pacote precisam de tempo de observação.
+
+### Ciclo editorial e medição
+
+| Janela | Trabalho | Evidência esperada |
+| --- | --- | --- |
+| S1 | Conferir favicon e páginas ETEC publicadas. Selecionar as seis URLs para revisar metadados a partir do GSC. | Linha de base por URL e consulta, com os títulos atuais guardados. |
+| S2 | Revisar perguntas recorrentes nos hubs e os breadcrumbs das provas. | Respostas visíveis com fontes e marcação consistente com a página. |
+| S3–S4 | Revisar capítulos 3–6 do guia, integrar os aprovados ao leitor e preparar a imagem social do livro. | Links para questões existentes, origem de cada item oficial e aprovação editorial. |
+| S5 | Avançar nos capítulos 8–9 e definir eventos e funil com a propriedade GA4 correta. | Dicionário de eventos, configuração de consentimento testada e dados reais antes de montar o painel. |
+| S6–S7 | Conferir enunciados, alternativas, gabaritos e citações no piloto bibliográfico. | Fontes rastreáveis por questão, divergências registradas e revisão antes de usar selo. |
+| S8 | Revisar capítulos 7, 10, 11 e 12 e preparar o fluxo de e-mail com consentimento. | Capítulos aprovados e ciclo demonstrado com destinatários de teste antes de ativação. |
+| S9 | Atualizar os cadernos da edição alvo, links internos e dados de comparação. | Comparativo GSC das janelas válidas e decisão por URL baseada em impressões, cliques, CTR e posição. |
 
 ## Parte 2 — Mapa de premissas
 

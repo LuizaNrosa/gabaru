@@ -1,3 +1,7 @@
 # Preserve official document bytes and avoid treating PDF chunks as source text.
 *.pdf binary
 *.pdf.part* binary
+
+# Editorial attestations hash source JSON byte-for-byte.
+src/data/*.json text eol=lf
+src/data/fontes-abertas/*.json text eol=lf

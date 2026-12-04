@@ -7,3 +7,15 @@ test('next-sitemap serializa campos ISO e índice sem alias duplicado',async()=>
  const parts=partUrls('questoes',4501);assert.equal(parts.length,3);assert.ok(!parts.some(p=>p.includes('/sitemaps/questoes/1')));
  const index=await(await getServerSideSitemapIndex(parts.map(p=>'https://gabaru.com.br'+p))).text();assert.equal((index.match(/<sitemap>/g)??[]).length,3);
 });
+
+test('robots mantém o índice único e protege áreas restritas para os novos agentes',async()=>{
+ const {default:config}=await import('../next-sitemap.config.js');
+ for(const userAgent of ['Amazonbot','Applebot-Extended']){
+  const policy=config.robotsTxtOptions.policies.find(p=>p.userAgent===userAgent);
+  assert.ok(policy,userAgent);
+  for(const path of ['/api/','/painel','/perfil','/checkout/']) assert.ok(policy.disallow.includes(path),path);
+ }
+ const robots=await config.robotsTxtOptions.transformRobotsTxt(config,'User-agent: *\nHost: antigo.example\nSitemap: https://antigo.example/sitemap.xml\n');
+ assert.doesNotMatch(robots,/^Host:/im);
+ assert.deepEqual(robots.match(/^Sitemap:.*$/gm),['Sitemap: https://gabaru.com.br/sitemap.xml']);
+});

@@ -1,0 +1,368 @@
+{
+  "banca": "ETEC",
+  "edicao": "2026-2",
+  "escopo": "Conferência do gabarito. Enunciado, resolução e selo editorial exigem revisão própria.",
+  "prova": {
+    "url": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20262210689/A-CADERNO-VESTIBULINHO-2SEM2026.pdf",
+    "sha256": "c0804a31a4f951f94668a2c4714ea085b343e6d155b81ebbd00014e635178a6a"
+  },
+  "gabarito": {
+    "url": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20262210689/A-GABARITO-VESTIBULINHO-2SEM2026.pdf",
+    "sha256": "0ad7c2544be28ea0beb22468c98333276026400ce073663bdc460c789f05c708"
+  },
+  "total": 50,
+  "conferidas": 50,
+  "questoesInesperadas": [],
+  "questoes": [
+    {
+      "numero": 1,
+      "slug": "etec-2026-2-q001",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 2,
+      "slug": "etec-2026-2-q002",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 3,
+      "slug": "etec-2026-2-q003",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 4,
+      "slug": "etec-2026-2-q004",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 5,
+      "slug": "etec-2026-2-q005",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 6,
+      "slug": "etec-2026-2-q006",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 7,
+      "slug": "etec-2026-2-q007",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 8,
+      "slug": "etec-2026-2-q008",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 9,
+      "slug": "etec-2026-2-q009",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 10,
+      "slug": "etec-2026-2-q010",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 11,
+      "slug": "etec-2026-2-q011",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 12,
+      "slug": "etec-2026-2-q012",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 13,
+      "slug": "etec-2026-2-q013",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 14,
+      "slug": "etec-2026-2-q014",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 15,
+      "slug": "etec-2026-2-q015",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 16,
+      "slug": "etec-2026-2-q016",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 17,
+      "slug": "etec-2026-2-q017",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 18,
+      "slug": "etec-2026-2-q018",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 19,
+      "slug": "etec-2026-2-q019",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 20,
+      "slug": "etec-2026-2-q020",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 21,
+      "slug": "etec-2026-2-q021",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 22,
+      "slug": "etec-2026-2-q022",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 23,
+      "slug": "etec-2026-2-q023",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 24,
+      "slug": "etec-2026-2-q024",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 25,
+      "slug": "etec-2026-2-q025",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 26,
+      "slug": "etec-2026-2-q026",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 27,
+      "slug": "etec-2026-2-q027",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 28,
+      "slug": "etec-2026-2-q028",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 29,
+      "slug": "etec-2026-2-q029",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 30,
+      "slug": "etec-2026-2-q030",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 31,
+      "slug": "etec-2026-2-q031",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 32,
+      "slug": "etec-2026-2-q032",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 33,
+      "slug": "etec-2026-2-q033",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 34,
+      "slug": "etec-2026-2-q034",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 35,
+      "slug": "etec-2026-2-q035",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 36,
+      "slug": "etec-2026-2-q036",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 37,
+      "slug": "etec-2026-2-q037",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 38,
+      "slug": "etec-2026-2-q038",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 39,
+      "slug": "etec-2026-2-q039",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 40,
+      "slug": "etec-2026-2-q040",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 41,
+      "slug": "etec-2026-2-q041",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 42,
+      "slug": "etec-2026-2-q042",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 43,
+      "slug": "etec-2026-2-q043",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 44,
+      "slug": "etec-2026-2-q044",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 45,
+      "slug": "etec-2026-2-q045",
+      "gabaritoOficial": "C",
+      "gabaritoCatalogo": "C",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 46,
+      "slug": "etec-2026-2-q046",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 47,
+      "slug": "etec-2026-2-q047",
+      "gabaritoOficial": "A",
+      "gabaritoCatalogo": "A",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 48,
+      "slug": "etec-2026-2-q048",
+      "gabaritoOficial": "D",
+      "gabaritoCatalogo": "D",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 49,
+      "slug": "etec-2026-2-q049",
+      "gabaritoOficial": "E",
+      "gabaritoCatalogo": "E",
+      "resultado": "conferido"
+    },
+    {
+      "numero": 50,
+      "slug": "etec-2026-2-q050",
+      "gabaritoOficial": "B",
+      "gabaritoCatalogo": "B",
+      "resultado": "conferido"
+    }
+  ]
+}

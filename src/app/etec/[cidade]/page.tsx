@@ -1,3 +1,4 @@
+import { PageFaq } from "@/components/page-faq";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
@@ -104,6 +105,12 @@ export default async function EtecCidadePage({ params }: Props) {
           <a href="https://vestibulinho.etec.sp.gov.br/" className="gb-text-link underline">Portal oficial do Vestibulinho</a>
         </div>
       </section>
+      <div className={CONTAINER + " pb-10"}>
+        <PageFaq items={[
+          { pergunta: "Onde confirmar os cursos e turnos com inscrição aberta?", resposta: "Consulte o portal oficial do Vestibulinho e selecione a unidade na edição desejada. A oferta pode mudar entre processos seletivos." },
+          { pergunta: "Qual prova devo usar para estudar?", resposta: "Escolha no acervo um caderno da modalidade em que você pretende ingressar. Os cadernos anteriores e seus gabaritos estão organizados por edição." },
+        ]} />
+      </div>
     </main>
   );
 }

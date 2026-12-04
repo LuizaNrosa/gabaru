@@ -1,4 +1,5 @@
 "use client";
+import { trackAnalytics } from "@/lib/analytics";
 
 import { useRef, useState } from "react";
 import { useAuth } from "@/context/auth-context";
@@ -38,6 +39,10 @@ export function BillingCheckout({ prices }: { prices: Partial<Record<BillingPlan
     setPending(true);
     setError("");
     setCopyStatus("");
+    const amount = prices[plan];
+    if (!id.current && amount !== undefined) {
+      trackAnalytics("begin_checkout", { plano: plan, value: amount / 100, currency: "BRL" });
+    }
     id.current ||= crypto.randomUUID();
     try {
       const response = await fetch("/api/billing/checkout", {

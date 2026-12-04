@@ -1,3 +1,4 @@
+import { AnalyticsConsent } from "@/components/analytics-consent";
 import Link from "next/link";
 import { env } from "@/env.mjs";
 import { Wordmark } from "@/components/logo";
@@ -53,6 +54,7 @@ export function SiteFooter() {
           Projeto independente, sem vínculo com as instituições dos exames.
         </div>
       </div>
+      <AnalyticsConsent />
     </footer>
   );
 }

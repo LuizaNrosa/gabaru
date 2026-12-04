@@ -1,3 +1,4 @@
+import { PageFaq } from "@/components/page-faq";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { CONTAINER, PageHero } from "@/components/ui";
@@ -5,7 +6,7 @@ import { metaPagina } from "@/lib/seo";
 import { schemaGraph } from "@/lib/seo/schema-graph";
 
 const path = "/quanto-custa-cursinho-etec";
-const title = "Quanto custa um cursinho para a ETEC?";
+const title = "Quanto custa cursinho para a ETEC?";
 const description = "Compare preços publicados, modalidades e condições de cursinhos para a ETEC e veja como começar com provas e treino gratuitos.";
 const checkedAt = "2026-12-04";
 
@@ -88,6 +89,13 @@ export default function CustoCursinhoEtecPage() {
           <Link href="/nota-de-corte/etec" className="gb-text-link">Consultar notas de corte</Link>
         </div>
       </section>
+      <div className={CONTAINER + " pb-10"}>
+        <PageFaq items={[
+          { pergunta: "Vale a pena pagar por um cursinho para a ETEC?", resposta: "Faça um caderno oficial e identifique seus erros antes de decidir. Um curso pode ajudar se você precisa de aulas ao vivo, rotina e correção com orientação. Compare esse apoio, a duração do acesso e o custo total." },
+          { pergunta: "Posso me preparar sem gastar?", resposta: "Comece com uma prova anterior e seu gabarito. Registre os assuntos em que errou e refaça os itens depois de revisar." },
+        ]} />
+        <p className="mt-5"><Link href="/guia-etec" className="gb-text-link underline">Ler o guia gratuito de preparação</Link></p>
+      </div>
     </main>
   );
 }

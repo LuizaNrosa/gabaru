@@ -1,11 +1,11 @@
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import {SafeText} from "@/components/safe-text";
 import { ExamYearIndex } from "@/components/exam-year-index";
 import { ExamEditorial } from "@/components/exam-editorial";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ENEM_SOURCE, enemExams, enemTitle, readEnemExam } from "@/lib/enem-acervo";
-import { JsonLd } from "@/components/json-ld";
-import { jsonLd, metaPagina } from "@/lib/seo";
+import { metaPagina } from "@/lib/seo";
 import { enemDisplayNumber } from "@/lib/enem-question-order";
 import { EnemExamReader } from "@/components/enem-exam-reader";
 import verifiedExams from "@/data/enem-gabaritos-conferidos.json";
@@ -30,7 +30,7 @@ export default async function Page({ params }: Props) {
   const verification = verifiedExams.find(e => e.id === exam.id);
   const verified = !!verification || !!exam.pageCount;
   return <main id="conteudo-principal" tabIndex={-1} className="gb-container py-10">
-    <JsonLd dados={jsonLd.trilhas([{ nome: "Início", caminho: "/" }, { nome: "ENEM e vestibulares", caminho: "/pre-vestibular" }, { nome: "Acervo ENEM", caminho: "/provas/enem" }, { nome: enemTitle(exam), caminho: `/provas/enem/${exam.id}` }])} />
+    <Breadcrumbs items={[{ nome: "Início", caminho: "/" }, { nome: "ENEM e vestibulares", caminho: "/vestibulares" }, { nome: "Acervo ENEM", caminho: "/provas/enem" }, { nome: enemTitle(exam), caminho: `/provas/enem/${exam.id}` }]}/>
     <Link href={`/provas/enem#ano-${exam.year}`} className="gb-text-link">← Acervo ENEM {exam.year}</Link>
     <p className="gb-eyebrow mt-8">VESTIBULAR · ENEM</p>
     <h1 className="gb-page-title">{enemTitle(exam)}</h1>

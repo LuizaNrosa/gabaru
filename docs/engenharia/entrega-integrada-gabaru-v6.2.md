@@ -35,6 +35,8 @@ Referência de planejamento: pacote Gabaru v6.2, comparativo de cursinhos e esta
 | S8 | Revisar capítulos 7, 10, 11 e 12 e preparar o fluxo de e-mail com consentimento. | Capítulos aprovados e ciclo demonstrado com destinatários de teste antes de ativação. |
 | S9 | Atualizar os cadernos da edição alvo, links internos e dados de comparação. | Comparativo GSC das janelas válidas e decisão por URL baseada em impressões, cliques, CTR e posição. |
 
+A execução das semanas S1–S9 e as validações externas pendentes estão na [entrega e operação da etapa 2](etapa-2-verificacao-e-operacao.md).
+
 ## Parte 2 — Mapa de premissas
 
 - A Etapa 0 e o P0 correspondem a 0 e 1. As frentes 2 a 6 separam descoberta, aprendizagem, verificação, medição e expansão.

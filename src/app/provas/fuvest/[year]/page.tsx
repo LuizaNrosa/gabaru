@@ -1,3 +1,4 @@
+import { ExamBreadcrumbs } from "@/components/exam-breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import docs from "@/data/fuvest-documentos.json";
@@ -20,7 +21,7 @@ export default async function FuvestAno({ params }: Props) {
   if (!/^\d{4}$/.test(year) || !years.includes(Number(year))) notFound();
   const list = docs.map((d, globalIndex) => ({...d, globalIndex})).filter(d => d.year === Number(year));
   const source = `https://www.fuvest.br/acervo-vestibular-${year}/`;
-  return <main id="conteudo-principal" tabIndex={-1}>
+  return <main id="conteudo-principal" tabIndex={-1}><ExamBreadcrumbs bank={"fuvest"} label={"FUVEST"} edition={year} title={"FUVEST " + year} />
     <PageHero eyebrow="Vestibulares · FUVEST" titulo={<>FUVEST {year}.<br /><mark>Documentos oficiais.</mark></>}>
       <p>Escolha um documento disponibilizado na página oficial desta edição.</p>
     </PageHero>

@@ -1,8 +1,30 @@
 import Link from "next/link";
+import { JsonLd } from "@/components/json-ld";
 import { PreparacaoLink } from "@/components/preparacao-link";
 import { CONTAINER, PageHero } from "@/components/ui";
 import { metaPagina } from "@/lib/seo";
+import { schemaGraph } from "@/lib/seo/schema-graph";
 import exams from "@/data/etec-exams.json";
+
+const examSource = "https://vestibulinho.etec.sp.gov.br/duvidas-frequentes/?c=17";
+const questions = [
+  {
+    question: "Quando é a prova do Vestibulinho ETEC 2027/1?",
+    answer: "A prova do primeiro semestre de 2027 está marcada para domingo, 6 de dezembro de 2026. O exame começa às 13h30 e tem duração de quatro horas. Confira o local e as orientações de chegada no portal do Vestibulinho.",
+  },
+  {
+    question: "Quantas questões tem a prova da ETEC?",
+    answer: "Na edição 2027/1, o exame para ingresso no Ensino Médio ou no primeiro módulo do Ensino Técnico tem 50 questões objetivas. A prova de Especialização Técnica tem 30 questões.",
+  },
+  {
+    question: "Existe uma nota de corte única para a ETEC?",
+    answer: "A referência depende da unidade, do curso, do turno e da edição. Na consulta do Gabaru, a demanda mostra a concorrência por vaga. O corte histórico aparece quando existe uma lista oficial conferida para a combinação.",
+  },
+  {
+    question: "Onde posso resolver provas anteriores da ETEC?",
+    answer: "O acervo do Gabaru reúne cadernos anteriores com gabaritos oficiais. Você pode escolher uma edição, fazer a prova no leitor e usar o gabarito para identificar os temas que precisa revisar.",
+  },
+];
 
 export const metadata = metaPagina({
   titulo: "Vestibulinho ETEC | Prepare-se com o Gabaru",
@@ -13,6 +35,12 @@ export const metadata = metaPagina({
 export default function EtecPage() {
   return (
     <main id="conteudo-principal" tabIndex={-1}>
+      <JsonLd dados={schemaGraph({
+        path: "/etec",
+        title: "Vestibulinho ETEC",
+        breadcrumbs: [{ name: "Início", path: "/" }, { name: "Vestibulinho ETEC", path: "/etec" }],
+        faq: questions,
+      })} />
       <PageHero eyebrow="Vestibulinho ETEC" titulo={<>Faça a prova da ETEC. <mark>Prepare-se para a próxima.</mark></>}>
         <p>O acesso de estudo da ETEC reúne provas anteriores no leitor do Gabaru, com marcação de respostas e correção pelo gabarito oficial.</p>
         <div className="gb-actions">
@@ -28,6 +56,20 @@ export default function EtecPage() {
           <li><Link href="/etec/sao-jose-dos-campos" className="gb-text-link">São José dos Campos</Link></li>
           <li><Link href="/etec/campinas" className="gb-text-link">Campinas</Link></li>
         </ul>
+      </section>
+      <section className={`${CONTAINER} py-8`} aria-labelledby="etec-duvidas">
+        <h2 id="etec-duvidas" className="gb-section-title">Dúvidas sobre o Vestibulinho ETEC</h2>
+        <dl className="mt-6 max-w-3xl space-y-6">
+          {questions.map(({ question, answer }) => (
+            <div key={question}>
+              <dt className="font-bold">{question}</dt>
+              <dd className="mt-2 text-n5">{answer}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-5">
+          <a href={examSource} className="gb-text-link underline">Conferir as orientações oficiais sobre o exame</a>
+        </p>
       </section>
       <PreparacaoLink objetivo="etec" />
       <section className={`${CONTAINER} py-10`} aria-labelledby="etec-acompanhamento">

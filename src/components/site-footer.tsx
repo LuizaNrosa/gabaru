@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { env } from "@/env.mjs";
 import { Wordmark } from "@/components/logo";
 export function SiteFooter() {
   return (
@@ -43,6 +44,7 @@ export function SiteFooter() {
           <Link href="/reembolso">Cancelamento e reembolso</Link>
           <Link href="/planos">Materiais e videoaulas</Link>
           <Link href="/login">Área do aluno</Link>
+          <a href={`mailto:${env.NEXT_PUBLIC_SUPPORT_EMAIL}`}>{env.NEXT_PUBLIC_SUPPORT_EMAIL}</a>
         </nav>
       </div>
       <div className="gb-footer-bottom">

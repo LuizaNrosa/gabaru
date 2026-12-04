@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./tokens.css";
+@import "./tokens-carimbo.css";
 @import "./fontes-locais.css";
 
 
@@ -194,6 +195,7 @@ a {
   line-height: 1;
 }
 .gb-text-link {
+  color: var(--gbr-acento-texto);
   font-size: 13px;
   font-weight: 650;
 }

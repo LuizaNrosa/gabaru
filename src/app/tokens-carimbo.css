@@ -1,0 +1,75 @@
+/*
+ * Gabaru — Tokens oficiais do Carimbo (extensão compatível de src/app/tokens.css).
+ * Identidade "Papel de Prova + Carimbo", conforme docs/engenharia/identidade-unificada.md
+ * e docs/A11Y-SEO-NOTAS.md (contraste medido por luminância relativa WCAG).
+ *
+ * REGRAS DE USO (auditar em code review):
+ *  - Laranja (--gbr-acento, #c8501e): texto grande (>= 20px/800), bordas, carimbo e gráficos.
+ *  - Acento-texto (--gbr-acento-texto, #b0430f): SEMPRE que o laranja for texto corrido
+ *    ou fundo de texto (5,19:1 sobre papel — passa AA com folga).
+ *  - Laranja como fundo de área grande é bug de design, não preferência.
+ *  - Carimbo: rotação -7 graus na interface, -9 graus em capas.
+ */
+
+:root {
+  /* Superfícies (papel de prova) */
+  --gbr-papel: #f7f3ea;          /* fundo principal (paleta decidida do redesign) */
+  --gbr-papel-elevado: #fdfbf5;  /* cartões e leitores */
+  --gbr-tinta: #232323;          /* texto principal (grafite) */
+  --gbr-tinta-suave: #3d3d3d;   /* texto secundário */
+  --gbr-tinta-discreta: #6b6b66; /* legendas e metadados (4,7:1 sobre papel) */
+
+  /* Carimbo */
+  --gbr-acento: #c8501e;         /* carimbo, bordas, gráficos, texto grande */
+  --gbr-acento-texto: #b0430f;   /* laranja para texto corrido e links (5,19:1) */
+  --gbr-carimbo-rotacao: -7deg;  /* interface; capas usam -9deg */
+
+  /* Foco e estados */
+  --gbr-foco: #3b3fb6;           /* anel de foco (7,66:1 sobre papel) */
+  --gbr-sucesso: #2f6b45;
+  --gbr-erro: #92453e;
+
+  /* Tipografia (fontes OFL locais já no projeto) */
+  --gbr-fonte-texto: 'Atkinson Hyperlegible', 'Archivo', system-ui, sans-serif;
+  --gbr-fonte-titulos: 'Archivo', 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --gbr-coluna-leitura: 68ch;    /* coluna do leitor de livros/provas */
+
+  /* Espaçamento (múltiplos de 4px) e formas */
+  --gbr-esp-1: 4px;
+  --gbr-esp-2: 8px;
+  --gbr-esp-3: 12px;
+  --gbr-esp-4: 16px;
+  --gbr-esp-5: 24px;
+  --gbr-esp-6: 40px;
+  --gbr-raio: 6px;
+  --gbr-raio-carimbo: 3px;
+
+  /* Sombra de papel (única sombra permitida) */
+  --gbr-sombra-papel: 0 1px 2px rgba(35, 35, 35, 0.06), 0 4px 12px rgba(35, 35, 35, 0.05);
+
+  /* Alvos de toque (WCAG 2.2 — mínimo 44px) */
+  --gbr-toque-min: 44px;
+}
+
+/* Utilitário de foco visível (aplicar em todo elemento interativo) */
+.gbr-foco:focus-visible {
+  outline: 3px solid var(--gbr-foco);
+  outline-offset: 2px;
+  border-radius: var(--gbr-raio);
+}
+
+/* Carimbo (uso decorativo, semântico como marca; nunca carrega informação essencial) */
+.gbr-carimbo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px double var(--gbr-acento);
+  border-radius: var(--gbr-raio-carimbo);
+  color: var(--gbr-acento);
+  transform: rotate(var(--gbr-carimbo-rotacao));
+  font-family: var(--gbr-fonte-titulos);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  padding: var(--gbr-esp-2) var(--gbr-esp-3);
+  text-transform: uppercase;
+}

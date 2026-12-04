@@ -1,0 +1,4 @@
+periodo_inicio,periodo_fim,url,consulta,impressoes,cliques,ctr,posicao_media,tipo_pagina,acao_prioritaria,titulo_anterior,template_novo_titulo,data_mudanca
+,,https://gabaru.com.br/provas/etec,EXEMPLO-prova etec 2026,1200,18,1.5%,12.4,pagina-prova,Revisar a página e criar links internos relevantes,,,
+,,https://gabaru.com.br/provas/etec,EXEMPLO-simulado etec,900,27,3.0%,8.9,simulado,Testar o título se o CTR estiver abaixo do esperado para a posição,,Simulado ETEC 2027 grátis: 50 questões cronometradas,
+,,https://gabaru.com.br/nota-de-corte/etec,EXEMPLO-nota de corte etec informatica,400,20,5.0%,3.2,nota-de-corte-curso,Manter o título e acompanhar o CTR,,,

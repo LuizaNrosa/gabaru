@@ -150,7 +150,7 @@ export default function NotaDeCorteColuni() {
           concorrência nas edições da era de modalidades. As restantes
           modalidades de cada edição estão na ferramenta acima.
         </p>
-        <div className="mt-6 overflow-x-auto rounded-lg border border-n2">
+        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="ncc-serie">
           <table className="w-full min-w-[640px] border-collapse bg-[#fffdf7] text-left text-sm">
             <thead>
               <tr className="border-b-2 border-ink font-mono text-[11px] uppercase tracking-wider">
@@ -219,7 +219,7 @@ export default function NotaDeCorteColuni() {
           pontos; de 2018 em diante, 73. Por isso estas edições não entram
           no comparador acima.
         </p>
-        <div className="mt-6 overflow-x-auto rounded-lg border border-n2">
+        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="ncc-historico">
           <table className="w-full min-w-[720px] border-collapse bg-[#fffdf7] text-left text-sm">
             <thead>
               <tr className="border-b-2 border-ink font-mono text-[11px] uppercase tracking-wider">

@@ -1,36 +1,77 @@
-"""Parse actual HTTP XML and verify canonical URLs, robots rules and editorial gates."""
-import json, os, urllib.request, xml.etree.ElementTree as ET
+"""Compare the public crawl files served over HTTP with the generated catalog."""
+
+import json
+import os
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime
-origin='https://gabaru.com.br'
-base=os.environ.get('VERIFY_BASE_URL','http://localhost:3000')
-ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
-cat=json.load(open('src/data/catalogo-v2.json'))
-complete={origin+'/questoes/'+q['slug'] for q in cat['questoes'] if q['nivelQualidade']!='nivel-0-quarentena'}
+from pathlib import Path
+
+ORIGIN = "https://gabaru.com.br"
+BASE = os.environ.get("VERIFY_BASE_URL", "http://localhost:3000").rstrip("/")
+NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+
+
 def get(path):
- with urllib.request.urlopen(base+path) as r:return r.read().decode()
-root=ET.fromstring(get('/sitemap.xml'));assert root.tag.endswith('sitemapindex')
-parts=[n.text for n in root.findall('s:sitemap/s:loc',ns)]
-assert len(parts)==len(set(parts))
-for part in parts:assert part.startswith(origin+'/sitemap-')
-for name in ['hubs','provas','disciplinas','questoes']:
- doc=ET.fromstring(get('/sitemap-'+name+'.xml'));assert doc.tag.endswith('urlset')
- urls=[n.text for n in doc.findall('s:url/s:loc',ns)]
- assert len(urls)==len(set(urls)),name
- assert all(u.startswith(origin+'/') and '?' not in u for u in urls)
- if name=='questoes':assert set(urls)==complete
- if name=='provas':assert set(urls)=={origin+e['href'] for e in cat['cadernos'] if e['nivelQualidade']!='nivel-0-quarentena'}
- assert len(urls)<=2000
- for entry in doc.findall('s:url',ns):
-  last=entry.find('s:lastmod',ns)
-  if last is not None:datetime.fromisoformat(last.text.replace('Z','+00:00'))
- print(f'sitemap-{name}.xml: XML válido; {len(urls)} URLs canônicas; '+('registrado' if origin+'/sitemap-'+name+'.xml' in parts else 'fora do índice por ausência de conteúdo completo'))
-robots=get('/robots.txt')
-for agent in ['Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','GPTBot','ClaudeBot','Google-Extended','PerplexityBot']:assert 'User-Agent: '+agent in robots or 'User-agent: '+agent in robots
-assert 'Sitemap: '+origin+'/sitemap.xml' in robots
-for rule in ['/api/','/painel','/*?*sort=','/*?*page=','/*?*busca=']:assert 'Disallow: '+rule in robots
-assert 'Disallow: /\n' not in robots
-print('robots.txt: agentes, bloqueios de filtros e declaração de sitemap válidos')
-for path in ['/llms.txt','/llms-full.txt']:
- text=get(path);assert '# Gabaru' in text and origin in text
- print(path+': disponível e coerente com o domínio canônico')
-print(f'sitemap.xml: índice válido; {len(parts)} partes não vazias')
+    with urllib.request.urlopen(BASE + path, timeout=30) as response:
+        return response.read().decode("utf-8")
+
+
+def verify_sitemaps():
+    manifest = json.loads(Path("src/data/seo-publico.json").read_text(encoding="utf-8"))
+    root = ET.fromstring(get("/sitemap.xml"))
+    assert root.tag == f"{{{NS['s']}}}sitemapindex"
+    parts = [entry.text for entry in root.findall("s:sitemap/s:loc", NS)]
+    assert len(parts) == len(set(parts)), "Partes duplicadas no índice"
+
+    seen = set()
+    expected_parts = set()
+    for family, records in manifest["families"].items():
+        expected = {ORIGIN + record["loc"]: record["lastmod"] for record in records}
+        actual = {}
+        for offset in range(0, len(records), 2000):
+            index = offset // 2000
+            suffix = f"-{index}" if index else ""
+            path = f"/sitemap-{family}{suffix}.xml"
+            expected_parts.add(ORIGIN + path)
+            document = ET.fromstring(get(path))
+            assert document.tag == f"{{{NS['s']}}}urlset", path
+            entries = document.findall("s:url", NS)
+            assert 0 < len(entries) <= 2000, path
+            for entry in entries:
+                url = entry.findtext("s:loc", namespaces=NS)
+                if url == ORIGIN:
+                    url += "/"
+                lastmod = entry.findtext("s:lastmod", namespaces=NS)
+                assert url and url.startswith(ORIGIN + "/") and "?" not in url, url
+                assert url not in seen, f"URL duplicada: {url}"
+                assert lastmod, f"Sem lastmod: {url}"
+                datetime.fromisoformat(lastmod.replace("Z", "+00:00"))
+                seen.add(url)
+                actual[url] = lastmod
+        assert actual == expected, f"URLs ou datas divergentes na família {family}"
+        print(f"{family}: {len(actual)} URLs canônicas")
+    assert set(parts) == expected_parts, "Índice aponta para partes inesperadas ou omite partes"
+    print(f"Sitemap: {len(parts)} partes e {len(seen)} URLs únicas")
+
+
+def verify_robots_and_llms():
+    robots = get("/robots.txt")
+    for agent in ("Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot",
+                  "ClaudeBot", "Google-Extended", "PerplexityBot", "Amazonbot", "Applebot-Extended"):
+        assert re.search(rf"^User-agent:\s*{re.escape(agent)}\s*$", robots, re.I | re.M), agent
+    assert re.findall(r"^Sitemap:\s*(\S+)\s*$", robots, re.I | re.M) == [ORIGIN + "/sitemap.xml"]
+    assert not re.search(r"^Host:", robots, re.I | re.M)
+    for rule in ("/api/", "/painel", "/*?*sort=", "/*?*page=", "/*?*busca="):
+        assert f"Disallow: {rule}" in robots
+    assert not re.search(r"^Disallow:[ \t]*/[ \t]*$", robots, re.I | re.M)
+    for path in ("/llms.txt", "/llms-full.txt"):
+        body = get(path)
+        assert "# Gabaru" in body and ORIGIN in body, path
+    print("robots.txt e arquivos llms válidos")
+
+
+if __name__ == "__main__":
+    verify_sitemaps()
+    verify_robots_and_llms()

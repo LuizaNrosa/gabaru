@@ -153,8 +153,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("urls", type=Path, help="Lista de URLs, uma por linha")
     parser.add_argument("saida", type=Path, help="Relatório JSON")
+    parser.add_argument("--strict", action="store_true", help="Falha se houver problemas ou páginas não verificadas")
     args = parser.parse_args()
     urls = [u.strip() for u in args.urls.read_text(encoding="utf-8-sig").splitlines() if u.strip()]
+    if not urls:
+        parser.error("a lista de URLs está vazia")
     resultados = {}
     stats_all = {}
     with ThreadPoolExecutor(max_workers=10) as ex:
@@ -181,6 +184,8 @@ def main():
     for regra, n in sorted(totais.items(), key=lambda x: -x[1]):
         if n:
             print(f"  {regra}: {n} ocorrências")
+    if args.strict and any(resultados.values()):
+        raise SystemExit(1)
 
 if __name__ == "__main__":
     main()

@@ -27,7 +27,7 @@ const questions = [
 ];
 
 export const metadata = metaPagina({
-  titulo: "Vestibulinho ETEC | Prepare-se com o Gabaru",
+  titulo: "Vestibulinho ETEC: provas e preparação gratuita",
   descricao: "Resolva provas anteriores da ETEC, confira o gabarito oficial e consulte nota de corte e demanda por curso.",
   caminho: "/etec",
 });
@@ -46,6 +46,7 @@ export default function EtecPage() {
         <div className="gb-actions">
           <Link href="/provas/etec" className="gb-button">Consultar o catálogo de provas</Link>
           <Link href="/nota-de-corte/etec" className="gb-text-link">Consultar nota de corte e demanda</Link>
+          <Link href="/guia-etec" className="gb-text-link">Abrir o guia gratuito em 12 capítulos</Link>
           <Link href="/quanto-custa-cursinho-etec" className="gb-text-link">Comparar custos de cursinhos</Link>
         </div>
         <p className="gb-footnote">{exams.length} cadernos no catálogo do Gabaru.</p>

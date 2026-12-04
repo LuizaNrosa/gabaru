@@ -7,13 +7,16 @@ const isDev = configEnv.NODE_ENV !== "production";
 
 // CSP: Next injeta scripts inline na hidratação, por isso 'unsafe-inline' em script-src.
 // Migrar para nonce por requisição (middleware) é o próximo endurecimento.
+const gaConfigured = /^G-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GA4_ID ?? "");
+const gaTag = gaConfigured ? " https://www.googletagmanager.com" : "";
+const gaCollector = gaConfigured ? " https://*.google-analytics.com https://*.analytics.google.com" : "";
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' https://apis.google.com${isDev ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline' https://apis.google.com${gaTag}${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
   "img-src 'self' data: blob: https://i.ytimg.com https://lh3.googleusercontent.com",
-  `connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://*.googleapis.com https://*.firebaseio.com${demoAuth ? ' http://127.0.0.1:9099' : ''}`,
+  `connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://*.googleapis.com https://*.firebaseio.com${gaCollector}${demoAuth ? ' http://127.0.0.1:9099' : ''}`,
   "frame-src 'self' https://*.firebaseapp.com https://accounts.google.com https://www.youtube-nocookie.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",

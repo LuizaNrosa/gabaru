@@ -1,3 +1,4 @@
+import { ExamBreadcrumbs } from "@/components/exam-breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ARCHIVES, ARCHIVE_INFO, type Institution } from "@/lib/vestibular-archive";
@@ -14,6 +15,7 @@ export function VestibularYearPage({ institution, year }: { institution: Institu
   }
   if (!documents.length) notFound();
   return <main id="conteudo-principal" tabIndex={-1} className="gb-container py-10">
+    <ExamBreadcrumbs bank={institution} label={ARCHIVE_INFO[institution].name} edition={year} title={ARCHIVE_INFO[institution].name + " " + year} />
     <Link href={`/provas/${institution}#ano-${year}`} className="gb-text-link">← Acervo {ARCHIVE_INFO[institution].name}</Link>
     <p className="gb-eyebrow mt-8">VESTIBULARES · PROVAS OFICIAIS</p>
     <h1 className="gb-page-title">{ARCHIVE_INFO[institution].name} {year}</h1>

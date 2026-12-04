@@ -1,4 +1,5 @@
 'use client';
+import { trackAnalytics } from "@/lib/analytics";
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import {useStudyProgress} from './use-study-progress';
 import Link from 'next/link';
@@ -34,6 +35,15 @@ export function StudySession({ cards, storageKey, durationMinutes = 240 }: { car
   useEffect(()=>{if(!hydrated||loadedKey.current!==key)return;try{localStorage.setItem(key,JSON.stringify(state));}catch{queueMicrotask(()=>setStorageError(true));}},[key,state,hydrated]);
   useEffect(()=>{if(!hydrated||loadedKey.current!==key||!state.attemptId)return;for(const {q} of cards){if(q.nivelQualidade==='nivel-0-quarentena'||!q.correta&&!q.anulada||!state.answers[q.id]||!(state.graded.includes(q.id)||state.finished))continue;record({questionId:q.id,selected:state.answers[q.id],correctKey:q.anulada?state.answers[q.id]:q.correta!,anulada:q.anulada,attemptId:state.attemptId,metadata:{banca:q.banca,ano:q.ano,disciplina:q.disciplina,subtopico:q.assunto,habilidade:q.habilidade??''},tempoMs:Math.min(86400000,Math.max(0,Date.now()-(state.startedAt??Date.now())))});}},[cards,state,hydrated,record,key]);
   useEffect(()=>{if(state.mode!=='simulado'||state.finished||!state.deadline)return;const deadline=state.deadline;const tick=()=>{const time=Date.now();setNow(time);if(time>=deadline)setState(s=>({...s,finished:true}));};const timer=setInterval(tick,1000);return()=>clearInterval(timer);},[state.mode,state.deadline,state.finished]);
+  const institution = cards.every(card => card.q.banca === cards[0]?.q.banca) ? cards[0]?.q.banca ?? "misto" : "misto";
+  const measuredAttempt = useRef<string | null>(null);
+  useEffect(() => {
+    if (!state.finished || !state.attemptId || measuredAttempt.current !== state.attemptId) return;
+    measuredAttempt.current = null;
+    const acertos = cards.filter(({ q }) => !q.anulada && q.correta && state.answers[q.id] === q.correta).length;
+    const erros = cards.filter(({ q }) => !q.anulada && q.correta && state.answers[q.id] && state.answers[q.id] !== q.correta).length;
+    trackAnalytics("complete_simulado", { instituicao: institution, acertos, erros });
+  }, [cards, institution, state.answers, state.attemptId, state.finished]);
   const hasQuarantine=cards.some(c=>c.q.nivelQualidade==='nivel-0-quarentena');
   const simulado=state.mode==='simulado',showResults=!simulado||state.finished;
   const answered=cards.filter(({q})=>state.answers[q.id]);
@@ -44,7 +54,15 @@ export function StudySession({ cards, storageKey, durationMinutes = 240 }: { car
   function move(index:number){const next=Math.max(0,Math.min(cards.length-1,index));setActive(next);requestAnimationFrame(()=>document.getElementById(`estudo-${cards[next].q.id}`)?.focus());}
   function choose(q:Questao,letter:string){if(q.nivelQualidade==='nivel-0-quarentena'||state.finished||state.graded.includes(q.id)||state.excluded[q.id]?.includes(letter))return;setState(s=>({...s,attemptId:s.attemptId??crypto.randomUUID(),startedAt:s.startedAt??Date.now(),answers:{...s.answers,[q.id]:letter}}));}
   function grade(q:Questao){if(simulado||!state.answers[q.id])return;setState(s=>({...s,graded:[...new Set([...s.graded,q.id])]}));}
-  function start(){setOnlyErrors(false);setNow(Date.now());setState({...empty,mode:'simulado',attemptId:crypto.randomUUID(),startedAt:Date.now(),deadline:Date.now()+budget*60000});}
+  function start() {
+    const attemptId = crypto.randomUUID();
+    const startedAt = Date.now();
+    measuredAttempt.current = attemptId;
+    trackAnalytics("begin_simulado", { instituicao: institution, qtd_questoes: cards.length });
+    setOnlyErrors(false);
+    setNow(startedAt);
+    setState({ ...empty, mode: "simulado", attemptId, startedAt, deadline: startedAt + budget * 60000 });
+  }
   function reset(){setState(empty);setOnlyErrors(false);setActive(0);}
   const disciplines=[...new Set(cards.map(c=>c.q.disciplina))];
   const skills=[...new Set(cards.map(c=>c.q.habilidade).filter((h):h is string=>!!h))];

@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "interpretacao-de-texto",
+    "title": "Interpretação de texto",
+    "objective": "Use o comando da questão e as evidências do texto para decidir entre alternativas.",
+    "theory": [
+      "Leia o comando e destaque a tarefa: identificar, inferir, explicar ou comparar. Para uma inferência, procure duas pistas que funcionem juntas.",
+      "Resuma a tese em uma frase e separe o que o autor defende dos exemplos que apresenta.",
+      "Volte à linha que sustenta a resposta. Elimine a alternativa que troca causa por consequência, muda o sujeito ou amplia uma afirmação localizada."
+    ],
+    "check": "Consigo localizar a pista, explicar a inferência e preservar o alcance da afirmação.",
+    "examples": [
+      {
+        "prompt": "Uma nota diz: «A biblioteca ampliou o horário às quartas após a turma do noturno pedir mais tempo». Por que o horário mudou?",
+        "solution": "O pedido da turma do noturno motivou a ampliação. «Após» indica ordem dos fatos e a construção da frase liga a decisão ao pedido. O texto limita a mudança às quartas."
+      },
+      {
+        "prompt": "«O trem atrasou por falta de energia». O trecho explica quando ou por quê?",
+        "solution": "A expressão «por falta de energia» apresenta a causa do atraso."
+      },
+      {
+        "prompt": "«Algumas quadras receberam iluminação». É correto dizer que todas receberam?",
+        "solution": "«Algumas» identifica apenas parte das quadras. A quantidade total fica em aberto."
+      }
+    ]
+  },
+  {
+    "slug": "matematica-essencial",
+    "title": "Matemática essencial",
+    "objective": "Modele proporções, percentuais, medidas e equações a partir de situações curtas.",
+    "theory": [
+      "Organize seis blocos de prática: operações com frações, porcentagem, proporcionalidade, equações, geometria e leitura de dados.",
+      "Na porcentagem, identifique o valor de referência. Aumentos e descontos sucessivos atuam sobre bases diferentes.",
+      "Em geometria, escreva as unidades antes de comparar áreas ou volumes. Em gráficos, observe a escala e confirme se o eixo começa no zero."
+    ],
+    "check": "Consigo identificar a base, unificar unidades e estimar a ordem de grandeza.",
+    "examples": [
+      {
+        "prompt": "Um material custa R$ 80. A loja aumenta o preço em 25% e depois dá 20% de desconto. Qual é o preço final?",
+        "solution": "Multiplique 80 por 1,25 para obter 100. Aplique os 20% ao novo preço: 100 × 0,80 = 80. O preço final é R$ 80."
+      },
+      {
+        "prompt": "Quatro ingressos custam R$ 60 com preço unitário fixo. E sete?",
+        "solution": "Cada ingresso custa R$ 15. Multiplique por sete e obtenha R$ 105."
+      },
+      {
+        "prompt": "Um terreno retangular mede 8 m por 6 m. Qual é sua área?",
+        "solution": "Multiplique comprimento e largura. A área é 48 m²."
+      }
+    ]
+  },
+  {
+    "slug": "generos-textuais",
+    "title": "Gêneros textuais e funções da linguagem",
+    "objective": "Reconheça o propósito de um texto a partir de sua situação de circulação.",
+    "theory": [
+      "Identifique emissor, público, suporte e ação esperada. Uma instrução, uma notícia e uma propaganda podem tratar do mesmo fato e ter propósitos diferentes.",
+      "Compare verbos e elementos visuais. Um imperativo pode orientar uma tarefa ou persuadir o leitor, dependendo do contexto.",
+      "A função predominante pode ser informativa, persuasiva ou expressiva. Justifique a escolha com uma característica verificável na passagem."
+    ],
+    "check": "Consigo nomear o público e sustentar a função predominante com uma marca do texto.",
+    "examples": [
+      {
+        "prompt": "Um cartaz informa: «Leve sua garrafa. Evite copos descartáveis no evento». Qual é seu propósito principal?",
+        "solution": "«Leve» e «evite» apoiam uma orientação ao público do evento. O cartaz pede uma ação para reduzir descartáveis."
+      },
+      {
+        "prompt": "Uma receita lista «misture, deixe repousar e asse». Qual pista indica instrução?",
+        "solution": "Os verbos no imperativo organizam uma sequência de ações para o leitor."
+      },
+      {
+        "prompt": "Uma manchete diz «Chuvas interditam duas vias». Qual é o propósito imediato?",
+        "solution": "Informar um fato e seu efeito. A manchete identifica a ocorrência e delimita o alcance."
+      }
+    ]
+  },
+  {
+    "slug": "gramatica-aplicada",
+    "title": "Gramática aplicada",
+    "objective": "Explique como concordância, regência e pontuação afetam sentido e clareza.",
+    "theory": [
+      "Localize o núcleo do sujeito, inclusive quando ele aparece depois do verbo. Compare «restou uma inscrição» e «restaram duas inscrições».",
+      "Identifique a relação entre o verbo e seu complemento. Em «assistir ao debate», assistir significa ver. Em «assistir o paciente», significa prestar assistência.",
+      "Uma vírgula pode mudar o conjunto a que o texto se refere. Em uma oração explicativa, as vírgulas isolam uma informação sobre todos os elementos do grupo mencionado."
+    ],
+    "check": "Consigo localizar o núcleo, testar a regência e explicar o efeito de inserir uma vírgula.",
+    "examples": [
+      {
+        "prompt": "Compare «Os alunos que revisaram o tema avançaram» e «Os alunos, que revisaram o tema, avançaram».",
+        "solution": "Na primeira frase, o trecho delimita um subconjunto de alunos. Na segunda, a revisão funciona como informação explicativa sobre todos os alunos mencionados."
+      },
+      {
+        "prompt": "Qual forma mantém a concordância em «Falta/Faltam dois documentos»?",
+        "solution": "Use «Faltam». O sujeito é «dois documentos» e está no plural."
+      },
+      {
+        "prompt": "Qual é a função da vírgula em «Rita, revise o cartão»?",
+        "solution": "Ela separa o vocativo «Rita», a pessoa a quem a instrução é dirigida."
+      }
+    ]
+  },
+  {
+    "slug": "fisica",
+    "title": "Física: gráficos e grandezas",
+    "objective": "Interprete escalas, taxas e transformações de energia usando unidades.",
+    "theory": [
+      "Em posição por tempo, a inclinação representa velocidade média no intervalo. Em velocidade por tempo, a área algébrica representa deslocamento.",
+      "Calor é energia transferida por diferença de temperatura. Compare temperatura, quantidade de material e intervalo de observação.",
+      "Em eletricidade, energia consumida aumenta com potência e duração. Quilowatt-hora é unidade de energia."
+    ],
+    "check": "Consigo conferir os eixos, converter unidades e dizer o que representa o resultado.",
+    "examples": [
+      {
+        "prompt": "Um aparelho de 500 W funciona por 30 minutos. Qual é o consumo?",
+        "solution": "Converta 500 W em 0,5 kW e 30 min em 0,5 h. Multiplique potência e tempo: 0,25 kWh."
+      },
+      {
+        "prompt": "A posição muda de 20 m para 50 m em 6 s. Qual é a velocidade média?",
+        "solution": "O deslocamento é 30 m. Divida por 6 s: 5 m/s."
+      },
+      {
+        "prompt": "Qual é o sentido da transferência de calor entre água a 70 °C e uma colher a 25 °C?",
+        "solution": "A energia é transferida da água para a colher enquanto existir diferença de temperatura."
+      }
+    ]
+  },
+  {
+    "slug": "quimica",
+    "title": "Química: matéria e transformações",
+    "objective": "Distinga fases, componentes e indícios de transformação química.",
+    "theory": [
+      "Conte as fases visíveis e depois os componentes. Água e sal dissolvido formam uma fase com dois componentes.",
+      "Escolha a separação por propriedade. Filtração retém sólidos insolúveis. Destilação explora diferenças de volatilidade.",
+      "Mudanças de estado preservam a identidade química. Compare as evidências antes de concluir que surgiram novas substâncias."
+    ],
+    "check": "Consigo distinguir fase de componente e justificar a técnica de separação.",
+    "examples": [
+      {
+        "prompt": "Como separar areia e sal de cozinha que foram misturados?",
+        "solution": "Adicione água para dissolver o sal. Filtre para recolher a areia. Evapore a água para recuperar o sal dissolvido."
+      },
+      {
+        "prompt": "Gelo e água líquida no mesmo copo formam quantas fases de água?",
+        "solution": "Duas fases de um mesmo componente, a água: a sólida e a líquida."
+      },
+      {
+        "prompt": "O gelo derreteu. A transformação foi física ou química?",
+        "solution": "Foi física. O estado mudou e a substância continuou sendo água."
+      }
+    ]
+  },
+  {
+    "slug": "biologia",
+    "title": "Biologia: ecologia e corpo humano",
+    "objective": "Interprete cadeias alimentares, ciclos e sistemas do corpo.",
+    "theory": [
+      "Em uma cadeia alimentar, a seta indica para onde passa matéria e energia. Decompositores atuam sobre resíduos de diferentes níveis.",
+      "A matéria circula entre organismos e ambiente. A energia é transferida e parte se dissipa como calor.",
+      "Relacione funções dos sistemas: a digestão disponibiliza nutrientes, os pulmões participam das trocas gasosas e a circulação transporta substâncias."
+    ],
+    "check": "Consigo interpretar a seta, distinguir matéria de energia e explicar uma função de cada sistema.",
+    "examples": [
+      {
+        "prompt": "Considere capim → gafanhoto → sapo. Qual efeito imediato pode ocorrer se o número de gafanhotos cair?",
+        "solution": "Os sapos passam a ter menos presas e parte do capim sofre menor consumo. A consequência a longo prazo depende de outras relações na teia alimentar."
+      },
+      {
+        "prompt": "Onde ocorre a maior parte das trocas gasosas nos pulmões?",
+        "solution": "Nos alvéolos, onde oxigênio e gás carbônico se difundem entre o ar e os capilares."
+      },
+      {
+        "prompt": "Bactérias e fungos decompõem folhas. O que pode ocorrer com os nutrientes?",
+        "solution": "Parte retorna ao ambiente e pode ser reaproveitada por outros organismos."
+      }
+    ]
+  },
+  {
+    "slug": "historia-do-brasil",
+    "title": "História do Brasil: trabalho e cidadania",
+    "objective": "Interprete documentos históricos considerando autoria, data e contexto.",
+    "theory": [
+      "Identifique quem produziu a fonte e para quem. Um anúncio, uma lei e uma fotografia documentam aspectos diferentes de uma época.",
+      "Separe mudanças legais de mudanças nas condições materiais. Pergunte quais grupos conquistaram direitos e quais continuaram excluídos.",
+      "Compare continuidade e mudança em trabalho, participação política e tecnologia. Uma linha do tempo ajuda a evitar anacronismos."
+    ],
+    "check": "Consigo datar a fonte e separar seu conteúdo do que ainda precisa de evidência.",
+    "examples": [
+      {
+        "prompt": "Um documento anuncia a abolição da escravidão em 1888. Que pergunta ajuda a avaliar seus efeitos sociais?",
+        "solution": "Investigue o acesso efetivo das pessoas libertas a trabalho, moradia e educação no período seguinte. A mudança jurídica pode ser localizada pela data da lei. Seus efeitos exigem outras fontes."
+      },
+      {
+        "prompt": "Um anúncio de 1910 oferece emprego a determinado grupo. O que a fonte permite afirmar?",
+        "solution": "Permite identificar as condições anunciadas por aquele empregador. Para estimar quantas pessoas conseguiram trabalho, são necessárias outras fontes."
+      },
+      {
+        "prompt": "Uma fotografia mostra uma fábrica em 1930. Como verificar se ela representa a indústria de toda uma região?",
+        "solution": "Compare a fotografia com dados de produção, mapas e registros de outros estabelecimentos da mesma época."
+      }
+    ]
+  },
+  {
+    "slug": "geografia",
+    "title": "Geografia: mapas e população",
+    "objective": "Leia mapas, taxas e indicadores com atenção a escala e recorte.",
+    "theory": [
+      "Leia título, legenda, unidade e fonte. Separe valores absolutos de taxas e reconheça quando a legenda agrupa faixas.",
+      "Densidade é população dividida pela área. Para comparar cidades, use a mesma unidade e o mesmo período.",
+      "Para um tema ambiental, identifique a escala local, regional ou global e relacione cada causa à escala pertinente."
+    ],
+    "check": "Consigo explicar a unidade da legenda e verificar o denominador de uma taxa.",
+    "examples": [
+      {
+        "prompt": "Uma cidade tem 90 mil habitantes em 300 km². Outra tem 60 mil em 100 km². Qual tem maior densidade?",
+        "solution": "A primeira tem 300 habitantes por km². A segunda tem 600 por km². A segunda é mais densa."
+      },
+      {
+        "prompt": "Um mapa 1:50.000 mostra 3 cm entre dois pontos. Qual distância eles representam?",
+        "solution": "São 150.000 cm, equivalentes a 1.500 m ou 1,5 km."
+      },
+      {
+        "prompt": "Uma população passou de 20 mil para 24 mil. Qual foi a variação percentual?",
+        "solution": "O aumento de 4 mil dividido pelos 20 mil iniciais é 0,2, ou 20%."
+      }
+    ]
+  },
+  {
+    "slug": "ingles-instrumental",
+    "title": "Inglês instrumental",
+    "objective": "Use palavras-chave, conectores e pistas de contexto em textos de treino.",
+    "theory": [
+      "Leia título, fonte e recursos visuais antes dos detalhes. Depois, use o enunciado para localizar a passagem relevante.",
+      "Marque conectores: because indica causa, however introduz contraste e therefore anuncia consequência.",
+      "Verifique cognatos no contexto. Actually costuma significar «na verdade». Confira o edital do seu processo para saber em que formatos esse treino é pertinente."
+    ],
+    "check": "Consigo recuperar o sentido geral e explicar o papel de um conector.",
+    "examples": [
+      {
+        "prompt": "«The library was closed. However, students could read the books online.» O que however indica?",
+        "solution": "O conector introduz contraste: apesar do fechamento físico, havia leitura online. A evidência está após o conector."
+      },
+      {
+        "prompt": "«Classes were cancelled because it rained.» O que explica o cancelamento?",
+        "solution": "Because introduz a causa: choveu."
+      },
+      {
+        "prompt": "«The deadline is actually tomorrow.» Como interpretar actually?",
+        "solution": "Significa «na verdade». A frase informa ou corrige que o prazo é amanhã."
+      }
+    ]
+  },
+  {
+    "slug": "estrategia-de-prova",
+    "title": "Estratégia de prova",
+    "objective": "Distribua tempo e revise o cartão com base nas regras da edição.",
+    "theory": [
+      "Leia as instruções oficiais. No simulado, reserve desde o início um intervalo para preencher e revisar o cartão.",
+      "Faça uma primeira passagem pelas questões que consegue encaminhar. Marque as demoradas e retome na segunda passagem.",
+      "Em caso de dúvida, elimine alternativas com evidência e confira a regra de correção antes de decidir como registrar a resposta."
+    ],
+    "check": "Consigo reservar tempo para o cartão e reordenar itens sem pular a conferência.",
+    "examples": [
+      {
+        "prompt": "Uma prova dura 240 minutos e você reserva 25 para o cartão. Restam 50 itens antes de começar. Qual é o orçamento médio?",
+        "solution": "Restam 215 minutos para a resolução. Dividindo por 50, são 4,3 minutos em média. Use a média para planejar as passagens e varie o tempo por item."
+      },
+      {
+        "prompt": "Você anotou o item 18 no espaço do item 19. Qual checagem ajuda a evitar o deslocamento?",
+        "solution": "Compare o número no caderno com o número no cartão a cada marcação ou a cada bloco pequeno de respostas."
+      },
+      {
+        "prompt": "Após dois minutos, você ainda está relendo a mesma questão sem avançar. O que fazer?",
+        "solution": "Marque o item para retorno e siga para um que consiga encaminhar. Reserve a segunda passagem para os itens pendentes."
+      }
+    ]
+  },
+  {
+    "slug": "simulados-e-revisao",
+    "title": "Simulados e revisão espaçada",
+    "objective": "Use os erros do simulado para decidir o que e quando revisar.",
+    "theory": [
+      "Faça um caderno oficial com o tempo e as pausas permitidas. Registre acertos e os motivos dos erros.",
+      "Classifique cada erro em leitura, conteúdo, cálculo ou gestão do tempo. Escreva qual ação concreta vai testar antes do próximo simulado.",
+      "Tente recuperar a solução sem consulta e depois confira. Retome os itens que ainda erra em intervalos menores e compare cadernos com condições semelhantes."
+    ],
+    "check": "Consigo decidir uma ação por erro e conferir o resultado em outro caderno.",
+    "examples": [
+      {
+        "prompt": "Em dois simulados, você erra itens diferentes porque lê «exceto» como «correto». Qual treino deve vir primeiro?",
+        "solution": "Treine sublinhar o comando e reescrevê-lo como pergunta antes de resolver. Registre se o erro de leitura deixa de aparecer no próximo bloco."
+      },
+      {
+        "prompt": "Você acertou olhando a resolução. Como verificar se aprendeu?",
+        "solution": "Feche a resolução e explique os passos sem consulta. Depois, aplique o método em um problema novo."
+      },
+      {
+        "prompt": "O segundo simulado teve mais acertos e duração diferente. Como avaliar melhora em velocidade?",
+        "solution": "Registre a diferença de condições e repita com o mesmo limite de tempo. Compare também a proporção de itens resolvidos."
+      }
+    ]
+  }
+]

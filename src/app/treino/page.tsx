@@ -4,7 +4,7 @@ import { TreinoApp } from "@/components/treino-app";
 import { metaPagina } from "@/lib/seo";
 
 export const metadata: Metadata = metaPagina({
-  titulo: "Treino grátis: questões oficiais do ENEM",
+  titulo: "Treino ENEM grátis com questões oficiais",
   descricao:
     "Treine com questões oficiais do ENEM, escolhendo quantas quer fazer hoje e a disciplina. Sem cadastro para começar.",
   caminho: "/treino",

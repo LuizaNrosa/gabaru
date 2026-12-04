@@ -1,4 +1,5 @@
 "use client";
+import { trackAnalytics } from "@/lib/analytics";
 import { useMemo, useState } from "react";
 import { CarimboResultado } from "@/components/carimbo-resultado";
 import dadosJson from "@/data/etec-demanda-cortes.json";
@@ -117,7 +118,9 @@ export function NotaCorteTool() {
       return;
     }
     const n = Number(v);
-    if (Number.isFinite(n)) setAcertos(Math.min(50, Math.max(0, Math.round(n))));
+    if (!Number.isFinite(n)) return;
+    if (acertos === null) trackAnalytics("use_calculadora", {});
+    setAcertos(Math.min(50, Math.max(0, Math.round(n))));
   };
 
   if (!combo) return null;

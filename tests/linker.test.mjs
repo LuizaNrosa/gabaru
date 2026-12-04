@@ -31,9 +31,12 @@ test('limpeza do ISR preserva arquivos recentes',async()=>{
  await assert.rejects(access(join(dir,'old.html')));await access(join(dir,'new.html'));
  }finally{await rm(dir,{recursive:true,force:true})}
 });
-test('auditor rejeita lastmod ausente e URL duplicada entre partes',async()=>{
+test('auditor aceita lastmod omitido e rejeita formato inválido e URL duplicada entre partes',async()=>{
  const origin='http://127.0.0.1:3100';
- await assert.rejects(expandSitemaps(origin,async()=>new Response('<urlset><url><loc>https://gabaru.com.br/a</loc></url></urlset>')),/Lastmod/);
+ const undated='<urlset><url><loc>https://gabaru.com.br/a</loc><changefreq>monthly</changefreq><priority>0.8</priority></url></urlset>';
+ const {xmlStats}=await expandSitemaps(origin,async()=>new Response(undated));
+ assert.equal(xmlStats.validLastmod,0);
+ await assert.rejects(expandSitemaps(origin,async()=>new Response(undated.replace('</loc>','</loc><lastmod>inválido</lastmod>'))),/Lastmod/);
  const body='<urlset><url><loc>https://gabaru.com.br/a</loc><lastmod>2026-11-17T00:00:00.000Z</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url></urlset>';
  await assert.rejects(expandSitemaps(origin,async url=>new Response(url.endsWith('/sitemap.xml')?'<sitemapindex><loc>https://gabaru.com.br/one.xml</loc><loc>https://gabaru.com.br/two.xml</loc></sitemapindex>':body)),/duplicada/);
 });

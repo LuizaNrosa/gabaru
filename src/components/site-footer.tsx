@@ -22,6 +22,7 @@ export function SiteFooter() {
           <Link href="/pre-vestibulinho">Vestibulinhos</Link>
           <Link href="/pre-vestibular">Vestibulares</Link>
           <Link href="/enem">ENEM</Link>
+          <Link href="/etec">Vestibulinho ETEC</Link>
           <Link href="/concursos">Concursos</Link>
         </nav>
         <nav aria-label="Estudar">
@@ -30,6 +31,7 @@ export function SiteFooter() {
           <Link href="/nota-de-corte/fuvest">Nota de corte FUVEST</Link>
           <Link href="/nota-de-corte/unicamp">Nota de corte Unicamp</Link>
           <Link href="/provas">Acervo de provas</Link>
+          <Link href="/guia-etec">Guia gratuito da ETEC</Link>
           <Link href="/treino">Treino gratuito</Link>
           <Link href="/questoes">Banco de questões</Link>
           <Link href="/vestibulinho">Vestibulinhos por banca</Link>

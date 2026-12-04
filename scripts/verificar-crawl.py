@@ -4,6 +4,7 @@ import json
 import os
 import re
 import urllib.request
+from urllib.robotparser import RobotFileParser
 import xml.etree.ElementTree as ET
 from datetime import datetime
 from pathlib import Path
@@ -25,10 +26,12 @@ def verify_sitemaps():
     parts = [entry.text for entry in root.findall("s:sitemap/s:loc", NS)]
     assert len(parts) == len(set(parts)), "Partes duplicadas no índice"
 
+    editorial_dates = json.loads(Path("src/data/editorial/atualizacoes-publicas.json").read_text(encoding="utf-8"))
     seen = set()
+    dated = 0
     expected_parts = set()
     for family, records in manifest["families"].items():
-        expected = {ORIGIN + record["loc"]: record["lastmod"] for record in records}
+        expected = {ORIGIN + record["loc"]: editorial_dates.get(record["loc"]) for record in records}
         actual = {}
         for offset in range(0, len(records), 2000):
             index = offset // 2000
@@ -46,30 +49,49 @@ def verify_sitemaps():
                 lastmod = entry.findtext("s:lastmod", namespaces=NS)
                 assert url and url.startswith(ORIGIN + "/") and "?" not in url, url
                 assert url not in seen, f"URL duplicada: {url}"
-                assert lastmod, f"Sem lastmod: {url}"
-                datetime.fromisoformat(lastmod.replace("Z", "+00:00"))
+                if lastmod is not None:
+                    datetime.fromisoformat(lastmod.replace("Z", "+00:00"))
+                    dated += 1
                 seen.add(url)
                 actual[url] = lastmod
         assert actual == expected, f"URLs ou datas divergentes na família {family}"
         print(f"{family}: {len(actual)} URLs canônicas")
     assert set(parts) == expected_parts, "Índice aponta para partes inesperadas ou omite partes"
-    print(f"Sitemap: {len(parts)} partes e {len(seen)} URLs únicas")
+    print(f"Sitemap: {len(parts)} partes e {len(seen)} URLs únicas, {dated} com data editorial")
 
 
 def verify_robots_and_llms():
     robots = get("/robots.txt")
     for agent in ("Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot",
-                  "ClaudeBot", "Google-Extended", "PerplexityBot", "Amazonbot", "Applebot-Extended"):
+                  "ClaudeBot", "Claude-SearchBot", "Google-Extended", "PerplexityBot", "Amazonbot", "Applebot-Extended"):
         assert re.search(rf"^User-agent:\s*{re.escape(agent)}\s*$", robots, re.I | re.M), agent
     assert re.findall(r"^Sitemap:\s*(\S+)\s*$", robots, re.I | re.M) == [ORIGIN + "/sitemap.xml"]
     assert not re.search(r"^Host:", robots, re.I | re.M)
     for rule in ("/api/", "/painel", "/*?*sort=", "/*?*page=", "/*?*busca="):
         assert f"Disallow: {rule}" in robots
     assert not re.search(r"^Disallow:[ \t]*/[ \t]*$", robots, re.I | re.M)
-    for path in ("/llms.txt", "/llms-full.txt"):
-        body = get(path)
-        assert "# Gabaru" in body and ORIGIN in body, path
-    print("robots.txt e arquivos llms válidos")
+    parser = RobotFileParser()
+    parser.parse(robots.splitlines())
+    for agent in ("Googlebot", "Bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot"):
+        for path in ("/etec", "/guia-etec", "/provas/etec/2026-2", "/verificador"):
+            assert parser.can_fetch(agent, ORIGIN + path), (agent, path)
+        for path in ("/painel", "/api/v1/etec"):
+            assert not parser.can_fetch(agent, ORIGIN + path), (agent, path)
+
+    guide = get("/llms.txt")
+    assert re.match(r"^# Gabaru\n\n> ", guide), "Descrição Markdown ausente no llms.txt"
+    links = re.findall(r"^- \[([^\]]+)\]\((https://[^()\s]+)\)$", guide, re.M)
+    manifest = json.loads(Path("src/data/seo-publico.json").read_text(encoding="utf-8"))
+    expected = {
+        ORIGIN + item["loc"]
+        for family in ("hubs", "livros")
+        for item in manifest["families"][family]
+    } | {ORIGIN + "/llms-full.txt", ORIGIN + "/sitemap.xml"}
+    assert len(links) == len(expected), "Links duplicados ou ausentes no llms.txt"
+    assert {url for _label, url in links} == expected, "URLs fora do catálogo no llms.txt"
+    full = get("/llms-full.txt")
+    assert "# Gabaru" in full and ORIGIN in full
+    print(f"robots.txt e llms válidos. {len(links)} links no índice Markdown.")
 
 
 if __name__ == "__main__":

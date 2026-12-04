@@ -2,6 +2,6 @@
 *.pdf binary
 *.pdf.part* binary
 
-# Editorial attestations hash source JSON byte-for-byte.
+# Keep the canonical line endings used by editorial source hashes.
 src/data/*.json text eol=lf
 src/data/fontes-abertas/*.json text eol=lf

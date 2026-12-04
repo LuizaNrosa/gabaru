@@ -6,10 +6,10 @@ import { questionQuality,examQuality,contentFingerprint,N0,N1,N2 } from './lib/q
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const rescue=existsSync('src/data/editorial/resgate-v3.json')?read('src/data/editorial/resgate-v3.json').records:{};
-// Editorial source digests use the LF form stored by Git.
+// Hash the LF form stored by Git while preserving all other source bytes.
 function editorialSourceDigest(file) {
-  const source = readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
-  return createHash('sha256').update(source).digest('hex');
+  const source = readFileSync(file, 'latin1').replace(/\r\n/g, '\n');
+  return createHash('sha256').update(source, 'latin1').digest('hex');
 }
 const sourceHashes=new Map();
 function sourceHash(file){if(!/^src\/data\/(?:(?:etec|coluni|ifsc|ifsp)-exams\.json|fontes-abertas\/[a-z0-9-]+\.json)$/.test(file))return null;if(!sourceHashes.has(file))sourceHashes.set(file,editorialSourceDigest(file));return sourceHashes.get(file);}

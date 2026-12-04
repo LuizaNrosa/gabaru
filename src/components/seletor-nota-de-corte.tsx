@@ -24,7 +24,7 @@ type Opcao = { id: string; nome: string; ferramenta?: string; treino: string; de
 
 const opcoes: Record<Tipo, Opcao[]> = {
   vestibulinho: [
-    { id: "etec", nome: "ETEC", ferramenta: "/nota-de-corte#etec", treino: "/provas/etec", detalhe: "Compare com as combinações já verificadas." },
+    { id: "etec", nome: "ETEC", ferramenta: "/nota-de-corte/etec", treino: "/provas/etec", detalhe: "Compare com as combinações já verificadas." },
     { id: "coluni", nome: "COLUNI/UFV", ferramenta: "/nota-de-corte-coluni", treino: "/provas/coluni", detalhe: "Dados e cortes derivados das fontes disponíveis." },
     { id: "ifsc", nome: "IFSC", ferramenta: "/nota-de-corte-ifsc", treino: "/provas/ifsc", detalhe: "Consulte as edições e modalidades já conferidas." },
     { id: "cotuca", nome: "COTUCA", treino: "/provas", detalhe: "Confira cursos e vagas de 2027 e calcule a pontuação; corte em coleta." },
@@ -85,7 +85,7 @@ export function SeletorNotaDeCorte() {
           <Link href={selecionada.treino} className="gb-text-link">{selecionada.id === "ifba" ? "Ver disponibilidade" : "Treinar com provas"} →</Link>
         </div>
       </div>}
-      {selecionada?.id === "etec" && <div className="mt-7"><NotaCorteTool /></div>}
+      {selecionada?.id === "etec" && <div className="mt-7"><NotaCorteTool /><Link href="/nota-de-corte/etec" className="gb-text-link">Abrir página completa da ETEC</Link></div>}
       {selecionada && selecionada.id !== "etec" && selecionada.ferramenta && <div className="mt-7">
         <h3 className="mb-3 text-xl font-bold">Escolha seu objetivo · {selecionada.nome}</h3>
         {selecionada.id === "fuvest" && <NotaCorteFuvestTool />}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 262" role="img" aria-labelledby="title descr">
+<title id="title">Da potência ao custo na conta</title><desc id="descr">1.200 W são 1,2 kW. Quinze minutos por dia durante 30 dias dão 7,5 horas. A energia é 9 kWh, e o custo à tarifa de R$ 0,80 por kWh é R$ 7,20.</desc>
+<style>text{font-family:Arial,sans-serif;font-size:20px;fill:#202820}
+.head{font-weight:bold;font-size:24px}.detail{font-size:18px}.caption{font-size:17px}
+.wire{stroke:#252d24;stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.red{stroke:#a3281d;fill:none;stroke-width:4;stroke-linecap:round}
+.dash{stroke:#9b7f6b;stroke-dasharray:6 5;fill:none}.node{fill:#263329}
+.panel{fill:#fbf8ef;stroke:#baad96}.lit{fill:#f4dc9c;stroke:#252d24;stroke-width:3}
+.off{fill:#f2eee3;stroke:#252d24;stroke-width:3}</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#a3281d"/></marker></defs>
+<rect x="12" y="14" width="250" height="198" rx="14" class="panel"/>
+<text x="30" y="53" class="head" text-anchor="start">1. Potência</text>
+<text x="137" y="96" class="" text-anchor="middle">1.200 W</text>
+<text x="137" y="130" class="" text-anchor="middle">÷ 1.000</text>
+<text x="137" y="179" class="head" text-anchor="middle">1,2 kW</text>
+<rect x="300" y="14" width="250" height="198" rx="14" class="panel"/>
+<text x="318" y="53" class="head" text-anchor="start">2. Tempo no mês</text>
+<text x="425" y="96" class="" text-anchor="middle">15 min × 30 dias</text>
+<text x="425" y="130" class="" text-anchor="middle">450 min ÷ 60</text>
+<text x="425" y="179" class="head" text-anchor="middle">7,5 h</text>
+<rect x="588" y="14" width="250" height="198" rx="14" class="panel"/>
+<text x="606" y="53" class="head" text-anchor="start">3. Energia e custo</text>
+<text x="713" y="96" class="" text-anchor="middle">1,2 kW × 7,5 h</text>
+<text x="713" y="130" class="" text-anchor="middle">9 kWh × R$ 0,80/kWh</text>
+<text x="713" y="179" class="head" text-anchor="middle">R$ 7,20</text>
+<path d="M267 113h25" class="red" marker-end="url(#arrow)"/>
+<path d="M554 113h25" class="red" marker-end="url(#arrow)"/>
+<text x="425" y="242" class="detail" text-anchor="middle">Exemplo didático com tarifa hipotética.</text>
+</svg>

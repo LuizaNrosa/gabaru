@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 387" role="img" aria-labelledby="title descr">
+<title id="title">Série e paralelo: abertura em um dos caminhos</title><desc id="descr">Em cima, as chaves estão fechadas. Embaixo, a chave que representa uma interrupção no caminho de L1 está aberta. À esquerda L1 e L2 estão em um laço e ambas apagam. À direita L2 permanece ligada a A e B por seu ramo.</desc>
+<style>text{font-family:Arial,sans-serif;font-size:20px;fill:#202820}
+.head{font-weight:bold;font-size:24px}.detail{font-size:18px}.caption{font-size:17px}
+.wire{stroke:#252d24;stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.red{stroke:#a3281d;fill:none;stroke-width:4;stroke-linecap:round}
+.dash{stroke:#9b7f6b;stroke-dasharray:6 5;fill:none}.node{fill:#263329}
+.panel{fill:#fbf8ef;stroke:#baad96}.lit{fill:#f4dc9c;stroke:#252d24;stroke-width:3}
+.off{fill:#f2eee3;stroke:#252d24;stroke-width:3}</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#a3281d"/></marker></defs>
+<rect x="5" y="5" width="413" height="377" rx="14" class="panel"/>
+<text x="25" y="42" class="head" text-anchor="start">Em série</text>
+<path d="M198 190H80V104h28m39 0h32m34 0h48m34 0h58v86H214" class="wire"/>
+<path d="M198 170v40m16-32v24" class="wire"/><text x="186" y="232" class="" text-anchor="middle">+</text><text x="226" y="232" class="" text-anchor="middle">−</text>
+<circle cx="196" cy="104" r="17" class="lit"/><path d="M188 96l16 16m0-16l-16 16" class="wire"/><path d="M183 81l-4-7m17 4v-8m13 11l4-7" class="red"/>
+<circle cx="278" cy="104" r="17" class="lit"/><path d="M270 96l16 16m0-16l-16 16" class="wire"/><path d="M265 81l-4-7m17 4v-8m13 11l4-7" class="red"/>
+<text x="190" y="143" class="caption" text-anchor="start">L1</text>
+<text x="272" y="143" class="caption" text-anchor="start">L2</text>
+<path d="M108 104h39" class="wire"/>
+<circle cx="108" cy="104" r="5" class="node"/>
+<circle cx="147" cy="104" r="5" class="node"/>
+<path d="M198 336H80V250h28m39 0h32m34 0h48m34 0h58v86H214" class="wire"/>
+<path d="M198 316v40m16-32v24" class="wire"/><text x="186" y="378" class="" text-anchor="middle">+</text><text x="226" y="378" class="" text-anchor="middle">−</text>
+<circle cx="196" cy="250" r="17" class="off"/><path d="M188 242l16 16m0-16l-16 16" class="wire"/>
+<circle cx="278" cy="250" r="17" class="off"/><path d="M270 242l16 16m0-16l-16 16" class="wire"/>
+<text x="190" y="289" class="caption" text-anchor="start">L1</text>
+<text x="272" y="289" class="caption" text-anchor="start">L2</text>
+<path d="M108 250l30-16" class="wire"/>
+<circle cx="108" cy="250" r="5" class="node"/>
+<circle cx="147" cy="250" r="5" class="node"/>
+<rect x="432" y="5" width="413" height="377" rx="14" class="panel"/>
+<text x="452" y="42" class="head" text-anchor="start">Em paralelo</text>
+<path d="M625 190H507V104h60m0 52H507m286-52h-106m0 52h106m0-52v86H641" class="wire"/>
+<path d="M605 104h48m-86 52h86" class="wire"/>
+<circle cx="507" cy="156" r="5" class="node"/>
+<circle cx="793" cy="156" r="5" class="node"/>
+<path d="M625 170v40m16-32v24" class="wire"/><text x="613" y="232" class="" text-anchor="middle">+</text><text x="653" y="232" class="" text-anchor="middle">−</text>
+<text x="501" y="93" class="caption" text-anchor="start">A</text>
+<text x="796" y="93" class="caption" text-anchor="start">B</text>
+<text x="695" y="95" class="caption" text-anchor="start">L1</text>
+<text x="695" y="147" class="caption" text-anchor="start">L2</text>
+<circle cx="670" cy="104" r="17" class="lit"/><path d="M662 96l16 16m0-16l-16 16" class="wire"/><path d="M657 81l-4-7m17 4v-8m13 11l4-7" class="red"/>
+<circle cx="670" cy="156" r="17" class="lit"/><path d="M662 148l16 16m0-16l-16 16" class="wire"/><path d="M657 133l-4-7m17 4v-8m13 11l4-7" class="red"/>
+<path d="M567 104h38" class="wire"/>
+<circle cx="567" cy="104" r="5" class="node"/>
+<circle cx="605" cy="104" r="5" class="node"/>
+<path d="M625 336H507V250h60m0 52H507m286-52h-106m0 52h106m0-52v86H641" class="wire"/>
+<path d="M605 250h48m-86 52h86" class="wire"/>
+<circle cx="507" cy="302" r="5" class="node"/>
+<circle cx="793" cy="302" r="5" class="node"/>
+<path d="M625 316v40m16-32v24" class="wire"/><text x="613" y="378" class="" text-anchor="middle">+</text><text x="653" y="378" class="" text-anchor="middle">−</text>
+<text x="501" y="239" class="caption" text-anchor="start">A</text>
+<text x="796" y="239" class="caption" text-anchor="start">B</text>
+<text x="695" y="241" class="caption" text-anchor="start">L1</text>
+<text x="695" y="293" class="caption" text-anchor="start">L2</text>
+<circle cx="670" cy="250" r="17" class="off"/><path d="M662 242l16 16m0-16l-16 16" class="wire"/>
+<circle cx="670" cy="302" r="17" class="lit"/><path d="M662 294l16 16m0-16l-16 16" class="wire"/><path d="M657 279l-4-7m17 4v-8m13 11l4-7" class="red"/>
+<path d="M567 250l29-16" class="wire"/>
+<circle cx="567" cy="250" r="5" class="node"/>
+<circle cx="605" cy="250" r="5" class="node"/>
+</svg>

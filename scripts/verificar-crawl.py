@@ -41,6 +41,8 @@ def verify_sitemaps():
             assert 0 < len(entries) <= 2000, path
             for entry in entries:
                 url = entry.findtext("s:loc", namespaces=NS)
+                if url == ORIGIN:
+                    url += "/"
                 lastmod = entry.findtext("s:lastmod", namespaces=NS)
                 assert url and url.startswith(ORIGIN + "/") and "?" not in url, url
                 assert url not in seen, f"URL duplicada: {url}"

@@ -6,11 +6,16 @@ import { questionQuality,examQuality,contentFingerprint,N0,N1,N2 } from './lib/q
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const rescue=existsSync('src/data/editorial/resgate-v3.json')?read('src/data/editorial/resgate-v3.json').records:{};
+// Hash the LF form stored by Git while preserving all other source bytes.
+function editorialSourceDigest(file) {
+  const source = readFileSync(file, 'latin1').replace(/\r\n/g, '\n');
+  return createHash('sha256').update(source, 'latin1').digest('hex');
+}
 const sourceHashes=new Map();
-function sourceHash(file){if(!/^src\/data\/(?:(?:etec|coluni|ifsc|ifsp)-exams\.json|fontes-abertas\/[a-z0-9-]+\.json)$/.test(file))return null;if(!sourceHashes.has(file))sourceHashes.set(file,createHash('sha256').update(readFileSync(file)).digest('hex'));return sourceHashes.get(file);}
+function sourceHash(file){if(!/^src\/data\/(?:(?:etec|coluni|ifsc|ifsp)-exams\.json|fontes-abertas\/[a-z0-9-]+\.json)$/.test(file))return null;if(!sourceHashes.has(file))sourceHashes.set(file,editorialSourceDigest(file));return sourceHashes.get(file);}
 const tier=level=>level===N2?'tier-2-completa':level===N1?'tier-1-gabarito-oficial':'tier-0-quarentena';
 const massive=existsSync('src/data/editorial/promocoes-massivas.json')?read('src/data/editorial/promocoes-massivas.json').records:{};
-const massiveHashes=new Map();function massiveSource(file){if(!/^src\/data\/[a-z0-9-]+\.json$/.test(file))return null;if(!massiveHashes.has(file))massiveHashes.set(file,createHash('sha256').update(readFileSync(file)).digest('hex'));return massiveHashes.get(file);}
+const massiveHashes=new Map();function massiveSource(file){if(!/^src\/data\/[a-z0-9-]+\.json$/.test(file))return null;if(!massiveHashes.has(file))massiveHashes.set(file,editorialSourceDigest(file));return massiveHashes.get(file);}
 const editorial=read('src/data/editorial/resolucoes.json');
 const bloqueios=read('src/data/editorial/bloqueios-catalogo.json');
 const ingestion=new Map();if(existsSync('src/data/ingestao'))for(const file of readdirSync('src/data/ingestao').filter(f=>f.endsWith('.json')).sort()){const d=read('src/data/ingestao/'+file);for(const [id,q]of Object.entries(d.aceitas??{}))ingestion.set(id,q);}

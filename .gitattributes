@@ -1,3 +1,7 @@
 # Preserve official document bytes and avoid treating PDF chunks as source text.
 *.pdf binary
 *.pdf.part* binary
+
+# Keep the canonical line endings used by editorial source hashes.
+src/data/*.json text eol=lf
+src/data/fontes-abertas/*.json text eol=lf

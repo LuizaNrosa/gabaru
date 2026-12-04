@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 335" role="img" aria-labelledby="title descr">
+<title id="title">Chave fechada e chave aberta</title><desc id="descr">A pilha fica na parte inferior de cada laço. Em cima fica a lâmpada. Na direita do laço está a chave. Quando a chave fecha, o circuito conduz corrente. Quando abre, interrompe o percurso e a lâmpada apaga.</desc>
+<style>text{font-family:Arial,sans-serif;font-size:20px;fill:#202820}
+.head{font-weight:bold;font-size:24px}.detail{font-size:18px}.caption{font-size:17px}
+.wire{stroke:#252d24;stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.red{stroke:#a3281d;fill:none;stroke-width:4;stroke-linecap:round}
+.dash{stroke:#9b7f6b;stroke-dasharray:6 5;fill:none}.node{fill:#263329}
+.panel{fill:#fbf8ef;stroke:#baad96}.lit{fill:#f4dc9c;stroke:#252d24;stroke-width:3}
+.off{fill:#f2eee3;stroke:#252d24;stroke-width:3}</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#a3281d"/></marker></defs>
+<rect x="5" y="5" width="413" height="325" rx="14" class="panel"/>
+<text x="27" y="40" class="head" text-anchor="start">Chave fechada</text>
+<path d="M175 245H83V110H166M200 110H332V150m0 50v45H191" class="wire"/>
+<path d="M175 225v40m16-32v24" class="wire"/><text x="163" y="287" class="" text-anchor="middle">+</text><text x="203" y="287" class="" text-anchor="middle">−</text>
+<circle cx="183" cy="110" r="17" class="lit"/><path d="M175 102l16 16m0-16l-16 16" class="wire"/><path d="M170 87l-4-7m17 4v-8m13 11l4-7" class="red"/>
+<circle cx="332" cy="150" r="5" class="node"/>
+<circle cx="332" cy="200" r="5" class="node"/>
+<path d="M332 200V150" class="wire"/>
+<text x="228" y="105" class="detail" text-anchor="start">Lâmpada</text>
+<text x="218" y="235" class="detail" text-anchor="start">Pilha</text>
+<text x="243" y="198" class="caption" text-anchor="start">Interruptor</text>
+<text x="27" y="306" class="detail" text-anchor="start">Há corrente. A lâmpada acende.</text>
+<path d="M106 110H151" class="red" marker-end="url(#arrow)"/>
+<rect x="432" y="5" width="413" height="325" rx="14" class="panel"/>
+<text x="454" y="40" class="head" text-anchor="start">Chave aberta</text>
+<path d="M602 245H510V110H593M627 110H759V150m0 50v45H618" class="wire"/>
+<path d="M602 225v40m16-32v24" class="wire"/><text x="590" y="287" class="" text-anchor="middle">+</text><text x="630" y="287" class="" text-anchor="middle">−</text>
+<circle cx="610" cy="110" r="17" class="off"/><path d="M602 102l16 16m0-16l-16 16" class="wire"/>
+<circle cx="759" cy="150" r="5" class="node"/>
+<circle cx="759" cy="200" r="5" class="node"/>
+<path d="M759 200l-30-42" class="wire"/>
+<text x="655" y="105" class="detail" text-anchor="start">Lâmpada</text>
+<text x="645" y="235" class="detail" text-anchor="start">Pilha</text>
+<text x="670" y="198" class="caption" text-anchor="start">Interruptor</text>
+<text x="454" y="306" class="detail" text-anchor="start">Sem corrente no laço. A lâmpada apaga.</text>
+</svg>

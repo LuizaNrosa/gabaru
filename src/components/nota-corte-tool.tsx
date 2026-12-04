@@ -68,8 +68,7 @@ export function NotaCorteTool() {
   const [unidade, setUnidade] = useState(primeira.unidade);
   const [curso, setCurso] = useState(primeira.curso);
   const [turno, setTurno] = useState(primeira.turno);
-  const [acertos, setAcertos] = useState(40);
-  const [informouAcertos, setInformouAcertos] = useState(false);
+  const [acertos, setAcertos] = useState<number | null>(null);
   const [bonusPublica, setBonusPublica] = useState(false);
   const [bonusAfro, setBonusAfro] = useState(false);
 
@@ -93,7 +92,7 @@ export function NotaCorteTool() {
   const combo = doCurso.find((c) => c.turno === turno) ?? doCurso[0];
 
   const fator = 1 + (bonusAfro ? 0.03 : 0) + (bonusPublica ? 0.1 : 0);
-  const nf = acertos * fator;
+  const nf = acertos === null ? null : acertos * fator;
   const corte = combo?.corte ?? null;
   const necessarios = corte ? Math.ceil(corte.notaCorte / fator - 1e-9) : null;
 
@@ -113,7 +112,10 @@ export function NotaCorteTool() {
     if (primeiroTurno) setTurno(primeiroTurno.turno);
   };
   const aoMudarAcertos = (v: string) => {
-    setInformouAcertos(true);
+    if (v === "") {
+      setAcertos(null);
+      return;
+    }
     const n = Number(v);
     if (Number.isFinite(n)) setAcertos(Math.min(50, Math.max(0, Math.round(n))));
   };
@@ -243,7 +245,8 @@ export function NotaCorteTool() {
                 min={0}
                 max={50}
                 step={1}
-                value={acertos}
+                value={acertos ?? 40}
+                aria-valuetext={acertos === null ? "Nenhum valor informado. Posição inicial: 40" : undefined}
                 onChange={(e) => aoMudarAcertos(e.target.value)}
                 className="w-full accent-stamp"
               />
@@ -251,7 +254,7 @@ export function NotaCorteTool() {
                 type="number"
                 min={0}
                 max={50}
-                value={acertos}
+                value={acertos ?? ""}
                 onChange={(e) => aoMudarAcertos(e.target.value)}
                 aria-label="Acertos (número)"
                 className="min-h-12 w-20 rounded-md border border-n3 bg-paper px-3 text-center text-lg font-bold"
@@ -283,22 +286,28 @@ export function NotaCorteTool() {
               </label>
             </div>
           </div>
-          <div className="rounded-md border-2 border-ink bg-paper p-4 text-center">
+          <div className="rounded-md border-2 border-ink bg-paper p-4 text-center" role="status">
             <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-n4">
               Sua nota final projetada
             </p>
-            <p className="mt-1 text-4xl font-bold tracking-tight">{fmt(nf)}</p>
-            <p className="mt-1 text-xs text-n5">
-              NF = {acertos} acertos × {fmt(fator)}
-              {bonusPublica || bonusAfro
-                ? ` (com ${[
-                    bonusPublica && "+10%",
-                    bonusAfro && "+3%",
-                  ]
-                    .filter(Boolean)
-                    .join(" e ")})`
-                : " (sem pontuação acrescida)"}
-            </p>
+            {nf === null ? (
+              <p className="mt-2 text-sm text-n5">Informe seus acertos para calcular a projeção.</p>
+            ) : (
+              <>
+                <p className="mt-1 text-4xl font-bold tracking-tight">{fmt(nf)}</p>
+                <p className="mt-1 text-xs text-n5">
+                NF = {acertos} acertos × {fmt(fator)}
+                {bonusPublica || bonusAfro
+                  ? ` (com ${[
+                      bonusPublica && "+10%",
+                      bonusAfro && "+3%",
+                    ]
+                      .filter(Boolean)
+                      .join(" e ")})`
+                  : " (sem pontuação acrescida)"}
+                </p>
+              </>
+            )}
           </div>
         </div>
       </fieldset>
@@ -306,7 +315,7 @@ export function NotaCorteTool() {
       <div className="mt-8" aria-live="polite">
         {corte ? (
           <div>
-            {informouAcertos ? <CarimboResultado resultado={acertos} referencia={necessarios} margemProximidade={5} unidade="acertos" treinoHref="/provas/etec" /> : <p className="gb-notice">Informe seus acertos para comparar com a referência desta seleção.</p>}
+            {acertos !== null ? <CarimboResultado resultado={acertos} referencia={necessarios} margemProximidade={5} unidade="acertos" treinoHref="/provas/etec" /> : <p className="gb-notice">Informe seus acertos para comparar com a referência desta seleção.</p>}
             <p className="mt-4 text-sm text-n5">Referência: nota final {fmt(corte.notaCorte)} na edição {edicaoLabel(corte.edicao)}, conforme a lista oficial para {combo.curso} · {combo.unidade} · {combo.turno}. A quantidade de acertos necessária considera a pontuação acrescida selecionada.</p>
             {corte.fonteUrl && <p className="mt-2 text-xs text-n4">Fonte: <a className="underline" href={corte.fonteUrl} target="_blank" rel="noopener noreferrer">lista de classificação oficial arquivada ↗</a>.</p>}
           </div>

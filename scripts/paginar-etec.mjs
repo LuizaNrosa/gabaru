@@ -1,14 +1,14 @@
 import { createCanvas } from '@napi-rs/canvas';
 import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { mkdir, readFile, rename, stat, writeFile } from 'node:fs/promises';
-import { dirname, join, resolve, sep } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 
 const pdfjs = dirname(dirname(dirname(fileURLToPath(import.meta.resolve('pdfjs-dist/legacy/build/pdf.mjs')))));
-const cMapUrl = join(pdfjs, 'cmaps') + sep;
-const standardFontDataUrl = join(pdfjs, 'standard_fonts') + sep;
-const wasmUrl = join(pdfjs, 'wasm') + sep;
+const cMapUrl = join(pdfjs, 'cmaps') + '/';
+const standardFontDataUrl = join(pdfjs, 'standard_fonts') + '/';
+const wasmUrl = join(pdfjs, 'wasm') + '/';
 
 export const etecPdfCache = resolve('.next/cache/etec-pdfs');
 

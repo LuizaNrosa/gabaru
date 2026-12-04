@@ -135,9 +135,9 @@ a {
   padding-block: 76px 80px;
 }
 .gb-eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 750;
-  letter-spacing: 1.5px;
+  letter-spacing: 1.4px;
   display: flex;
   gap: 9px;
   align-items: center;
@@ -200,7 +200,7 @@ a {
   font-weight: 650;
 }
 .gb-footnote {
-  font-size: 11px;
+  font-size: 12px;
   color: #6f675a;
   margin-top: 18px;
 }
@@ -509,7 +509,7 @@ a {
   margin-top: 44px;
 }
 .gb-planned {
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: #4c463d;
 }
@@ -619,7 +619,7 @@ a {
     min-height: 44px;
   }
   .gb-announcement {
-    font-size: 10px;
+    font-size: 12px;
     padding-inline: 15px;
   }
   .gb-hero {
@@ -648,7 +648,7 @@ a {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 15px;
-    font-size: 10px;
+    font-size: 12px;
   }
   .gb-facts span:before {
     margin-right: 6px;
@@ -784,7 +784,7 @@ a {
   letter-spacing: -1px;
 }
 .gb-auth input {
-  border-color: #b3a888;
+  border-color: var(--gbr-borda-controle);
   border-radius: 5px;
   padding: 14px;
   min-height: 52px;
@@ -843,7 +843,7 @@ a {
 .gb-footer-bottom {
   border-top: 1px solid #d8cfb6;
   padding-block: 20px;
-  font-size: 11px;
+  font-size: 12px;
   color: #4c463d;
 }
 main:not(.gb-home) h2 {
@@ -1000,7 +1000,12 @@ summary {
 }
 
 /* Caderno editorial v2: extensão da identidade papel + carimbo. */
-:root { --reading-paper:var(--color-paper); --reading-ink:var(--color-ink); --reading-muted:#4c463d; --reading-border:#c7bda9; --reading-accent:var(--color-stamp-ink); --reading-measure:70ch; }
+:root {
+  /* 1.4.11 (contraste de não-texto): borda mínima 3:1 de campos e controles.
+     #8a7d66 passa em todos os fundos do sistema (papel, branco, elevado, v2):
+     3,33:1–4,03:1. Não usar #a79c86/#b3a888/#c7bda9 em bordas de campos. */
+  --gbr-borda-controle: #8a7d66;
+  --reading-paper:var(--color-paper); --reading-ink:var(--color-ink); --reading-muted:#4c463d; --reading-border:#c7bda9; --reading-accent:var(--color-stamp-ink); --reading-measure:70ch; }
 html { scroll-padding-block-start:7rem; }
 .v2-page { padding-block:3rem 5rem; }
 .v2-lead { max-width:var(--reading-measure); font-size:1.125rem; line-height:1.65; margin-block:1.5rem 2rem; }
@@ -1047,7 +1052,7 @@ html { scroll-padding-block-start:7rem; }
 .v2-numbers,.v2-clock { font-variant-numeric:tabular-nums; }
 .v2-clock { display:flex; gap:.5rem; align-items:center; font-size:1.5rem; margin-block:1rem; }
 .v2-question-nav { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.5rem; margin-block:1.5rem; max-height:40vh; overflow-y:auto; padding:4px; }
-.v2-question-nav button { min-width:44px; min-height:44px; border:1px solid #a79c86; border-radius:.25rem; background:var(--color-paper); cursor:pointer; font-variant-numeric:tabular-nums; }
+.v2-question-nav button { min-width:44px; min-height:44px; border:1px solid var(--gbr-borda-controle); border-radius:.25rem; background:var(--color-paper); cursor:pointer; font-variant-numeric:tabular-nums; }
 .v2-question-nav button[aria-current] { border:2px solid var(--reading-accent); }
 .v2-question-nav small { display:block; color:var(--reading-accent); }
 .v2-answer-sheet table,.v2-table { width:100%; border-collapse:collapse; text-align:start; margin-block:1.5rem; }
@@ -1058,7 +1063,7 @@ html { scroll-padding-block-start:7rem; }
 .v2-editorial { padding:1.5rem; background:#efe9db; border-radius:.5rem; margin-block:2rem; max-width:70ch; line-height:1.7; }
 .v2-filters { padding:1.5rem; background:#efe9db; border-radius:.75rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:1rem; margin-block:2rem; }
 .v2-filters label { display:flex; flex-direction:column; gap:.5rem; font-weight:600; }
-.v2-filters input,.v2-filters select { min-height:44px; width:100%; min-width:0; border:1px solid #a79c86; border-radius:.375rem; background:var(--reading-paper); padding:.75rem; font-size:1rem; color:var(--reading-ink); }
+.v2-filters input,.v2-filters select { min-height:44px; width:100%; min-width:0; border:1px solid var(--gbr-borda-controle); border-radius:.375rem; background:var(--reading-paper); padding:.75rem; font-size:1rem; color:var(--reading-ink); }
 .v2-results { list-style:none; display:grid; gap:1rem; }
 .v2-result { background:var(--reading-paper); border:1px solid var(--reading-border); border-radius:.5rem; padding:1.5rem; }
 .v2-result h2,.v2-result h3 { font-size:1.125rem; font-weight:700; margin-block:.5rem; }
@@ -1085,7 +1090,7 @@ html { scroll-padding-block-start:7rem; }
   .gb-menu-toggle { display:block; font-size:12px; font-weight:650; min-width:44px; min-height:44px; }
 }
 .v2-budget { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; margin-block:1rem; }
-.v2-budget input { width:6rem; min-height:44px; border:1px solid var(--reading-border); border-radius:.375rem; padding:.5rem; font-size:1rem; background:var(--reading-paper); }
+.v2-budget input { width:6rem; min-height:44px; border:1px solid var(--gbr-borda-controle); border-radius:.375rem; padding:.5rem; font-size:1rem; background:var(--reading-paper); }
 @container site-header (max-width:380px) {
   .gb-nav { padding-inline:16px; gap:10px; }
 }
@@ -1256,3 +1261,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .gb-apostila .gb-figura img { display:block; inline-size:100%; max-inline-size:560px; block-size:auto; margin-inline:auto; }
 .gb-apostila .gb-figura figcaption { margin-block-start:10px; font-size:.9rem; color:var(--color-ink-muted); text-align:center; }
 .gb-apostila .v2-math .katex-display { margin-block:16px; overflow-x:auto; overflow-y:hidden; }
+
+/* 1.4.11 (borda de campos ≥3:1): rede de segurança para todos os campos de
+   formulário que usem bordas neutras claras (border-n1/n2/n3 = #efe9db a
+   #a79c86, 1,4:1–2,4:1). O Tailwind v4 empacota as utilities em @layer; esta
+   regra, fora de camada, sobrepõe as classes de borda sem afetar o estado
+   :focus-visible (que continua com a borda de foco definida por utility). */
+select:where(.border-n1, .border-n2, .border-n3):not(:focus-visible),
+input:where(
+    [type="text"],
+    [type="search"],
+    [type="email"],
+    [type="password"],
+    [type="number"],
+    [type="url"],
+    [type="tel"]
+  ):where(.border-n1, .border-n2, .border-n3):not(:focus-visible),
+textarea:where(.border-n1, .border-n2, .border-n3):not(:focus-visible) {
+  border-color: var(--gbr-borda-controle);
+}

@@ -18,9 +18,17 @@ export default function EtecPage() {
         <div className="gb-actions">
           <Link href="/provas/etec" className="gb-button">Consultar o catálogo de provas</Link>
           <Link href="/nota-de-corte/etec" className="gb-text-link">Consultar nota de corte e demanda</Link>
+          <Link href="/quanto-custa-cursinho-etec" className="gb-text-link">Comparar custos de cursinhos</Link>
         </div>
         <p className="gb-footnote">{exams.length} cadernos no catálogo do Gabaru.</p>
       </PageHero>
+      <section className={`${CONTAINER} py-6`} aria-labelledby="etec-cidades">
+        <h2 id="etec-cidades" className="gb-section-title">ETEC por cidade</h2>
+        <ul className="mt-4 flex flex-wrap gap-4">
+          <li><Link href="/etec/sao-jose-dos-campos" className="gb-text-link">São José dos Campos</Link></li>
+          <li><Link href="/etec/campinas" className="gb-text-link">Campinas</Link></li>
+        </ul>
+      </section>
       <PreparacaoLink objetivo="etec" />
       <section className={`${CONTAINER} py-10`} aria-labelledby="etec-acompanhamento">
         <div className="rounded-lg border border-n2 bg-gold-soft p-6 sm:p-8">

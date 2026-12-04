@@ -13,7 +13,7 @@ module.exports={
  // The business catalog is the sole allowlist, including dynamically rendered routes.
  transform:async()=>null,
  additionalPaths:async()=>isIndex?[]:manifest.families[kind].map(({loc,lastmod,changefreq,priority})=>({loc,lastmod,changefreq,priority})),
- robotsTxtOptions:{includeNonIndexSitemaps:false,additionalSitemaps:isIndex?children:[],policies:['*','Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','GPTBot','ClaudeBot','Claude-SearchBot','Google-Extended','PerplexityBot'].map(userAgent=>({userAgent,allow:'/',disallow})),
+ robotsTxtOptions:{includeNonIndexSitemaps:false,additionalSitemaps:isIndex?children:[],policies:['*','Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','GPTBot','ClaudeBot','Claude-SearchBot','Google-Extended','PerplexityBot','Amazonbot','Applebot-Extended'].map(userAgent=>({userAgent,allow:'/',disallow})),
  // next-sitemap uses additionalSitemaps for the index too. Advertise only that index in robots.
- transformRobotsTxt:async(_config,robots)=>robots.split('\n').filter(line=>!line.startsWith('Sitemap:')).join('\n').trim()+'\n\nSitemap: https://gabaru.com.br/sitemap.xml\n'}
+ transformRobotsTxt:async(_config,robots)=>robots.split('\n').filter(line=>!/^(?:sitemap|host):/i.test(line)).join('\n').trim()+'\n\nSitemap: https://gabaru.com.br/sitemap.xml\n'}
 };

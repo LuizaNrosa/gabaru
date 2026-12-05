@@ -19,6 +19,28 @@ export default async function Page({params}:Props){const q=questaoPorSlug.get((a
  {q.nivelQualidade!=='nivel-0-quarentena' && verificationBySlug.get(q.slug)?.gabaritoOficial === q.correta &&
   <p><Link className="gb-text-link underline" data-analytics-verification={q.slug} href={"/verificado/" + q.slug}>Ver evidência do gabarito conferido</Link></p>}
  <QuestionWorkspace id={q.id} questions={[q]} durationMinutes={5}/><EditorialByline source={q.fonte} complete={q.nivelQualidade==='nivel-2-resolucao-comentada'} official={q.nivelQualidade==='nivel-1-gabarito-oficial'}/>
+ {q.slug === 'enem-2025-d2-q167' && (
+  <details className="my-6">
+   <summary className="cursor-pointer font-semibold">Ver a resolução em vídeo e texto</summary>
+   <video
+    aria-label="Resolução visual da questão sobre tarifa de água"
+    className="mt-4 h-auto w-full max-w-2xl"
+    controls
+    playsInline
+    preload="none"
+    poster="/videoaulas/pilotos/enem-2025-d2-q167.png"
+   >
+    <source src="/videoaulas/pilotos/enem-2025-d2-q167.mp4" type="video/mp4" />
+   </video>
+   <p className="mt-4 font-semibold">Transcrição do vídeo</p>
+   <ol className="list-decimal space-y-2 pl-6">
+    <li>O eixo horizontal mostra o consumo em metros cúbicos e o vertical mostra o valor em reais. Até 5 m³, a tarifa é de R$ 40 e o gráfico fica horizontal.</li>
+    <li>Depois de 5 m³, cada metro cúbico excedente acrescenta R$ 12. O gráfico sobe a partir do ponto de consumo 5 m³ e valor R$ 40.</li>
+    <li>Com 7 m³, há 2 m³ excedentes. O total é R$ 40 + 2 × R$ 12 = R$ 64.</li>
+    <li>Para x maior que 5, o excesso é x − 5 e o valor é V = 40 + 12(x − 5) = 12x − 20. A resposta é a alternativa A.</li>
+   </ol>
+  </details>
+ )}
  {exam&&<Link className="v2-source" href={exam.href}>Abrir o caderno completo: {exam.titulo}</Link>}
  {related.length>0&&<section aria-labelledby="relacionadas-titulo"><h2 id="relacionadas-titulo" className="v2-subtitle">Continue no mesmo assunto</h2><ul className="v2-results mt-5">{related.map(r=><li className="v2-result" key={r.id}><Link href={`/questoes/${r.slug}`}>{r.banca.toUpperCase()} {r.ano} · Questão {r.numero}: {r.tema}</Link></li>)}</ul></section>}
  </main>;

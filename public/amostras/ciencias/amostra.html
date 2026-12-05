@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Como ler um gráfico de posição e tempo</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+<meta name="description" content="Aprenda a interpretar um gráfico de posição e tempo e calcular distância, deslocamento, rapidez média e velocidade média. Amostra gratuita de Ciências do Gabaru.">
+<link rel="canonical" href="https://gabaru.com.br/amostras/ciencias/amostra.html">
+
+
+
+<style type="text/css">body {
+max-width: 46rem;
+margin: 0 auto;
+padding: 1.25rem;
+color: #202820;
+background: #fbfaf5;
+font: 1rem/1.65 system-ui, sans-serif;
+}
+h1, h2 { font-family: Georgia, serif; color: #223c2d; line-height: 1.2; }
+figure { margin: 1rem 0; }
+img { max-width: 100%; height: auto; }
+figcaption { margin-top: 0.5rem; }
+a { color: #315941; }
+a:focus-visible { outline: 3px solid #294a37; outline-offset: 3px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #8a978a; padding: 0.4rem; }
+</style>
+</head>
+
+<body>
+
+<main id="conteudo-principal">
+<p><a href="/livros">Voltar à biblioteca do Gabaru</a> · <a href="amostra.pdf">Baixar a amostra em PDF</a></p>
+
+
+<header id="title-block-header">
+<h1 class="title">Como ler um gráfico de posição e tempo</h1>
+<p class="subtitle">Gabaru · Amostra da apostila de Ciências</p>
+
+</header>
+
+
+<h2 id="o-que-cada-eixo-mede">O que cada eixo mede</h2>
+<p>Imagine um carrinho numa pista reta marcada em metros. A posição informa em que marca da pista ele está. Para localizar o carrinho, leia o tempo no <strong>eixo horizontal</strong>, em segundos (s). Depois suba até a linha do gráfico e leia a posição no <strong>eixo vertical</strong>, em metros (m). No instante inicial, 0 s, o carrinho já está na marca de 2 m.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img role="img" aria-label="Dois segmentos ligam os pontos (0 s, 2 m), (4 s, 14 m) e (6 s, 8 m). O primeiro sobe e o segundo desce." src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+UGVyY3Vyc28gZSBncsOhZmljbyBwb3Npw6fDo28gcG9yIHRlbXBvPC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYyI+TyBjYXJyaW5obyBwYXJ0ZSBkYSBwb3Npw6fDo28gMiBtLCBhdGluZ2UgMTQgbSBlbSA0IHMgZSB2b2x0YSBhIDggbSBlbSA2IHMuIE8gcHJpbWVpcm8gc2VnbWVudG8gZG8gZ3LDoWZpY28gdGVtIGluY2xpbmHDp8OjbyBwb3NpdGl2YSBlIG8gc2VndW5kbyB0ZW0gaW5jbGluYcOnw6NvIG5lZ2F0aXZhLjwvZGVzYz4KICA8ZGVmcz4KICAgIDxtYXJrZXIgaWQ9ImFycm93IiBtYXJrZXJXaWR0aD0iOSIgbWFya2VySGVpZ2h0PSI5IiByZWZYPSI2IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iIG1hcmtlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgMEw4IDRMMCA4WiIgZmlsbD0iIzI0MmMyNCIvPjwvbWFya2VyPgogICAgPG1hcmtlciBpZD0icmVkIiBtYXJrZXJXaWR0aD0iMTEiIG1hcmtlckhlaWdodD0iMTEiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byIgbWFya2VyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNMCAwTDEwIDVMMCAxMFoiIGZpbGw9IiNhNzI4MWIiLz48L21hcmtlcj4KICA8L2RlZnM+CiAgPHN0eWxlPnRleHR7Zm9udC1mYW1pbHk6QXJpYWwsc2Fucy1zZXJpZjtmaWxsOiMyMDI2MjA7Zm9udC1zaXplOjE5cHh9IC5zbWFsbHtmb250LXNpemU6MTZweH0gLmxhYmVse2ZvbnQtd2VpZ2h0OmJvbGR9IC5tdXRlZHtmaWxsOiM2MzRlM2F9IC5saW5le3N0cm9rZTojMjQyYzI0O3N0cm9rZS13aWR0aDoyO2ZpbGw6bm9uZX0gLmd1aWRle2ZpbGw6bm9uZTtzdHJva2U6I2I2YWE5NTtzdHJva2Utd2lkdGg6MS40O3N0cm9rZS1kYXNoYXJyYXk6NCA1fSAuYWNjZW50e3N0cm9rZTojYTcyODFiO3N0cm9rZS13aWR0aDo0O2ZpbGw6bm9uZX0gLnRyYWNre3N0cm9rZTojMmY1OTQ4O3N0cm9rZS13aWR0aDo0O2ZpbGw6bm9uZX08L3N0eWxlPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI3OTgiIGhlaWdodD0iNDIwIiByeD0iMTUiIGZpbGw9IiNmYmY4ZWYiIHN0cm9rZT0iI2I2YWE5NSIvPgogIDx0ZXh0IHg9IjQzIiB5PSIzMCIgY2xhc3M9ImxhYmVsIj5QZXJjdXJzbyBuYSBwaXN0YTwvdGV4dD4KICA8cGF0aCBjbGFzcz0ibGluZSIgZD0iTTg3IDg3SDcwOCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz4KICA8cGF0aCBjbGFzcz0ibGluZSIgZD0iTTE1MiA4MHYxNG0yMTUtMTR2MTRtMjE1LTE0djE0Ii8+CiAgPHRleHQgeD0iMTUyIiB5PSIxMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjIgbTwvdGV4dD48dGV4dCB4PSIzNjciIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+OCBtPC90ZXh0Pjx0ZXh0IHg9IjU4MiIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xNCBtPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJhY2NlbnQiIGQ9Ik0xNTIgNTVINTgxIiBtYXJrZXItZW5kPSJ1cmwoI3JlZCkiLz4KICA8dGV4dCB4PSIzNTUiIHk9IjQ4IiBjbGFzcz0ic21hbGwiPklkYTogMTIgbTwvdGV4dD4KICA8cGF0aCBjbGFzcz0idHJhY2siIGQ9Ik01ODAgMTMzSDM2OCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz4KICA8dGV4dCB4PSI0NzUiIHk9IjE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InNtYWxsIj5Wb2x0YTogNiBtPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJndWlkZSIgZD0iTTQzIDE3MUg3NTkiLz4KICA8dGV4dCB4PSI0MyIgeT0iMjAzIiBjbGFzcz0ibGFiZWwiPlBvc2nDp8OjbyDDlyB0ZW1wbzwvdGV4dD4KICA8dGV4dCB4PSIxMDUiIHk9IjIzMiIgY2xhc3M9InNtYWxsIj5Qb3Npw6fDo28gKG0pPC90ZXh0PgogIDxwYXRoIGNsYXNzPSJsaW5lIiBkPSJNMjE5IDM2N0g3MDkiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHBhdGggY2xhc3M9ImxpbmUiIGQ9Ik0yMTkgMzY3VjIyMiIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz4KICA8cGF0aCBjbGFzcz0iZ3VpZGUiIGQ9Ik0yMTkgMjM5SDQ5OVYzNjdNMjE5IDI5NEg2MzlWMzY3TTIxOSAzNDlINjM5Ii8+CiAgPHBhdGggY2xhc3M9ImFjY2VudCIgZD0iTTIxOSAzNDlMNDk5IDIzOUw2MzkgMjk0Ii8+CiAgPGcgZmlsbD0iI2E3MjgxYiI+PGNpcmNsZSBjeD0iMjE5IiBjeT0iMzQ5IiByPSI1Ii8+PGNpcmNsZSBjeD0iNDk5IiBjeT0iMjM5IiByPSI1Ii8+PGNpcmNsZSBjeD0iNjM5IiBjeT0iMjk0IiByPSI1Ii8+PC9nPgogIDx0ZXh0IHg9IjIwMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0iZW5kIiBjbGFzcz0ic21hbGwiPjE0PC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMzAwIiB0ZXh0LWFuY2hvcj0iZW5kIiBjbGFzcz0ic21hbGwiPjg8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIzNTUiIHRleHQtYW5jaG9yPSJlbmQiIGNsYXNzPSJzbWFsbCI+MjwvdGV4dD4KICA8dGV4dCB4PSIyMTkiIHk9IjM5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgY2xhc3M9InNtYWxsIj4wPC90ZXh0Pjx0ZXh0IHg9IjQ5OSIgeT0iMzkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBjbGFzcz0ic21hbGwiPjQ8L3RleHQ+PHRleHQgeD0iNjM5IiB5PSIzOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGNsYXNzPSJzbWFsbCI+NjwvdGV4dD4KICA8dGV4dCB4PSI3NTMiIHk9IjM5OSIgdGV4dC1hbmNob3I9ImVuZCIgY2xhc3M9InNtYWxsIj5UZW1wbyAocyk8L3RleHQ+Cjwvc3ZnPg==" style="width:100.0%" alt="Dois segmentos ligam os pontos (0 s, 2 m), (4 s, 14 m) e (6 s, 8 m). O primeiro sobe e o segundo desce."></p>
+<figcaption>Percurso do carrinho e gráfico de sua posição em função do tempo. Ele sai de 2 m, chega a 14 m em 4 s e retorna à marca de 8 m em 6 s.</figcaption>
+</figure>
+</div>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tempo</th>
+<th style="text-align: left;">Posição</th>
+<th style="text-align: left;">Leitura do ponto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0 s</td>
+<td style="text-align: left;">2 m</td>
+<td style="text-align: left;">Posição inicial.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4 s</td>
+<td style="text-align: left;">14 m</td>
+<td style="text-align: left;">Posição onde o carrinho inverte o sentido.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">6 s</td>
+<td style="text-align: left;">8 m</td>
+<td style="text-align: left;">Posição final.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="por-que-a-linha-sobe-e-depois-desce">Por que a linha sobe e depois desce</h2>
+<p>Entre 0 s e 4 s, os números que indicam a posição aumentam. O carrinho percorre 14 − 2 = <strong>12 m</strong> no sentido em que as marcas crescem. Entre 4 s e 6 s, as posições diminuem. O carrinho retorna 14 − 8 = <strong>6 m</strong> no sentido contrário.</p>
+<p>A inclinação em cada trecho mede a variação da posição dividida pelo tempo decorrido. Na ida, ela vale (14 − 2) ÷ 4 = <strong>+3 m/s</strong>. Na volta, vale (8 − 14) ÷ 2 = <strong>−3 m/s</strong>. O sinal indica o sentido do movimento. A linha inclinada representa a mudança de posição ao longo do tempo. A pista do carrinho pode ser plana.</p>
+<h2 id="distância-e-deslocamento-respondem-a-perguntas-diferentes">Distância e deslocamento respondem a perguntas diferentes</h2>
+<p><strong>Distância percorrida</strong> é o comprimento de todo o caminho. Somamos a ida e a volta, pois as duas são partes do percurso. Neste caso, 12 + 6 = <strong>18 m</strong>.</p>
+<p><strong>Deslocamento</strong> é quanto a posição mudou entre o começo e o fim. Subtraímos a posição inicial da final. Neste caso, 8 − 2 = <strong>+6 m</strong>. O sinal positivo indica que o carrinho terminou no lado das posições maiores em relação ao ponto de partida.</p>
+<p>A <strong>rapidez média</strong> nesses 6 s é a distância percorrida dividida pelo tempo, isto é, 18 ÷ 6 = <strong>3 m/s</strong>. A <strong>velocidade média</strong> ao longo da pista é o deslocamento dividido pelo tempo, isto é, +6 ÷ 6 = <strong>+1 m/s</strong>.</p>
+<h2 id="pratique-a-leitura">Pratique a leitura</h2>
+<p>Suponha que, depois do instante 6 s, o carrinho permaneça parado por 2 s. Como você prolongaria o gráfico? Quanto valeria a rapidez média de todo o percurso até 8 s?</p>
+<p><strong>Resolução.</strong> Desenhe uma linha horizontal de 6 s a 8 s, na posição de 8 m. A distância continua sendo 18 m e o tempo total passa a ser 8 s. A rapidez média é 18 ÷ 8 = <strong>2,25 m/s</strong>.</p>
+<p>Fonte editorial: Gabaru, apostila de Ciências, Lote 17, seção de leitura de gráficos de movimento.</p>
+
+</main>
+
+
+
+
+
+</body></html>

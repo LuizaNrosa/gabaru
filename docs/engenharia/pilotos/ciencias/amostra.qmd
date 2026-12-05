@@ -1,0 +1,54 @@
+---
+title: "Como ler um gráfico de posição e tempo"
+subtitle: "Gabaru · Amostra da apostila de Ciências"
+lang: pt-BR
+format:
+  html:
+    embed-resources: true
+    toc: false
+    include-in-header: meta.html
+    include-before-body: inicio.html
+    include-after-body: fim.html
+    minimal: true
+    css: gabaru.css
+  typst:
+    papersize: a4
+    toc: false
+    margin:
+      x: 22mm
+      y: 18mm
+---
+
+## O que cada eixo mede
+
+Imagine um carrinho numa pista reta marcada em metros. A posição informa em que marca da pista ele está. Para localizar o carrinho, leia o tempo no **eixo horizontal**, em segundos (s). Depois suba até a linha do gráfico e leia a posição no **eixo vertical**, em metros (m). No instante inicial, 0 s, o carrinho já está na marca de 2 m.
+
+![Percurso do carrinho e gráfico de sua posição em função do tempo. Ele sai de 2 m, chega a 14 m em 4 s e retorna à marca de 8 m em 6 s.](grafico.svg){fig-alt="Dois segmentos ligam os pontos (0 s, 2 m), (4 s, 14 m) e (6 s, 8 m). O primeiro sobe e o segundo desce." width="100%"}
+
+| Tempo | Posição | Leitura do ponto |
+|:------|:--------|:-----------------|
+| 0 s | 2 m | Posição inicial. |
+| 4 s | 14 m | Posição onde o carrinho inverte o sentido. |
+| 6 s | 8 m | Posição final. |
+
+## Por que a linha sobe e depois desce
+
+Entre 0 s e 4 s, os números que indicam a posição aumentam. O carrinho percorre 14 − 2 = **12 m** no sentido em que as marcas crescem. Entre 4 s e 6 s, as posições diminuem. O carrinho retorna 14 − 8 = **6 m** no sentido contrário.
+
+A inclinação em cada trecho mede a variação da posição dividida pelo tempo decorrido. Na ida, ela vale (14 − 2) ÷ 4 = **+3 m/s**. Na volta, vale (8 − 14) ÷ 2 = **−3 m/s**. O sinal indica o sentido do movimento. A linha inclinada representa a mudança de posição ao longo do tempo. A pista do carrinho pode ser plana.
+
+## Distância e deslocamento respondem a perguntas diferentes
+
+**Distância percorrida** é o comprimento de todo o caminho. Somamos a ida e a volta, pois as duas são partes do percurso. Neste caso, 12 + 6 = **18 m**.
+
+**Deslocamento** é quanto a posição mudou entre o começo e o fim. Subtraímos a posição inicial da final. Neste caso, 8 − 2 = **+6 m**. O sinal positivo indica que o carrinho terminou no lado das posições maiores em relação ao ponto de partida.
+
+A **rapidez média** nesses 6 s é a distância percorrida dividida pelo tempo, isto é, 18 ÷ 6 = **3 m/s**. A **velocidade média** ao longo da pista é o deslocamento dividido pelo tempo, isto é, +6 ÷ 6 = **+1 m/s**.
+
+## Pratique a leitura
+
+Suponha que, depois do instante 6 s, o carrinho permaneça parado por 2 s. Como você prolongaria o gráfico? Quanto valeria a rapidez média de todo o percurso até 8 s?
+
+**Resolução.** Desenhe uma linha horizontal de 6 s a 8 s, na posição de 8 m. A distância continua sendo 18 m e o tempo total passa a ser 8 s. A rapidez média é 18 ÷ 8 = **2,25 m/s**.
+
+Fonte editorial: Gabaru, apostila de Ciências, Lote 17, seção de leitura de gráficos de movimento.

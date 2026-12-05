@@ -23800,6 +23800,13 @@
     ],
     "livros": [
       {
+        "loc": "/amostras/ciencias/amostra.html",
+        "lastmod": "2026-12-05T18:10:29.000Z",
+        "changefreq": "monthly",
+        "priority": 0.7,
+        "fingerprint": "ce29666a0d95318a47413eae21cc7c74dd0815f39a8491f892c76aa75c33db73"
+      },
+      {
         "loc": "/livros",
         "lastmod": "2026-11-17T20:44:36.000Z",
         "changefreq": "weekly",

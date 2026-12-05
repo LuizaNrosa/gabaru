@@ -41,3 +41,25 @@ test("o menu móvel referencia a navegação apenas quando ela está montada", a
   await expect(close).toHaveAttribute("aria-expanded", "true");
   await expect(nav).toHaveAttribute("id", "gb-mobile-nav");
 });
+
+test("a navegação rápida mantém fundo opaco e links acessíveis no celular", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  await page.goto("/nota-de-corte");
+
+  const nav = page.getByRole("navigation", { name: "Navegação rápida" });
+  await expect(nav.getByRole("link")).toHaveCount(4);
+
+  const style = await nav.evaluate((element) => {
+    const computed = getComputedStyle(element);
+    const canvas = document.createElement("canvas");
+    const context = canvas.getContext("2d")!;
+    context.fillStyle = computed.backgroundColor;
+    context.fillRect(0, 0, 1, 1);
+    return { alpha: context.getImageData(0, 0, 1, 1).data[3], blur: computed.backdropFilter };
+  });
+
+  expect(style).toEqual({ alpha: 255, blur: "none" });
+  const scan = await new AxeBuilder({ page }).include('nav[aria-label="Navegação rápida"]').withRules(["color-contrast"]).analyze();
+  expect(scan.violations).toHaveLength(0);
+  expect(scan.incomplete).toHaveLength(0);
+});

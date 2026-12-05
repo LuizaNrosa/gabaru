@@ -21,8 +21,8 @@ export const OFFICIAL_SOURCES = [
   },
   {
     name: "IFAM · Amazonas",
-    scope: "Arquivo oficial de provas anteriores do processo seletivo",
-    url: "https://www2.ifam.edu.br/noticias/veja-provas-anteriores-de-processo-seletivo",
+    scope: "Portal atual do IFAM, com acesso aos processos seletivos na seção Estude no IFAM",
+    url: "https://portal.ifam.edu.br/",
   },
   {
     name: "IFRN · Rio Grande do Norte",

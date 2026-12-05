@@ -6,11 +6,12 @@ import { CONTAINER, PageHero } from "@/components/ui";
 import { metaPagina } from "@/lib/seo";
 import { schemaGraph } from "@/lib/seo/schema-graph";
 
+const catalogoVestibulinho = "https://vestibulinho.etec.sp.gov.br/unidades-cursos/default.asp";
+
 const cities = [
   {
     slug: "sao-jose-dos-campos",
     name: "São José dos Campos",
-    source: "https://www.cps.sp.gov.br/municipios/sao_jose_dos_campos/",
     schools: [
       {
         name: "Etec Professora Ilza Nascimento Pintus",
@@ -22,7 +23,6 @@ const cities = [
   {
     slug: "campinas",
     name: "Campinas",
-    source: "https://www.cps.sp.gov.br/municipios/campinas/",
     schools: [
       {
         name: "Etec Bento Quirino",
@@ -87,11 +87,15 @@ export default async function EtecCidadePage({ params }: Props) {
             <article key={school.name} className="gb-content-card">
               <h3 className="text-xl font-bold">{school.name}</h3>
               <ul className="mt-3 list-disc space-y-1 ps-5">{school.courses.map(course => <li key={course}>{course}</li>)}</ul>
-              <p className="mt-4"><a className="gb-text-link underline" href={school.source}>Catálogo oficial da unidade</a></p>
+              <p className="mt-4"><a className="gb-text-link underline" href={school.source}>Ficha da {school.name} no Centro Paula Souza</a></p>
             </article>
           ))}
         </div>
-        <p className="mt-5"><a className="gb-text-link underline" href={city.source}>Consultar o município no Centro Paula Souza</a></p>
+        <p className="mt-5">
+          <a className="gb-text-link underline" href={catalogoVestibulinho + "?" + new URLSearchParams({ cid: city.name })}>
+            Consultar unidades e cursos em {city.name} no Vestibulinho ETEC
+          </a>
+        </p>
       </section>
       <section className={`${CONTAINER} pb-12`} aria-labelledby="preparo-titulo">
         <h2 id="preparo-titulo" className="gb-section-title">Inscrição e preparação</h2>

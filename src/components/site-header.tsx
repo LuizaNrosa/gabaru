@@ -65,7 +65,7 @@ export function SiteHeader() {
           className="gb-menu-toggle"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
           aria-expanded={open}
-          aria-controls="gb-mobile-nav"
+          aria-controls={open ? "gb-mobile-nav" : undefined}
           onClick={() => setOpen(!open)}
         >
           {open ? "Fechar −" : "Menu +"}

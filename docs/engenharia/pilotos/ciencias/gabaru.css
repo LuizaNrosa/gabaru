@@ -1,0 +1,16 @@
+body {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1.25rem;
+  color: #202820;
+  background: #fbfaf5;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+h1, h2 { font-family: Georgia, serif; color: #223c2d; line-height: 1.2; }
+figure { margin: 1rem 0; }
+img { max-width: 100%; height: auto; }
+figcaption { margin-top: 0.5rem; }
+a { color: #315941; }
+a:focus-visible { outline: 3px solid #294a37; outline-offset: 3px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #8a978a; padding: 0.4rem; }

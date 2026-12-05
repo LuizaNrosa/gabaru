@@ -48,6 +48,7 @@ const opcoes: Record<Tipo, Opcao[]> = {
 };
 
 export function SeletorNotaDeCorte() {
+  const tituloId = useId();
   const tipoId = useId();
   const instituicaoId = useId();
   const [tipo, setTipo] = useState<Tipo | "">("");
@@ -57,7 +58,8 @@ export function SeletorNotaDeCorte() {
   const selecionada = instituicoes.find((item) => item.id === id);
 
   return (
-    <section aria-labelledby="seletor-corte-titulo" className="rounded-lg border border-n2 bg-white/60 p-5 sm:p-7">
+    <section aria-labelledby={tituloId} className="rounded-lg border border-n2 bg-white/60 p-5 sm:p-7">
+      <h2 id={tituloId} className="mb-4 text-xl font-bold">Consulta por instituição</h2>
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor={tipoId} className="mb-2 block font-semibold">Tipo de prova</label>
@@ -81,7 +83,6 @@ export function SeletorNotaDeCorte() {
         <p className="mt-2 text-n5">{selecionada.detalhe ?? "Ainda estamos reunindo e conferindo os dados desta seleção. Você já pode conhecer o acervo ou acompanhar sua disponibilidade."}</p>
         <div className="mt-4 flex flex-wrap items-center gap-4">
 
-          {selecionada.ferramenta && selecionada.id !== "etec" && <Link href={selecionada.ferramenta} className="gb-text-link">Abrir página completa →</Link>}
           <Link href={selecionada.treino} className="gb-text-link">{selecionada.id === "ifba" ? "Ver disponibilidade" : "Treinar com provas"} →</Link>
         </div>
       </div>}
@@ -95,6 +96,7 @@ export function SeletorNotaDeCorte() {
         {selecionada.id === "unesp" && <NotaCorteUnespTool />}
         {selecionada.id === "enem-sisu" && <NotaCorteSisuUfcTool />}
         {selecionada.id === "ifrn" && <NotaCorteIfrnTool />}
+        <Link href={selecionada.ferramenta} className="gb-text-link mt-4 inline-block">Abrir página de nota de corte · {selecionada.nome} →</Link>
       </div>}
       {selecionada?.id === "cotuca" && <div className="mt-7"><NotaCorteCotucaTool /><Link href="/nota-de-corte/cotuca" className="gb-text-link">Abrir página completa do COTUCA →</Link></div>}
       {selecionada?.id === "ifsp" && <div className="mt-7"><NotaCorteIfspTool /></div>}

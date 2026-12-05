@@ -60,7 +60,7 @@ export default function CustoCursinhoEtecPage() {
           Consulta às páginas dos preparatórios em <time dateTime={checkedAt}>4 de dezembro de 2026</time>.
           As condições podem mudar. Confirme o valor final, a duração do acesso e as regras de cancelamento na fonte.
         </p>
-        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" role="region" aria-labelledby="custos-titulo" tabIndex={0}>
+        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" role="region" aria-label="Tabela de preços dos preparatórios" tabIndex={0}>
           <table className="w-full min-w-[640px] border-collapse text-left text-sm">
             <caption className="sr-only">Amostra de cursos para o Vestibulinho ETEC com preço, condições e fonte</caption>
             <thead className="bg-n1">

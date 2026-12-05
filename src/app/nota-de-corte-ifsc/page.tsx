@@ -148,7 +148,7 @@ export default function NotaDeCorteIfsc() {
           11 edições com lista oficial de pontuações; nas outras seis, o IFSC
           não publicou a lista e mostramos só a demanda.
         </p>
-        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="nci-edicoes">
+        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-label="Tabela de notas de corte do IFSC por edição">
           <table className="w-full min-w-[760px] border-collapse bg-[#fffdf7] text-left text-sm">
             <caption className="sr-only">Demanda e notas de corte do IFSC por edição</caption>
             <thead>

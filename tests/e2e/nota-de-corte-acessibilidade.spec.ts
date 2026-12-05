@@ -24,3 +24,20 @@ test("a consulta tem nome acessível e oferece a página da instituição", asyn
   expect(resultado.violations.map(({ id, nodes }) => ({ id, alvos: nodes.map((node) => node.target) })))
     .toEqual([]);
 });
+
+test("o menu móvel referencia a navegação apenas quando ela está montada", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  await page.goto("/nota-de-corte");
+
+  const toggle = page.getByRole("button", { name: "Abrir menu" });
+  const nav = page.getByRole("navigation", { name: "Navegação móvel" });
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(toggle).not.toHaveAttribute("aria-controls", /.+/);
+  await expect(nav).toHaveCount(0);
+
+  await toggle.press("Enter");
+  const close = page.getByRole("button", { name: "Fechar menu" });
+  await expect(close).toHaveAttribute("aria-controls", "gb-mobile-nav");
+  await expect(close).toHaveAttribute("aria-expanded", "true");
+  await expect(nav).toHaveAttribute("id", "gb-mobile-nav");
+});

@@ -33,7 +33,7 @@ export function TabBar() {
   return (
     <nav
       aria-label="Navegação rápida"
-      className="fixed inset-x-0 bottom-0 z-50 border-t border-n2 bg-paper/95 backdrop-blur sm:hidden"
+      className="fixed inset-x-0 bottom-0 z-50 border-t border-n2 bg-paper sm:hidden"
     >
       <ul className="grid grid-cols-4" role="list">
         {ABAS.map((a) => {

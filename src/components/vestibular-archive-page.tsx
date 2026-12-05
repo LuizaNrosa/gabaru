@@ -25,7 +25,14 @@ export function VestibularArchivePage({ institution }: { institution: Institutio
       <p className="mt-4 text-n5">Conferência em {archive.checkedAt.split("-").reverse().join("/")}. Somente arquivos PDF efetivamente acessados e verificados entram na lista. Este levantamento não comprova que todas as edições históricas, fases e versões estejam disponíveis.</p>
       {!!archive.unavailable.length && <p className="mt-3 text-n5">{archive.unavailable.length} arquivos encontrados na fonte aguardam acesso ou verificação.</p>}
       {!!archive.discoveryErrors.length && <p className="mt-3 text-n5">Algumas páginas oficiais não puderam ser consultadas. A cobertura desses anos está pendente.</p>}
-      <a href={info.source} target="_blank" rel="noopener noreferrer" className="gb-text-link mt-4 inline-block">Consultar o acervo da instituição ↗</a>
+      {institution === "unesp" ? (
+        <ul className="mt-4 space-y-2">
+          <li><a href="https://vestibular.unesp.br/" className="gb-text-link underline">Consultar o portal do vestibular da Unesp</a></li>
+          <li><a href={info.source} className="gb-text-link underline">Estatísticas e relatórios históricos da Vunesp</a></li>
+        </ul>
+      ) : (
+        <a href={info.source} target="_blank" rel="noopener noreferrer" className="gb-text-link mt-4 inline-block">Consultar o acervo da instituição ↗</a>
+      )}
     </section>
   </main>;
 }

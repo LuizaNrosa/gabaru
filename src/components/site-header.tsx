@@ -1,4 +1,5 @@
 "use client";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -34,7 +35,7 @@ export function SiteHeader() {
         <div className="gb-announcement">
           Estamos construindo o Gabaru.{" "}
           <Link href="/provas">
-            Encontre sua prova e comece a treinar <span aria-hidden="true">→</span>
+            Encontre sua prova e comece a treinar <ArrowRight className="inline size-3" aria-hidden="true" />
           </Link>
         </div>
       )}
@@ -58,7 +59,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <Link href="/login" className="gb-login">
-          Entrar <span aria-hidden="true">→</span>
+          Entrar <ArrowRight className="inline size-4" aria-hidden="true" />
         </Link>
         <button
           type="button"

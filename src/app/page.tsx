@@ -22,8 +22,8 @@ export default function Home() {
           <h1 id="gb-title">ENEM, vestibulinhos e vestibulares. <em>É com Gabaru.</em></h1>
           <p className="gb-lead">Estude com provas oficiais e questões de edições anteriores. Escolha seu objetivo e comece a praticar de graça.</p>
           <div className="gb-actions">
-            <Link className="gb-button" href="/provas">Escolher minha prova <span aria-hidden="true">→</span></Link>
-            <Link className="gb-text-link" href="/treino">Treinar questões do ENEM <span aria-hidden="true">→</span></Link>
+            <Link className="gb-button" href="/provas">Escolher minha prova <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
+            <Link className="gb-text-link" href="/treino">Treinar questões do ENEM <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
           </div>
           <p className="gb-footnote">Grátis para começar, sem cadastro.</p>
         </div>
@@ -52,8 +52,8 @@ export default function Home() {
           <div><strong>Grátis para começar</strong><span>Acesse os treinos disponíveis sem cadastro.</span></div>
         </div>
       </section>
-      <section className="gb-home-next"><div className="gb-container gb-home-next-inner"><div><p className="gb-eyebrow">ESTUDO GRATUITO</p><h2>Pratique hoje.<br /><em>Continue amanhã.</em></h2><p>Explore o acervo e encontre o treino disponível para a sua prova. Os recursos e a correção variam conforme a edição.</p></div><Link href="/provas" className="gb-button gb-button-light">Ver acervo de provas <span aria-hidden="true">→</span></Link></div></section>
-      <section className="gb-section gb-container gb-home-materials"><div><p className="gb-eyebrow">PARA SEGUIR ESTUDANDO</p><h2>Mais caminhos para aprender.</h2><p>Conheça os materiais gratuitos e as ferramentas disponíveis no Gabaru.</p></div><div className="gb-actions"><Link href="/materiais-gratuitos" className="gb-button">Ver materiais gratuitos <span aria-hidden="true">→</span></Link><Link href="/planos" className="gb-text-link">Materiais e videoaulas</Link></div></section>
+      <section className="gb-home-next"><div className="gb-container gb-home-next-inner"><div><p className="gb-eyebrow">ESTUDO GRATUITO</p><h2>Pratique hoje.<br /><em>Continue amanhã.</em></h2><p>Explore o acervo e encontre o treino disponível para a sua prova. Os recursos e a correção variam conforme a edição.</p></div><Link href="/provas" className="gb-button gb-button-light">Ver acervo de provas <ArrowRight className="inline size-4" aria-hidden="true" /></Link></div></section>
+      <section className="gb-section gb-container gb-home-materials"><div><p className="gb-eyebrow">PARA SEGUIR ESTUDANDO</p><h2>Mais caminhos para aprender.</h2><p>Conheça os materiais gratuitos e as ferramentas disponíveis no Gabaru.</p></div><div className="gb-actions"><Link href="/materiais-gratuitos" className="gb-button">Ver materiais gratuitos <ArrowRight className="inline size-4" aria-hidden="true" /></Link><Link href="/planos" className="gb-text-link">Materiais e videoaulas</Link></div></section>
     </main>
   );
 }

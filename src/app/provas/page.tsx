@@ -8,7 +8,7 @@ import { metaPagina } from "@/lib/seo";
 
 type Props={searchParams:Promise<Record<string,string|string[]|undefined>>};
 export async function generateMetadata({searchParams}:Props){return metaPagina({
-  titulo: "Provas anteriores: ENEM, vestibulares e vestibulinhos",
+  titulo: "Provas de ENEM, vestibulinhos e vestibulares",
   descricao: "Encontre provas do ENEM, FUVEST, Unesp/Vunesp, Unicamp, ETEC e Institutos Federais por instituição e edição. Treine gratuitamente no Gabaru.",
   caminho: "/provas",semIndice:Object.keys(await searchParams).length>0,
 });

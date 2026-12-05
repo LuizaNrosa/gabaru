@@ -52,24 +52,5 @@
 }
 
 /* Utilitário de foco visível (aplicar em todo elemento interativo) */
-.gbr-foco:focus-visible {
-  outline: 3px solid var(--gbr-foco);
-  outline-offset: 2px;
-  border-radius: var(--gbr-raio);
-}
 
 /* Carimbo (uso decorativo, semântico como marca; nunca carrega informação essencial) */
-.gbr-carimbo {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 3px double var(--gbr-acento);
-  border-radius: var(--gbr-raio-carimbo);
-  color: var(--gbr-acento);
-  transform: rotate(var(--gbr-carimbo-rotacao));
-  font-family: var(--gbr-fonte-titulos);
-  font-weight: 900;
-  letter-spacing: 0.04em;
-  padding: var(--gbr-esp-2) var(--gbr-esp-3);
-  text-transform: uppercase;
-}

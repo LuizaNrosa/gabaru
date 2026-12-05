@@ -35,48 +35,12 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseCsv } from "./lib/parse-demand-csv.mjs";
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const dadosDir =
   process.env.GABARU_DADOS_COLUNI_DIR ??
   resolve(repo, "../../gabaru-dados-coluni");
-
-/** Parser CSV mínimo: aspas, vírgulas dentro de aspas, "" escapado, CRLF. */
-function parseCsv(texto) {
-  const linhas = [];
-  let linha = [];
-  let campo = "";
-  let emAspas = false;
-  const textoLimpo = texto.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
-  for (let i = 0; i < textoLimpo.length; i++) {
-    const c = textoLimpo[i];
-    if (emAspas) {
-      if (c === '"') {
-        if (textoLimpo[i + 1] === '"') {
-          campo += '"';
-          i++;
-        } else emAspas = false;
-      } else campo += c;
-    } else if (c === '"') emAspas = true;
-    else if (c === ",") {
-      linha.push(campo);
-      campo = "";
-    } else if (c === "\n") {
-      linha.push(campo);
-      campo = "";
-      linhas.push(linha);
-      linha = [];
-    } else campo += c;
-  }
-  if (campo !== "" || linha.length) {
-    linha.push(campo);
-    linhas.push(linha);
-  }
-  const [cabecalho, ...resto] = linhas.filter((l) => l.length > 1);
-  return resto.map((l) =>
-    Object.fromEntries(cabecalho.map((h, i) => [h.trim(), (l[i] ?? "").trim()])),
-  );
-}
 
 const num = (v) => {
   if (v === undefined || v === null || v === "") return null;

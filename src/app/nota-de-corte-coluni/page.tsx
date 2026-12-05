@@ -150,7 +150,7 @@ export default function NotaDeCorteColuni() {
           concorrência nas edições da era de modalidades. As restantes
           modalidades de cada edição estão na ferramenta acima.
         </p>
-        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="ncc-serie">
+        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-label="Tabela da série de notas de corte do COLUNI">
           <table className="w-full min-w-[640px] border-collapse bg-[#fffdf7] text-left text-sm">
             <caption className="sr-only">Ampla concorrência, 2022 a 2026: edição, inscritos, demanda oficial, corte derivado de 1.ª chamada e piso das chamadas</caption>
             <thead>
@@ -220,7 +220,7 @@ export default function NotaDeCorteColuni() {
           pontos; de 2018 em diante, 73. Por isso estas edições não entram
           no comparador acima.
         </p>
-        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-labelledby="ncc-historico">
+        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" tabIndex={0} role="region" aria-label="Tabela do histórico de notas de corte do COLUNI">
           <table className="w-full min-w-[720px] border-collapse bg-[#fffdf7] text-left text-sm">
             <caption className="sr-only">Histórico até 2021: edição, escala ou bônus, demanda oficial, corte derivado geral de 1.ª chamada, piso das chamadas e fronteira de espera</caption>
             <thead>

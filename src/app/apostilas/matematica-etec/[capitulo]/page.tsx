@@ -1,3 +1,4 @@
+import 'katex/dist/katex.min.css'; // o corpo do capítulo vem com fórmulas já renderizadas
 // © 2026 Luiza Nascimento Rosa. Todos os direitos reservados.
 import {createHash} from 'node:crypto';
 import Link from 'next/link';

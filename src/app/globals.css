@@ -207,115 +207,6 @@ a {
 /* Arte do hero: a folha da prova — caderno + folha de respostas + carimbo.
    O sistema gráfico nasce do produto: grelha de bolhas, numeração de
    questão e o carimbo de verificação (o acento quente). */
-.gb-hero-art {
-  position: relative;
-  background: var(--color-paper);
-  border: 1px solid var(--color-n2);
-  border-radius: 8px;
-  padding: 26px 26px 30px;
-  overflow: hidden;
-  box-shadow: 0 18px 44px color-mix(in srgb, var(--color-forest) 9.0%, transparent);
-}
-.gb-hero-art::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: radial-gradient(color-mix(in srgb, var(--color-forest) 7.1%, transparent) 1.4px, transparent 1.5px);
-  background-size: 22px 22px;
-  pointer-events: none;
-}
-.gb-sheet-head {
-  position: relative;
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  border-bottom: 2px solid var(--color-ink);
-  padding-bottom: 12px;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
-}
-.gb-sheet-q {
-  position: relative;
-  margin-top: 20px;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-}
-.gb-sheet-lines {
-  position: relative;
-  margin-top: 12px;
-  display: grid;
-  gap: 8px;
-}
-.gb-sheet-lines span {
-  display: block;
-  height: 9px;
-  border-radius: 2px;
-  background: color-mix(in srgb, var(--color-forest) 11.0%, transparent);
-}
-.gb-sheet-lines span:nth-child(2) {
-  width: 88%;
-}
-.gb-sheet-lines span:nth-child(3) {
-  width: 64%;
-}
-.gb-sheet-alts {
-  position: relative;
-  margin-top: 18px;
-  display: grid;
-  gap: 9px;
-}
-.gb-sheet-alt {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  font-size: 13px;
-  font-weight: 600;
-}
-.gb-bubble {
-  width: 21px;
-  height: 21px;
-  flex: none;
-  display: grid;
-  place-items: center;
-  border: 2px solid color-mix(in srgb, var(--color-forest) 54.9%, transparent);
-  border-radius: 50%;
-  font-size: 10px;
-  font-weight: 700;
-  background: transparent;
-  color: transparent;
-}
-.gb-bubble-on {
-  background: var(--color-ink);
-  border-color: var(--color-ink);
-}
-.gb-bubble-key {
-  border-color: var(--color-gold);
-  color: var(--color-gold);
-  box-shadow: 0 0 0 3px var(--color-gold-soft);
-}
-.gb-sheet-alt-key {
-  color: var(--color-gold-text);
-}
-.gb-sheet-grid {
-  position: relative;
-  margin-top: 24px;
-  border-top: 1px dashed var(--color-n3);
-  padding-top: 18px;
-  display: grid;
-  grid-template-columns: repeat(10, 1fr);
-  gap: 8px;
-}
-.gb-sheet-grid .gb-bubble {
-  width: 17px;
-  height: 17px;
-  border-width: 1.6px;
-  justify-self: center;
-}
 /* O carimbo: forma do selo "questão oficial verificada". */
 .gb-stamp {
   display: inline-block;
@@ -349,117 +240,15 @@ a {
     inset 0 0 0 2px var(--color-paper),
     inset 0 0 0 4.5px var(--color-ink);
 }
-.gb-hero-stamp {
-  position: absolute;
-  right: 22px;
-  bottom: 96px;
-}
-.gb-facts {
-  border-block: 1px solid var(--color-line);
-}
-.gb-facts > div {
-  display: flex;
-  justify-content: space-between;
-  gap: 24px;
-  padding-block: 22px;
-  font-size: 12px;
-  font-weight: 600;
-}
-.gb-facts span:before {
-  content: "✓";
-  margin-right: 12px;
-  color: var(--color-ink);
-  font-weight: 800;
-}
 .gb-section {
   padding-block: 84px;
 }
-.gb-section h2,
-.gb-practice h2,
-.gb-final h2 {
+.gb-section h2 {
   font-size: clamp(34px, 3.5vw, 48px);
   line-height: 1.12;
   letter-spacing: -1.8px;
   font-weight: 600;
   margin: 18px 0;
-}
-.gb-section-intro {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 40px;
-  margin-bottom: 34px;
-}
-.gb-section-intro > p {
-  max-width: 360px;
-  font-size: 15px;
-  color: #4c463d;
-  line-height: 1.75;
-}
-.gb-path-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-.gb-path {
-  display: block;
-  padding: 26px;
-  border: 1px solid #d8cfb6;
-  border-radius: 6px;
-  transition: background 0.2s;
-}
-.gb-path:hover {
-  background: #f3ead6;
-}
-.gb-path-top {
-  display: flex;
-  justify-content: space-between;
-  font-size: 16px;
-}
-.gb-path-top > span:first-child {
-  font-size: 11px;
-  font-family: monospace;
-  color: #6f675a;
-}
-.gb-path-tag {
-  margin-top: 35px;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: #a63f14;
-}
-.gb-path h3 {
-  font-size: 26px;
-  font-weight: 650;
-  letter-spacing: -1px;
-  margin: 9px 0;
-}
-.gb-path-exams {
-  font-size: 11px;
-  color: #4c463d;
-  margin-bottom: 24px;
-}
-.gb-path > p:last-child {
-  font-size: 14px;
-  max-width: 240px;
-  line-height: 1.6;
-  color: #4c463d;
-}
-.gb-practice {
-  background: var(--color-ink);
-  color: var(--color-paper);
-  padding-block: 72px;
-}
-.gb-practice-grid {
-  display: grid;
-  grid-template-columns: 1.1fr 1fr;
-  gap: 90px;
-  align-items: center;
-}
-.gb-practice-grid > div > p:not(.gb-eyebrow) {
-  max-width: 420px;
-  line-height: 1.7;
-  color: #ddd6c6;
 }
 .gb-button-light {
   background: var(--color-gold-text);
@@ -468,60 +257,6 @@ a {
 }
 .gb-button-light:hover {
   background: #a63f14;
-}
-.gb-practice-grid > div > .gb-practice-limit {
-  font-size: 11px;
-  margin-top: 18px;
-}
-.gb-practice-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.gb-practice-list li {
-  display: flex;
-  gap: 24px;
-  padding: 26px 0;
-  border-bottom: 1px solid #ffffff30;
-}
-.gb-practice-list li > span {
-  font-family: monospace;
-  font-size: 12px;
-  color: #eda87c;
-}
-.gb-practice-list h3 {
-  font-size: 20px;
-  font-weight: 600;
-}
-.gb-practice-list p {
-  font-size: 14px;
-  color: #ddd6c6;
-  line-height: 1.7;
-  margin-top: 7px;
-}
-.gb-vision {
-  border-bottom: 1px solid var(--color-line);
-}
-.gb-vision-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 50px;
-  margin-top: 44px;
-}
-.gb-planned {
-  font-size: 12px;
-  letter-spacing: 1px;
-  color: #4c463d;
-}
-.gb-vision h3 {
-  font-size: 24px;
-  font-weight: 600;
-  margin: 12px 0;
-}
-.gb-vision-grid p {
-  font-size: 15px;
-  line-height: 1.7;
-  color: #4c463d;
 }
 .gb-faq {
   display: grid;
@@ -557,18 +292,6 @@ a {
   margin-top: 16px;
   color: #4c463d;
 }
-.gb-final {
-  background: #f0e6d2;
-  padding: 48px;
-  text-align: center;
-  border-radius: 6px;
-}
-.gb-final .gb-eyebrow {
-  justify-content: center;
-}
-.gb-final .gb-button {
-  margin-top: 15px;
-}
 @media (max-width: 1050px) {
   .gb-desktop-nav {
     gap: 15px;
@@ -582,9 +305,6 @@ a {
   }
   .gb-hero h1 {
     letter-spacing: -2px;
-  }
-  .gb-practice-grid {
-    gap: 40px;
   }
 }
 @media (max-width: 760px) {
@@ -634,67 +354,15 @@ a {
   .gb-lead {
     font-size: 16px;
   }
-  .gb-hero-art {
-    padding: 20px 20px 24px;
-  }
-  .gb-hero-stamp {
-    position: static;
-    margin-top: 20px;
-  }
   .gb-actions {
     gap: 20px;
-  }
-  .gb-facts > div {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    font-size: 12px;
-  }
-  .gb-facts span:before {
-    margin-right: 6px;
   }
   .gb-section {
     padding-block: 52px;
   }
-  .gb-section-intro {
-    display: block;
-  }
-  .gb-section-intro > p {
-    margin-top: 20px;
-  }
-  .gb-path-grid,
-  .gb-vision-grid {
-    grid-template-columns: 1fr;
-  }
-  .gb-path-tag {
-    margin-top: 20px;
-  }
-  .gb-path-grid {
-    gap: 12px;
-  }
-  .gb-path {
-    padding: 24px;
-  }
-  .gb-path-exams {
-    margin-bottom: 14px;
-  }
-  .gb-path > p:last-child {
-    max-width: none;
-  }
-  .gb-practice {
-    padding-block: 52px;
-  }
-  .gb-practice-grid,
   .gb-faq {
     grid-template-columns: 1fr;
     gap: 30px;
-  }
-  .gb-vision-grid {
-    gap: 26px;
-    margin-top: 32px;
-  }
-  .gb-final {
-    padding: 35px 20px;
   }
   .gb-faq details:first-child {
     padding-top: 0;
@@ -802,12 +470,6 @@ a {
   font-weight: 600;
   letter-spacing: -1.6px;
 }
-.gb-stat {
-  font-size: 36px;
-  font-weight: 600;
-}
-.gb-stat-sm { font-size: 22px; font-weight: 650; letter-spacing: -0.4px; }
-.gb-skeleton { height: 52px; border-radius: 6px; background: var(--color-n1); border: 1px solid var(--color-n2); margin-top: 10px; }
 .gb-footer {
   background: var(--color-paper-elevated);
   border-top: 2px solid var(--color-ochre);
@@ -896,15 +558,6 @@ summary {
 
 /* Cores complementares: pistas de navegação sobre o papel da Gabaru. */
 .gb-home .gb-hero h1 em { color: inherit; text-decoration: underline var(--color-ochre); text-decoration-thickness: .1em; text-underline-offset: .1em; }
-.gb-path { border-top-width: 4px; }
-.gb-path:nth-child(1) { background: #f7eadf; border-top-color: var(--color-gold); }
-.gb-path:nth-child(2) { background: var(--color-sage); border-top-color: var(--color-sage-ink); }
-.gb-path:nth-child(3) { background: var(--color-sky); border-top-color: var(--color-sky-ink); }
-.gb-path:nth-child(2) .gb-path-tag { color: #234a40; }
-.gb-path:nth-child(3) .gb-path-tag { color: #294755; }
-.gb-path:hover { filter: brightness(.97); }
-.gb-home .gb-panel-preview { background: #f8fbf7; border-color: #abc4b1; }
-.gb-final { background: var(--color-ochre); }
 .gb-content-card { border-top: 2px solid var(--color-ochre); }
 
 /* Home: hierarquia para ENEM, vestibulinhos e vestibulares. */
@@ -968,11 +621,6 @@ summary {
 .gb-proof-grid strong, .gb-proof-grid span { display: block; }
 .gb-proof-grid strong { font-size: 14px; }
 .gb-proof-grid span { margin-top: 5px; font-size: 13px; color: #4c463d; }
-.gb-home-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
-.gb-home-card { display: flex; flex-direction: column; min-height: 210px; padding: 26px; border: 1px solid var(--color-line); border-top: 3px solid var(--color-ink); border-radius: 8px; background: var(--color-paper); }
-.gb-home-card h3 { font-size: 22px; font-weight: 700; }
-.gb-home-card p { margin: 12px 0 24px; line-height: 1.6; color: #4c463d; }
-.gb-home-card a { margin-top: auto; }
 .gb-home-next { background: var(--color-forest); color: var(--color-paper); padding-block: 64px; }
 .gb-home-next-inner { display: flex; align-items: end; justify-content: space-between; gap: 32px; }
 .gb-home-next h2, .gb-home-materials h2 { font-size: clamp(30px, 3vw, 42px); font-weight: 700; line-height: 1.15; margin: 16px 0; }
@@ -988,8 +636,6 @@ summary {
  .gb-home .gb-actions { gap: 18px; margin-top: 24px; }
  .gb-home .gb-actions .gb-button { width: 100%; }
  .gb-proof-grid { grid-template-columns: 1fr; gap: 18px; }
- .gb-home-cards { grid-template-columns: 1fr; }
- .gb-home-card { min-height: 0; }
  .gb-home-next-inner, .gb-home-materials { display: flex; flex-direction: column; align-items: start; }
 }
 
@@ -1138,8 +784,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .gb-video button { background:var(--color-sage-soft); color:var(--color-ink); border:1px solid var(--color-ink); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; }
 .gb-video iframe { border:0; }
 .gb-content-grid>* { min-inline-size:0; }
-.gb-home-card { border:1px solid var(--color-line); background:var(--color-paper); }
-.gb-stamp,.gb-path-card { color:var(--color-ink); }
+.gb-stamp { color:var(--color-ink); }
 @media(max-width:1100px){.gb-desktop-nav {display:none}.gb-menu-toggle {display:inline-flex}}
 @media(max-width:767px){.gb-container{padding-inline:20px}.gb-reader-layout{grid-template-columns:minmax(0,1fr);gap:24px}.gb-reader-layout > aside{padding:16px}.gb-chapter{font-size:1rem}.gb-chapter table,.gb-dashboard table{font-size:.875rem}.v2-filters{grid-template-columns:minmax(0,1fr)}}
 

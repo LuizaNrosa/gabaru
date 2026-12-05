@@ -1,4 +1,4 @@
-import type { Question } from "./questions";
+import type { Question } from "./questions-types";
 
 /**
  * Forma PÚBLICA de uma questão do ENEM (resposta de /api/v1/questions).

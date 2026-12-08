@@ -15163,5 +15163,2381 @@
       "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
       "gabarito": "D"
     }
+  },
+  "etec-2025-1-q001": {
+    "disciplina": "biologia",
+    "assunto": "botanica-e-fisiologia-vegetal",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "As raízes das plantas realizam respiração celular aeróbica e absorvem oxigênio pelos espaços porosos do solo; o encharcamento expulsa o ar e asfixia o sistema radicular.",
+      "passos": [
+        "Cada espécie vegetal possui exigência hídrica própria para manter a turgescência e a absorção mineral sem saturar os poros do substrato.",
+        "Fornecer água na medida certa evita a falta de oxigênio nas raízes por encharcamento, confirmando a alternativa C."
+      ],
+      "distratores": {
+        "A": "A adubação equilibrada repõe macro e micronutrientes essenciais ao desenvolvimento vegetal.",
+        "B": "Lesmas e caramujos são moluscos herbívoros que danificam folhas e brotos, não sendo polinizadores típicos de flores.",
+        "D": "O controle biológico emprega predadores ou parasitas naturais de pragas, sendo estratégia ecológica recomendada.",
+        "E": "Locais muito ventilados aumentam — e não impedem — a evaporação da água do solo e a transpiração."
+      }
+    },
+    "validacao": {
+      "hash": "e3b0971fd473f351542e516e05c5525632d239417e8c18b7d94caca9923c8f20",
+      "fingerprint": "3774c193b8364eba7d6cf4a1fd4b1554d6cd1cfb66e315e32f7b65ce3452de83",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q002": {
+    "disciplina": "geografia",
+    "assunto": "agricultura-monocultura-e-seguranca-alimentar",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "A monocultura contínua retira repetidamente os mesmos nutrientes do solo e reduz a diversidade ecológica, favorecendo a erosão, a exaustão mineral e a propagação de pragas.",
+      "passos": [
+        "O texto aponta que a dependência de poucos grãos em monocultura provoca degradação do solo, esgotamento de nutrientes e empobrecimento nutricional.",
+        "Esse impacto corresponde diretamente ao enunciado na alternativa D."
+      ],
+      "distratores": {
+        "A": "Das 30 mil espécies comestíveis, apenas de 6 a 7 mil foram cultivadas na história e só 170 possuem escala comercial significativa.",
+        "B": "O texto informa que dependemos basicamente de apenas 30 culturas para calorias e nutrientes diários, não de todas as 170.",
+        "C": "Arroz, milho e trigo fornecem cerca de 60% das calorias vegetais e não suprem todas as vitaminas e minerais necessários.",
+        "E": "As culturas subutilizadas são descritas exatamente como pouco pesquisadas e com baixo rendimento em pequena escala."
+      }
+    },
+    "validacao": {
+      "hash": "8574b443254081b496e42559931642a4a92bbb68fec4f93b0182b24d5e664910",
+      "fingerprint": "c2a3a26fbc90c4b4e39615de215169570daa97882936af517dfce015d290cbe1",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q003": {
+    "disciplina": "geografia",
+    "assunto": "agricultura-mundial-e-trigo",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "As Grandes Planícies da América do Norte (abrangendo Estados Unidos e Canadá) constituem uma das maiores regiões produtoras e exportadoras mundiais de trigo em monocultura extensiva.",
+      "passos": [
+        "O texto de Harari destaca explicitamente as 'Grandes Planícies da América do Norte', onde hoje se caminha por centenas de quilômetros entre lavouras contínuas de trigo.",
+        "Como as Grandes Planícies estendem-se pelos territórios dos Estados Unidos e do Canadá, a alternativa D é a única correta."
+      ],
+      "distratores": {
+        "A": "No Centro-Oeste brasileiro predominam soja, milho e algodão; a produção de trigo no Brasil concentra-se principalmente na Região Sul.",
+        "B": "A Grã-Bretanha é citada apenas como unidade de comparação territorial (a área global de trigo é quase 10 vezes maior que ela).",
+        "C": "O Oriente Médio foi o berço de domesticação silvestre do trigo há 10 mil anos, mas sua pauta de exportação contemporânea baseia-se sobretudo em petróleo.",
+        "E": "Desertos rochosos não oferecem solo nem umidade adequados ao cultivo intensivo de trigo."
+      }
+    },
+    "validacao": {
+      "hash": "c107e933b30d440f9b754f7dbe5fbcf6172bf577910efcb87ac1a2b40cf2582d",
+      "fingerprint": "3746a29983088b1bce7183021ddb8b3976e65cfac0ee43b858992b73cddea4e9",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q004": {
+    "disciplina": "biologia",
+    "assunto": "sustentabilidade-e-seguranca-alimentar",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Plantas Alimentícias Não Convencionais (PANCs) combinam elevado valor nutricional, rusticidade e adaptação local, representando alternativa estratégica contra a insegurança alimentar.",
+      "passos": [
+        "O texto informa que as PANCs atendem à demanda humana por nutrientes e que sua produção em maior escala 'poderia ajudar a combater a fome, por exemplo'.",
+        "Essa afirmação corresponde exatamente à alternativa B."
+      ],
+      "distratores": {
+        "A": "Pelo contrário, o texto afirma que elas suprem nutrientes adequados às necessidades humanas.",
+        "C": "Segundo o texto, essas espécies são rústicas e resistentes a doenças e pragas.",
+        "D": "O texto destaca explicitamente a 'boa adaptação climática' das PANCs.",
+        "E": "Atualmente elas ainda não são produzidas em larga escala, sendo cultivadas sobretudo em pequenas comunidades para consumo próprio."
+      }
+    },
+    "validacao": {
+      "hash": "5f7fe18f1726d78a89d78ea2fee5153423e58c5298ee99581f5d7603c08d72e6",
+      "fingerprint": "f573b766c9158355745cb2f8d8972bdc9bd6fec9e0a14cc67ad1276215df66b9",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q005": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-regra-de-tres",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Calcula-se a variação percentual relativa à massa inicial (perda / massa verde) e utiliza-se a divisão inteira com arredondamento para cima quando o problema pede o mínimo de unidades inteiras.",
+      "passos": [
+        "Na torrefação, cada saca de 60 kg passa a pesar 48 kg, perdendo 60 - 48 = 12 kg. Em porcentagem: 12 / 60 = 1/5 = 20% (lacuna I = 20).",
+        "Para obter 1 tonelada (1 000 kg) de café torrado a 48 kg por saca: 1 000 ÷ 48 ≈ 20,83 sacas. Como 20 sacas rendem apenas 960 kg, são necessárias no mínimo 21 sacas (lacuna II = 21, alternativa D)."
+      ],
+      "distratores": {
+        "A": "Confunde a perda absoluta em quilogramas (12 kg) com a porcentagem de perda (20%).",
+        "B": "Erra tanto o cálculo percentual (usa 12 kg como 12%) quanto o número mínimo de sacas (35).",
+        "C": "Acerta os 20% da lacuna I, mas erra ao estimar 35 sacas em vez de 21.",
+        "E": "Inverte a estimativa de sacas e apresenta porcentagem incorreta (21%)."
+      }
+    },
+    "validacao": {
+      "hash": "ae1cb5be435e3066d5d799d4aaef8505c8a2807d1667ab06c7c44b6bdc663cde",
+      "fingerprint": "e54e67cf39fbd2adaf206af33552bc320479fa9adcddbce275567a02487297fb",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q006": {
+    "disciplina": "fisica",
+    "assunto": "eletrodinamica-lei-de-ohm-e-potencias",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Pela Primeira Lei de Ohm (U = R · i), a resistência elétrica é R = U / i; na divisão de potências de mesma base, subtraem-se os expoentes.",
+      "passos": [
+        "Substituindo U = 1 × 10⁻¹ V e i = 2 × 10⁻⁸ A: R = (1 × 10⁻¹) / (2 × 10⁻⁸) = 0,5 × 10^(-1 - (-8)) = 0,5 × 10⁷ Ω.",
+        "Ajustando para notação científica padrão: 0,5 × 10⁷ = 5 × 10⁶ Ω (alternativa D)."
+      ],
+      "distratores": {
+        "A": "Soma os expoentes negativos (-1 + (-8) = -9) em vez de subtrair o expoente do denominador.",
+        "B": "Subtrai os expoentes com sinal invertido (1 - 8 = -7) ao dividir 10⁻¹ por 10⁻⁸.",
+        "C": "Erra a regra de expoentes na divisão de potências de base 10.",
+        "E": "Ajusta errado a vírgula ao converter 0,5 × 10⁷ para a potência de 10⁸ em vez de diminuir o expoente para 10⁶."
+      }
+    },
+    "validacao": {
+      "hash": "09d45e732aa559b3d336caeb575eb6b701988117f2967897be8b73eae02f8471",
+      "fingerprint": "04c56329e828ec4d5912cab965846738755f7913d10709f042ab04dc8f371bc4",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q007": {
+    "disciplina": "portugues",
+    "assunto": "leitura-de-tirinha-e-humor",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "O humor em tiras científicas ou de duplo sentido nasce da quebra de expectativa entre um comportamento humano cotidiano (tagarelar) e uma necessidade biológica literal (capturar moscas).",
+      "passos": [
+        "Nos dois primeiros quadrinhos, a planta carnívora fofoca compulsivamente sobre o Cravo e a Rosa, levando uma flor a comentar 'Como é tagarela!'.",
+        "No desfecho, outra flor revela o motivo literal com o ditado 'em boca fechada não entra mosca' — ela fala sem parar para manter a armadilha aberta e se alimentar, confirmando a alternativa E."
+      ],
+      "distratores": {
+        "A": "Na tira, o Cravo é chamado pejorativamente de 'boy lixo', sem valorização do masculino.",
+        "B": "A planta carnívora usa linguagem bem coloquial e informal ('boy lixo', 'falo na lata', 'borocochô', 'ojeriza'), nunca solene.",
+        "C": "Não há alusão ou amenização de violência doméstica na conversa sobre relacionamento.",
+        "D": "Não existe canibalismo nem atribuição dessa prática a seres humanos na tira."
+      }
+    },
+    "validacao": {
+      "hash": "3793831b18949bff44e67541749b8cdef47c696edb487fd81d318a901afeaa54",
+      "fingerprint": "1ce7989f35b01b55e759ca4ec21fcf22d584b04df68292885a4d6a8e36cbdb82",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q008": {
+    "disciplina": "portugues",
+    "assunto": "morfossintaxe-vocativo-e-variacao-linguistica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "O vocativo é o termo sintaticamente isolado usado para chamar ou interpelar diretamente o interlocutor no discurso.",
+      "passos": [
+        "No 1º quadrinho, a planta dirige-se à Rosa dizendo '\"Amiga, para de sofrer...\"'; no 2º, dirige-se à interlocutora dizendo '...do Cravo, menina!'.",
+        "Em ambos os casos, os substantivos 'amiga' e 'menina' funcionam como chamamentos diretos ao ouvinte, isto é, vocativos (alternativa C)."
+      ],
+      "distratores": {
+        "A": "A alusão à cantiga 'O Cravo brigou com a Rosa' debaixo da sacada estabelece intertextualidade (relação entre textos), não metalinguagem.",
+        "B": "'Ojeriza' conserva exatamente seu sentido negativo de antipatia e aversão em relação ao Cravo.",
+        "D": "No 1º quadrinho, 'disse pra Rosa' indica destinatário; no 3º, 'pra não morrer' expressa finalidade — nenhum dos dois indica lugar.",
+        "E": "Em tirinhas de humor e diálogos informais, marcas de coloquialidade como 'pra' e 'né' são plenamente adequadas ao gênero."
+      }
+    },
+    "validacao": {
+      "hash": "a6cbb0974d3e7e911eff6331e9e75d9eb1ff842092f99669487e0cc0d452cdaf",
+      "fingerprint": "1a47e7300e927e5f681846a5b3bef4932de359c4e10a932ea0c6594a1966f596",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q009": {
+    "disciplina": "portugues",
+    "assunto": "classes-de-palavras-interjeicao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Interjeições são palavras invariáveis que sintetizam estados emotivos momentâneos determinados pelo contexto comunicativo.",
+      "passos": [
+        "Quando uma flor estranha a explicação ('Como assim?'), o girassol responde 'Uai, você não sabia?' antes de citar o ditado.",
+        "Nesse contexto de espanto diante da ingenuidade da colega, 'uai' exprime surpresa (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Não há celebração ou entusiasmo alegre na resposta, mas admiração por a outra não saber o óbvio.",
+        "C": "A personagem está tranquila e conversando, sem qualquer temor ou ameaça.",
+        "D": "Apatia significa indiferença sem emoção, oposta à reação enfática da interjeição.",
+        "E": "O girassol não demonstra nojo nem repulsa pela pergunta da amiga."
+      }
+    },
+    "validacao": {
+      "hash": "ea64f523ec85cd75cdec6c1e86f377c80e01829388dcd8dec1b0ae81dd4d73f1",
+      "fingerprint": "ec8b36854bbca8dce537b7c306ed75f0880c73e2ca55cc49804d14e10f1015b9",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q010": {
+    "disciplina": "historia",
+    "assunto": "historia-contemporanea-revolucao-dos-cravos",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "A Revolução dos Cravos (25 de abril de 1974) derrubou a ditadura salazarista em Portugal, pondo fim às guerras coloniais na África e restaurando a democracia.",
+      "passos": [
+        "O texto cita o fim da ditadura de António de Oliveira Salazar e Marcello Caetano, evento que completou 50 anos em 2024 (1974–2024).",
+        "O símbolo das flores nos canos dos fuzis — cravos vermelhos — batizou a Revolução dos Cravos, em Portugal (alternativa E)."
+      ],
+      "distratores": {
+        "A": "Na China ocorreram as Guerras do Ópio no século XIX (ligadas à papoula), sem relação com Salazar.",
+        "B": "A Guerra das Duas Rosas foi uma disputa dinástica inglesa do século XV entre as casas de York e Lancaster.",
+        "C": "Não existiu evento histórico de derrubada ditatorial denominado 'Revolução do Mandacaru' no Brasil.",
+        "D": "O movimento descrito envolve Portugal e suas colônias africanas, não a Índia."
+      }
+    },
+    "validacao": {
+      "hash": "53695d2a153c7643920459e67487ac06a9a6b77fe3c37fd669e30cdefafce129",
+      "fingerprint": "13a8024642f10804d933369075de316ca39098c02d9aa78b086f6c89697e19ee",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q011": {
+    "disciplina": "historia",
+    "assunto": "descolonizacao-africana-palop",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "As guerras de libertação enfrentadas pela ditadura portuguesa ocorreram nas antigas colônias lusófonas da África (Angola, Moçambique, Guiné-Bissau, Cabo Verde e São Tomé e Príncipe).",
+      "passos": [
+        "Entre 1961 e 1974, Portugal travou conflitos contra movimentos pró-independência em Angola, Moçambique e Guiné-Bissau/Cabo Verde.",
+        "Logo, o par correto de ex-colônias portuguesas é Angola e Cabo Verde (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Nigéria e África do Sul foram colonizadas principalmente pela Grã-Bretanha (com presença holandesa prévia no Cabo).",
+        "C": "Madagascar e Senegal integravam o império colonial francês na África.",
+        "D": "A Etiópia manteve soberania histórica (exceto breve ocupação italiana na 2ª Guerra) e o Saara Ocidental foi colônia espanhola.",
+        "E": "República Centro-Africana e Mali foram colônias da França."
+      }
+    },
+    "validacao": {
+      "hash": "8b6e818b0f27bcc35515ff010acaeaaa58b79f32fed56d654ed5ad9fd2dafc61",
+      "fingerprint": "78c819a690e85de79ab8455bad27ca7624eea7d08dfffb7821be198d836a940d",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q012": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "A compreensão literal exige verificar exatamente que propriedades o texto associa a cada substância ou material citado.",
+      "passos": [
+        "O segundo parágrafo relata que o uso do cravo em doces surgiu por sua ação repelente contra formigas, 'motivo pelo qual é usado popularmente em açucareiros'.",
+        "Essa informação é reproduzida fielmente pela alternativa B."
+      ],
+      "distratores": {
+        "A": "O texto diz que a especiaria era cara 'a preço de ouro', e não que se extraía o metal ouro junto com ela.",
+        "C": "Os medicamentos aproveitam propriedades analgésicas, antissépticas e antimicrobianas do eugenol, não sua ação repelente.",
+        "D": "O óleo essencial do cravo é rico em eugenol; a vanilina era sintetizada industrialmente a partir dele, não estando pronta em grande teor como diz a opção.",
+        "E": "Quem confere aroma artificial de baunilha é a vanilina sintetizada, não o eugenol."
+      }
+    },
+    "validacao": {
+      "hash": "40df9a3cadaaf9d9157fee2c07748a472d04ff79e9c744ebfd55da7ba1a97cc5",
+      "fingerprint": "ae28168cda8e0093d767ac17f764a06305d34f0df0ab1b0288ca7f496b37e49a",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q013": {
+    "disciplina": "quimica",
+    "assunto": "formulas-estruturais-e-moleculares",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Contando todos os átomos explícitos nas fórmulas estruturais fornecidas na prova, determina-se a fórmula molecular de cada composto para compará-los.",
+      "passos": [
+        "Na estrutura do eugenol há o anel de 6 C (3 H), mais –CH₂–CH=CH₂ (3 C, 5 H), –OH (1 O, 1 H) e –OCH₃ (1 C, 1 O, 3 H): fórmula C₁₀H₁₂O₂.",
+        "Na vanilina há o anel de 6 C (3 H), mais –CH=O (1 C, 1 H, 1 O), –OH (1 O, 1 H) e –OCH₃ (1 C, 1 O, 3 H): fórmula C₈H₈O₃. Comparando C₁₀H₁₂O₂ e C₈H₈O₃, diferem por 1 átomo de O, 2 de C e 4 de H (alternativa E)."
+      ],
+      "distratores": {
+        "A": "O eugenol possui 10 átomos de carbono, enquanto a vanilina possui 8.",
+        "B": "O eugenol apresenta 12 átomos de hidrogênio e a vanilina, 8.",
+        "C": "Ambas as moléculas são formadas exclusivamente pelos mesmos três elementos químicos: carbono (C), hidrogênio (H) e oxigênio (O).",
+        "D": "As estruturas e quantidades atômicas diferem na cadeia lateral (propenila no eugenol versus aldeído na vanilina)."
+      }
+    },
+    "validacao": {
+      "hash": "0fcacff2e81deae80de18b5a643cff632d7a2b4b79785fc9db011a71b2a23f0b",
+      "fingerprint": "514f371e6e8ec086c12c71649f8237bc49ed0ab5ffa0b09ca0a7eba41deb605b",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q014": {
+    "disciplina": "historia",
+    "assunto": "grandes-navegacoes-e-especiarias",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Nativo das Ilhas Molucas (Indonésia, Ásia), o cravo-da-índia era uma das cobiçadas especiarias orientais trazidas ao Atlântico e ao Brasil pelo comércio marítimo português na Idade Moderna.",
+      "passos": [
+        "O texto recorda que o comércio do cravo-da-índia motivou viagens de navegadores europeus rumo à Ásia.",
+        "Durante as Grandes Navegações e a expansão colonial portuguesa nos séculos XVI–XVII, mudas e especiarias asiáticas foram trazidas e aclimatadas no Brasil (alternativa A)."
+      ],
+      "distratores": {
+        "B": "O cravo-da-índia é asiático (não americano pré-colombiano) e não chegou ao Brasil por trilhas incas há 5 000 anos.",
+        "C": "A cultura de Clóvis corresponde a populações paleolíticas norte-americanas, sem ligação com especiarias da Indonésia nem migração da Europa.",
+        "D": "O cravo-da-índia, a canela e o gengibre são originários do continente asiático, difundidos pelas rotas marítimas europeias.",
+        "E": "A especiaria não é originária do norte da Itália nem aguardou o fim do século XIX para chegar ao Brasil."
+      }
+    },
+    "validacao": {
+      "hash": "915cb28d9ff054c2c5efc0cd7c91d3a0476f31f9d1525d3b07a86b9b85aaad49",
+      "fingerprint": "17c8a26cd39e8e946d7c5e3c648e764a7fce1301d85909924e30d9333adcd376",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q015": {
+    "disciplina": "quimica",
+    "assunto": "separacao-de-misturas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Na destilação (simples ou por arraste a vapor), aquece-se a mistura líquida até vaporizar o componente volátil/essência e resfria-se o vapor num condensador para recolher o destilado.",
+      "passos": [
+        "A figura mostra um balão com 'cravo + água' sob aquecimento, cujos vapores passam por um tubo refrigerado por 'água fria' (condensador) e gotejam no béquer.",
+        "Esse aparato clássico representa uma destilação (por arraste a vapor), alternativa D."
+      ],
+      "distratores": {
+        "A": "Filtração separa sólido de fluido usando meio poroso (funil e papel de filtro), sem aquecimento nem condensador.",
+        "B": "Decantação baseia-se na diferença de densidade com repouso em funil de bromo ou béquer, sem ebulição.",
+        "C": "Sublimação é a passagem direta do estado sólido para o gasoso sem passar pelo líquido.",
+        "E": "Floculação é a agregação de partículas suspensas em flocos maiores no tratamento de água com coagulantes."
+      }
+    },
+    "validacao": {
+      "hash": "7a381e2c6491eb4223c309e499fd650bbcf85c07e3b4aa3a32595c127dbd9042",
+      "fingerprint": "5dc13879e5278a3307cb905e27ad9e98ab0a6b4d3642927c347cd9755f192d9f",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q016": {
+    "disciplina": "matematica",
+    "assunto": "principio-fundamental-da-contagem",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Pelo Princípio Fundamental da Contagem (ou arranjo simples), escolhendo 3 letras distintas em ordem de um conjunto com n letras diferentes, o total é n × (n - 1) × (n - 2).",
+      "passos": [
+        "Na palavra 'ABACAXI', as letras diferentes disponíveis são A, B, C, X e I — portanto, n = 5 letras distintas.",
+        "Para uma sigla de 3 letras diferentes: 5 opções para a 1ª letra, 4 para a 2ª e 3 para a 3ª, totalizando 5 × 4 × 3 = 60 siglas (alternativa C)."
+      ],
+      "distratores": {
+        "A": "Corresponde a usar apenas 4 letras distintas (4 × 3 × 2 = 24), esquecendo uma das letras diferentes de ABACAXI.",
+        "B": "Equivale ao número de combinações de 7 elementos tomados 3 a 3, ignorando as repetições de 'A' e que a ordem das letras importa numa sigla.",
+        "D": "Não decorre do arranjo correto de 3 letras dentre as 5 disponíveis.",
+        "E": "Calcula 7 × 6 × 5 = 210 como se todas as 7 letras de ABACAXI fossem diferentes entre si."
+      }
+    },
+    "validacao": {
+      "hash": "ac29869930e47020bb2c6469dbf61709437b816f1cbab39bbb00865495e5d0ff",
+      "fingerprint": "a41ada356131f84e91f85453a9fc8912d086701fc055a27a9e0e1b9ed6c7a233",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q017": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-tabela",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Para aplicar duas porcentagens sucessivas sobre um total, multiplicam-se as frações percentuais correspondentes pelo valor inicial.",
+      "passos": [
+        "O setor de congelados reúne pessoas de 18 a 24 anos, que correspondem a 38% na tabela. Em 200 participantes: 0,38 × 200 = 76 pessoas no setor.",
+        "Como 75% dos frequentadores são homens, há 0,75 × 76 = (3/4) × 76 = 57 homens no setor de congelados (alternativa B)."
+      ],
+      "distratores": {
+        "A": "19 representa os 25% de mulheres nesse setor (76 - 57 = 19), não o número de homens.",
+        "C": "Resulta de somar porcentagens ou escolher a faixa errada (45% + ...) da tabela.",
+        "D": "Não corresponde à aplicação sucessiva de 38% e 75% sobre 200.",
+        "E": "Resulta de aplicar 75% apenas sobre 190 ou somar faixas incorretas da tabela."
+      }
+    },
+    "validacao": {
+      "hash": "8097c574e3664a58c612a55b67ba48d0b4949559acde3c5cafe0911d4fbc2615",
+      "fingerprint": "c98285f9f25230e29d92c09c090a698508397dba34bb8cdfdd6b67feb1f631df",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q018": {
+    "disciplina": "biologia",
+    "assunto": "reino-plantae-angiospermas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Angiospermas são plantas vasculares (com vasos condutores), dotadas de raiz, caule, folhas, flores e frutos que protegem as sementes em seu interior.",
+      "passos": [
+        "O enunciado destaca que tanto o maracujá-azul quanto a costela-de-adão produzem flores e apresentam sementes no interior de frutos comestíveis.",
+        "Além de possuírem folhas e vasos condutores de seiva (traqueófitas), essas características definem o grupo das Angiospermas (alternativa C)."
+      ],
+      "distratores": {
+        "A": "Pteridófitas (samambaias) têm vasos condutores e folhas, mas não produzem flores, frutos nem sementes.",
+        "B": "Gimnospermas (pinheiros, araucárias) possuem sementes nuas e não produzem flores verdadeiras nem frutos.",
+        "D": "Gimnospermas possuem vasos condutores e não formam flores nem frutos.",
+        "E": "Angiospermas possuem vasos condutores bem desenvolvidos e produzem flores e frutos."
+      }
+    },
+    "validacao": {
+      "hash": "cc1a0c9305c5de7a45f8d18cbb0b958ff28695dd8739efb5106123ff675864f3",
+      "fingerprint": "23056b19c3ad0f4b2d76cfbf9c67e64b0c76b9d71a853633fdd1a29e3861fb03",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q020": {
+    "disciplina": "quimica",
+    "assunto": "substancias-simples-compostas-e-fotossintese",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Substância simples é formada por um único elemento químico, enquanto substância composta contém dois ou mais elementos químicos distintos.",
+      "passos": [
+        "Na equação 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂, CO₂, H₂O e C₆H₁₂O₆ possuem mais de um elemento químico (são substâncias compostas).",
+        "Apenas o gás oxigênio (O₂) é formado por átomos de um único elemento químico, havendo portanto só uma substância simples (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Há três substâncias compostas na equação: CO₂, H₂O e C₆H₁₂O₆.",
+        "C": "A água (H₂O) está à esquerda da seta, funcionando como reagente consumido (e não produto).",
+        "D": "O gás carbônico (CO₂) é absorvido como reagente; quem é liberado é o O₂.",
+        "E": "A fotossíntese é um processo endotérmico que absorve energia luminosa solar para sintetizar glicose."
+      }
+    },
+    "validacao": {
+      "hash": "adace4a35a58eccb53e22e0887f6ff728fa14ad7875b96050ba40b8350f13469",
+      "fingerprint": "df9b2614d6fe91639808378f2d1a4b97c0daa51929330e7ee41b81ab8bf1370c",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q021": {
+    "disciplina": "biologia",
+    "assunto": "fotossintese-e-espectro-luminoso",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "A clorofila absorve fortemente os comprimentos de onda do vermelho e do azul-violeta e reflete o verde; a luz branca contém todo o espectro visível, maximizando a taxa fotossintética.",
+      "passos": [
+        "Sem luz (grupo III) não há fotossíntese; sob luz verde monocromática (grupo II), grande parte da radiação é refletida pelas folhas verdes, gerando baixa absorção.",
+        "Já o grupo I recebe luz branca, que inclui os comprimentos de onda mais absorvidos pelos pigmentos fotossintéticos, permitindo maior produção de matéria orgânica e crescimento (alternativa C)."
+      ],
+      "distratores": {
+        "A": "No escuro completo (grupo III), a planta não faz fotossíntese e acaba morrendo após esgotar suas reservas.",
+        "B": "A luz verde é justamente a menos absorvida pela clorofila (motivo pelo qual vemos as folhas verdes).",
+        "D": "A luz branca abrange o espectro visível (~400–700 nm), e não a faixa ultravioleta.",
+        "E": "Sob luz verde apenas, a taxa fotossintética é reduzida, limitando o crescimento vegetativo."
+      }
+    },
+    "validacao": {
+      "hash": "8651c69d9fa5e7bbff8cf30d6360d4a530147778ef2a6a69f87525efe77cb74d",
+      "fingerprint": "e76853c62693c457f85bdd20b087e7dfe8afc908f75e7c453ef4e8bd534e2dd9",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q022": {
+    "disciplina": "geografia",
+    "assunto": "biomas-brasileiros-caatinga",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "A Caatinga é um bioma exclusivamente brasileiro adaptado ao clima semiárido, com plantas xerófitas dotadas de espinhos ou folhas reduzidas, caules armazenadores de água e raízes profundas.",
+      "passos": [
+        "O enunciado destaca frutos típicos da Caatinga (umbuzeiro, juazeiro, mandacaru, cajueiro), associada ao semiárido nordestino.",
+        "Sua vegetação heterogênea apresenta adaptações à escassez hídrica — folhas modificadas/atrofiadas, caules suculentos e raízes desenvolvidas — conforme descreve a alternativa C."
+      ],
+      "distratores": {
+        "A": "Descreve traços próximos ao Cerrado (galhos retorcidos e duas estações marcantes) ou palmeiras (Mata dos Cocais), não da Caatinga semiárida.",
+        "B": "Caracteriza florestas tropicais úmidas como a Amazônia ou a Mata Atlântica.",
+        "D": "Mistura características de floresta fechada com os Pampas (campos sulinos de gramíneas).",
+        "E": "Descreve a floresta boreal/taiga (ou mata de araucárias fria), dominada por coníferas em baixas temperaturas."
+      }
+    },
+    "validacao": {
+      "hash": "65565d62f6ef5f74a244681b0512eff3384e048bc47dd9c3169ad0a9dc8445b9",
+      "fingerprint": "964a225e1f8dd63bc91ff333d6278f3fbfb46fab252523cd532d8d2f810b86ad",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q023": {
+    "disciplina": "fisica",
+    "assunto": "termologia-propagacao-de-calor-ilha-de-calor",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Superfícies urbanas escuras e impermeáveis (asfalto, concreto) absorvem intensa radiação solar e reemitem calor por irradiação térmica (infravermelho) para o ar adjacente.",
+      "passos": [
+        "O texto explica que as ilhas de calor decorrem da 'absorção e retenção do calor pelas ruas e construções da cidade'.",
+        "Esse aquecimento começa pela absorção da radiação eletromagnética solar e posterior emissão de calor por irradiação térmica, justificando a alternativa A."
+      ],
+      "distratores": {
+        "B": "A radiação térmica emitida por construções aquece a atmosfera urbana, não impedindo a movimentação das nuvens.",
+        "C": "Condução térmica exige transferência de energia entre partículas em contato material direto, não deslocamento de ônibus.",
+        "D": "O efeito principal da ilha de calor vem da radiação solar absorvida e reemitida por asfalto e fachadas expostas ao sol, não de calor conduzido de residências.",
+        "E": "Metrôs não são a causa principal do aquecimento superficial atribuído às ruas e construções."
+      }
+    },
+    "validacao": {
+      "hash": "632f47ea1f086d9696a75056cce942bf0bc6d44e00b4d929bd34ed4f87c54e4a",
+      "fingerprint": "45c846c67e068f9f42a58ef9d374ac943407eb1ee115237a17bb1e8517ab64c0",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q024": {
+    "disciplina": "biologia",
+    "assunto": "ecologia-urbana-e-microclima",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Copas arbóreas interceptam e absorvem parte da radiação solar (além de promover sombreamento e evapotranspiração), reduzindo o aquecimento do pavimento e amenizando ilhas de calor.",
+      "passos": [
+        "Os corredores verdes introduzem vegetação arbórea extensa ao longo de vias urbanas antes expostas diretamente ao sol.",
+        "Ao sombrear e absorver parte da energia solar, as árvores reduzem o aquecimento de ruas e edifícios vizinhos, derrubando a temperatura local (alternativa B)."
+      ],
+      "distratores": {
+        "A": "A variação pontual de O₂ em ruas arborizadas não altera o clima por si só.",
+        "C": "As árvores ajudam a sequestrar CO₂ e filtrar particulados, mas jamais eliminam todo o CO₂ ou toda a poluição atmosférica.",
+        "D": "A fotossíntese é exatamente o processo que consome parte da energia luminosa, e o sombreamento/evapotranspiração resfria o solo em vez de criar barreira contra absorção energética como afirma a opção.",
+        "E": "Pelo contrário, corredores arborizados favorecem a ventilação fresca e o resfriamento por evapotranspiração."
+      }
+    },
+    "validacao": {
+      "hash": "5ef402b763441eb66b827d8eac38c3dfd5707be83e0e5758443dc5d6223bb86f",
+      "fingerprint": "2b6d4cbf29661176ef531ba0c838742604a9af7e6dc789fef6401447d109f593",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q025": {
+    "disciplina": "matematica",
+    "assunto": "geometria-espacial-volume-paralelepipedo",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "O volume de um paralelepípedo reto-retângulo é V = comprimento × largura × altura; multiplica-se o volume unitário pela quantidade total de peças no percurso.",
+      "passos": [
+        "Volume de um dormente prismático: V = 2 m × 0,24 m × 0,16 m = 0,0768 m³.",
+        "Em 2 km de ferrovia são usados 2 × 1 600 = 3 200 dormentes. Volume total de madeira: 3 200 × 0,0768 = 245,76 m³ (alternativa D)."
+      ],
+      "distratores": {
+        "A": "Multiplica por apenas 1 000 dormentes (ou usa 1 dormente × 1 000) em vez de 3 200.",
+        "B": "Calcula o volume para apenas 1 km (1 600 × 0,0768 = 122,88 m³), esquecendo que a linha tem 2 km.",
+        "C": "Não corresponde ao produto exato de 3 200 × 0,0768 m³.",
+        "E": "Equivale a 1,5 vezes o volume correto (3 km de ferrovia = 4 800 dormentes)."
+      }
+    },
+    "validacao": {
+      "hash": "83b8e263d5b798017934ef6796bca8b5697cc8754b5873db787ee61c48847202",
+      "fingerprint": "70333df64e12221e8955d72b963ec7cef4615b88b639b0887989c6f964147793",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q026": {
+    "disciplina": "matematica",
+    "assunto": "razao-e-porcentagem",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Calcula-se a fração ou porcentagem complementar até 100% e simplificam-se as razões dividindo os termos pelo máximo divisor comum.",
+      "passos": [
+        "Somando os três primeiros tipos: 25% + 30% + 35% = 90%; portanto, os dormentes prismáticos representam 100% - 90% = 10% do total.",
+        "A razão entre dormentes de duas faces (35%) e semi-roliços (30%) é 35/30; dividindo numerador e denominador por 5, obtém-se 7/6 (alternativa E)."
+      ],
+      "distratores": {
+        "A": "A razão entre roliço (25%) e prismático (10%) é 25/10 = 5/2, e não 2/1.",
+        "B": "A soma de semi-roliços (30%) e prismáticos (10%) resulta em 40%, não 35%.",
+        "C": "Os 10% correspondem à quantidade de dormentes prismáticos (160 unidades), não a uma extensão contínua de 300 metros da via.",
+        "D": "A diferença entre duas faces (35%) e prismáticos (10%) é de 25 pontos percentuais, e não 5%."
+      }
+    },
+    "validacao": {
+      "hash": "e21efb7214aec6f453bc18cdfc8616d052a4f96f84c40f1dbba5c9a3a943e585",
+      "fingerprint": "37eea139805b0a33deb112bdf06bd4771bcc21b11e9f65f12ffb00bc229d40ab",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q027": {
+    "disciplina": "historia",
+    "assunto": "idade-media-inquisicao-e-caca-as-bruxas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Na transição da Baixa Idade Média para a Idade Moderna, o Tribunal da Inquisição reprimiu heresias e perseguiu mulheres conhecedoras de saberes populares sob acusação de bruxaria.",
+      "passos": [
+        "O enunciado situa a repressão católica contra práticas pagãs e contra mulheres reconhecidas como 'bruxas' entre o fim do século XIV e a primeira metade do XV.",
+        "Esse movimento de vigilância doutrinária, interrogatórios e condenações foi institucionalizado pela Inquisição (alternativa C)."
+      ],
+      "distratores": {
+        "A": "O Iluminismo foi um movimento racionalista do século XVIII, crítico do dogmatismo religioso e do absolutismo.",
+        "B": "Descreve características modernas da globalização recente, anacrônicas para o século XIV–XV.",
+        "D": "As repúblicas modernas generalizaram-se na Europa apenas séculos depois, a partir da Revolução Francesa e dos séculos XIX–XX.",
+        "E": "Máquinas a vapor pertencem à Revolução Industrial do século XVIII, muito posterior ao período mencionado."
+      }
+    },
+    "validacao": {
+      "hash": "ef65149c047e47d69cb2565028cb8a21b408edea0f64d8644d1f2640791f0b56",
+      "fingerprint": "c9a7fb0aa9b90b0fea033ef396102b316e712f6291ca66a501370c45ac01eaf5",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q028": {
+    "disciplina": "biologia",
+    "assunto": "saude-respiratoria-e-clima-seco",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Em períodos de baixa umidade do ar e fumaça, a hidratação frequente protege as mucosas das vias respiratórias, especialmente em grupos mais vulneráveis como crianças e idosos.",
+      "passos": [
+        "O texto alerta para o aumento de problemas respiratórios (rinite, sinusite) causados por seca severa e fumaça de queimadas.",
+        "Entre as opções, apenas a alternativa E apresenta medidas corretas de proteção: atenção redobrada a crianças e idosos e ingestão abundante de água e sucos naturais."
+      ],
+      "distratores": {
+        "A": "Umidificador e bacia com água deixam o ar mais úmido (não mais seco) para aliviar as mucosas.",
+        "B": "Deve-se beber bastante — e jamais pouca — água em clima seco.",
+        "C": "Manter ambientes fechados dificulta a circulação do ar e agrava alergias causadas por ácaros (que são nocivos, não 'amigos' da saúde).",
+        "D": "Deve-se lavar cobertores guardados justamente para eliminar fungos e mofos prejudiciais às vias respiratórias."
+      }
+    },
+    "validacao": {
+      "hash": "4ad47128c86e6b75a4df5876f05f5b511942157d64ec56ff9091303c94d30a17",
+      "fingerprint": "b9b1424a2b9bada282663c656ebca7d581fb37bc6a11e14ffd9c51c0b4024052",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q029": {
+    "disciplina": "geografia",
+    "assunto": "politicas-ambientais-e-queimadas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "O combate eficaz às queimadas e à degradação ambiental combina fiscalização, educação ambiental contínua e estímulo ao manejo agrícola sem uso de fogo.",
+      "passos": [
+        "Diante do recorde de incêndios (160 mil focos) e degradação da qualidade do ar, políticas públicas precisam prevenir novos focos de fogo.",
+        "Programas de educação ambiental aliados a incentivos para práticas agrícolas sustentáveis reduzem incêndios de origem humana, confirmando a alternativa D."
+      ],
+      "distratores": {
+        "A": "Liberar queimadas em áreas de proteção e abrir rodovias próximas intensificam o desmatamento e novos incêndios.",
+        "B": "Reduzir fiscalização e incentivar pastagens sobre florestas agrava diretamente os focos de queimada.",
+        "C": "Estimular o desmatamento amplia a ocorrência de fogo e seca extrema.",
+        "E": "Usar queimadas para limpar terrenos é justamente uma das principais causas dos incêndios florestais no país."
+      }
+    },
+    "validacao": {
+      "hash": "557597f5d33386381d099e9b2a8b9fa36b1818ce33730f152fc0352121d5f0f5",
+      "fingerprint": "b648e407c4a9ec0636f84ac1aba12c3bfcc9e4f58d0ac00a8a50ac7bf5602a18",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q030": {
+    "disciplina": "geografia",
+    "assunto": "sustentabilidade-socioambiental",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "A sustentabilidade integral concilia conservação dos ecossistemas naturais com responsabilidade ética, saúde e justiça social para as populações humanas.",
+      "passos": [
+        "O comando pede orientações 'verdadeiramente sustentáveis e não violentas', considerando tanto o meio ambiente quanto as implicações sociais e éticas.",
+        "Equilibrar preservação ambiental com bem-estar humano, evitando violência e impactos colaterais destrutivos, atende exatamente ao pedido (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Introduzir espécies exóticas sem avaliação ecológica ameaça a biodiversidade nativa e pode gerar pragas invasoras.",
+        "C": "O comando exige expressamente soluções não violentas e éticas com a sociedade.",
+        "D": "O próprio exemplo do agave no México mostra que o cultivo vegetal irresponsável também pode degradar solos e ecossistemas.",
+        "E": "Alimentos ultraprocessados também dependem de matérias-primas agrícolas, embalagens, energia e transporte industrial."
+      }
+    },
+    "validacao": {
+      "hash": "2f3e2b5325c1e8ce175efc553697927e746f3d238f9e31f4ebb70e61a234b5b1",
+      "fingerprint": "f18a7a60e047e54a1265dd2fcfd974b6f3704ab8c212f047a8db5906c45494db",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q031": {
+    "disciplina": "matematica",
+    "assunto": "funcao-quadratica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Para calcular o valor de uma função quadrática E(t) = a·t² + b·t + c em um instante dado, substitui-se a variável t pelo valor numérico e respeita-se a ordem das operações.",
+      "passos": [
+        "Substituindo t = 6 semanas em E(t) = -2t² + 15t + 9: E(6) = -2·(6²) + 15·6 + 9.",
+        "Calculando: -2·36 + 90 + 9 = -72 + 99 = 27% (alternativa B)."
+      ],
+      "distratores": {
+        "A": "Resulta de erro no cálculo da potência 6² ou do sinal de -2t².",
+        "C": "Não corresponde ao valor obtido ao substituir t = 6 na função.",
+        "D": "Ocorre se o candidato usar coeficiente errado no termo quadrático.",
+        "E": "Resulta de ignorar parcialmente a subtração ou errar o sinal em -2·36."
+      }
+    },
+    "validacao": {
+      "hash": "061561f343f3f420463a2643c24c53436fb76f11ae0942dba73281d50b0a736f",
+      "fingerprint": "51a28eb2dd61f8f2de32ab7b69f09389e873a30c6cd77997078b244089ae9750",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q032": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "A compreensão textual conecta informações descritas nos parágrafos para identificar a proposta pedagógica de integração entre currículo geral e prática profissional.",
+      "passos": [
+        "O texto descreve a alternância entre aulas regulares (História, Matemática) e vivência no sítio da família (dimensionamento de piquetes), integrando educação formal e prática agrícola.",
+        "Logo, os alunos adquirem tanto competências escolares gerais quanto saberes aplicáveis à propriedade rural (alternativa E)."
+      ],
+      "distratores": {
+        "A": "Os estudantes passam uma semana na escola propriamente dita e outra no sítio; o modelo não existe para deixar de construir escolas.",
+        "B": "O projeto é promovido oficialmente pela Secretaria de Estado da Educação de Santa Catarina em parceria com a associação.",
+        "C": "O texto confirma que a Casa Familiar Rural foi implantada e funciona em Santa Catarina.",
+        "D": "Os estudantes cursam o Ensino Médio regular integrado com Qualificação Técnica em Agricultura, mantendo as disciplinas obrigatórias."
+      }
+    },
+    "validacao": {
+      "hash": "e2ede03dd5315e169c423e84f2987fe3c5f72ed87a4ef4930bb60b9c8d3312f9",
+      "fingerprint": "20b09f9bf1db5b49f44a3102a99c679d53f5a2d25819c6e9aa3c0c9146d69cb4",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q033": {
+    "disciplina": "geografia",
+    "assunto": "extrativismo-vegetal-e-seringueiros",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "O seringueiro realiza extrativismo vegetal sustentável na Floresta Amazônica por meio de incisões na casca da seringueira (Hevea brasiliensis) para coleta do látex.",
+      "passos": [
+        "O texto apresenta Chico Mendes como profissional seringueiro e fundador de reservas extrativistas não predatórias no Acre.",
+        "A atividade típica desse ofício é cortar (talhar) superficialmente o tronco da seringueira para recolher o látex usado na produção de borracha natural (alternativa C)."
+      ],
+      "distratores": {
+        "A": "Reservas extrativistas visam manter a floresta em pé, opondo-se à derrubada para soja e pastagem extensiva.",
+        "B": "A seringueira é árvore nativa da Amazônia, e o seringueiro preserva — nunca derruba — as árvores produtoras de látex.",
+        "D": "Chico Mendes defendia reservas extrativistas e reforma agrária para seringueiros sem invadir terras indígenas.",
+        "E": "Os sindicatos liderados por Chico Mendes promoviam 'empates' justamente para impedir o desmatamento da floresta."
+      }
+    },
+    "validacao": {
+      "hash": "c97f8b79fa1f584b9f428ee52929d57390a90fabc47c915d0f496bd4a63013d4",
+      "fingerprint": "9214a946102b7a66c8a3be966cca89268cff1e4ab5ad52d1640325213bde1fb1",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q034": {
+    "disciplina": "historia",
+    "assunto": "brasil-colonial-drogas-do-sertao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "No Brasil colonial (séculos XVII e XVIII), 'drogas do sertão' designava produtos extrativistas da Amazônia (como cacau, guaraná, castanha, urucum e pimenta) altamente valorizados na Europa como especiarias.",
+      "passos": [
+        "Após o declínio do monopólio português sobre as especiarias orientais, a Coroa explorou produtos vegetais nativos da Bacia Amazônica com mão de obra indígena.",
+        "Esses gêneros extrativistas eram exportados como especiarias e produtos medicinais/aromáticos para o mercado europeu (alternativa E)."
+      ],
+      "distratores": {
+        "A": "A palavra 'drogas' significava originalmente especiarias e substâncias aromáticas/medicinais secas, jamais entorpecentes sintéticos para os EUA (que nem existiam no século XVI).",
+        "B": "Eram produtos vegetais de coleta florestal voltados à exportação europeia, não pecuária interna.",
+        "C": "Tratava-se de matérias-primas extrativistas in natura destinadas ao comércio externo metropolitano.",
+        "D": "A civilização Maia localizava-se na Mesoamérica e não recebia especiarias amazônicas da Coroa Portuguesa."
+      }
+    },
+    "validacao": {
+      "hash": "b4a2b7b52caeab665d0c88d3dc249a01c5f1a75bcda53b23b1c67a2607803134",
+      "fingerprint": "3e742a51880d90b1982c4c5e5c1823c8c6be6a427320258b54695bacaec4ff2c",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q035": {
+    "disciplina": "fisica",
+    "assunto": "energia-e-transformacoes-energeticas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Combustíveis como o óleo diesel armazenam energia química em suas ligações moleculares, convertida pelo motor a combustão em movimento do veículo (energia cinética).",
+      "passos": [
+        "O equipamento citado no texto são 'os tratores movidos a diesel', responsáveis por deslocar-se cobrindo grandes áreas agrícolas.",
+        "Na queima do diesel para movimentar o trator, a transformação útil principal ocorre de energia química para energia cinética (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Tratores a diesel não funcionam por aquecimento elétrico resistivo, mas por motor térmico a combustão.",
+        "C": "O ruído do motor (energia sonora) é perda indesejada de energia, não o que gera trabalho produtivo no plantio.",
+        "D": "O motor converte energia química em térmica e depois em cinética útil, e não cinética em térmica como finalidade produtiva.",
+        "E": "Não há conversão de energia solar luminosa movendo o motor a diesel."
+      }
+    },
+    "validacao": {
+      "hash": "ae4814c0b4ebc4cd932d220b35aa503031d6fcf3acf783e92b45285752b01c60",
+      "fingerprint": "06ca4155432cdee0ce5fd819d649267c857d787bddfe8f2fa352ee6d7e7c96e2",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q036": {
+    "disciplina": "matematica",
+    "assunto": "perimetro-razao-e-velocidade-media",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "O perímetro de um quadrado de lado L é P = 4 · L, e o tempo gasto com velocidade média constante v é Δt = Δs / v (convertendo horas em minutos multiplicando por 60).",
+      "passos": [
+        "O perímetro da plantação quadrada de lado 500 m mede P = 4 × 500 m = 2 000 m = 2 km.",
+        "À velocidade média de 10 km/h, o tempo gasto é Δt = 2 km ÷ 10 km/h = 0,2 h. Convertendo para minutos: 0,2 × 60 = 12 minutos (alternativa B)."
+      ],
+      "distratores": {
+        "A": "3 minutos seria o tempo para percorrer apenas um único lado de 500 m (0,5 km), esquecendo os outros três lados do perímetro.",
+        "C": "Equivale a dividir errado 2 km por 6 km/h ou errar a fração de hora.",
+        "D": "Resulta de dividir 2 000 m por 10 sem converter as unidades de km/h e minutos.",
+        "E": "Confunde a metade do lado (250) com o cálculo do tempo em minutos."
+      }
+    },
+    "validacao": {
+      "hash": "2d6629981eaf8883ae0a1cf5a686f90217efb143e57371e764dc407c5fffb76a",
+      "fingerprint": "7987f163a2110fa70ee535635d909fa68b73943c7bf7d5e04f23c2ed80980a8b",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q037": {
+    "disciplina": "biologia",
+    "assunto": "parasitologia-e-malaria",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "A malária (impaludismo) é causada por protozoários esporozoários do gênero Plasmodium e transmitida pela picada da fêmea do mosquito Anopheles.",
+      "passos": [
+        "O enunciado identifica a doença como malária, tratada historicamente com quinina extraída da quina amarela.",
+        "Biologicamente, seu agente etiológico é o protozoário do gênero Plasmodium (alternativa E)."
+      ],
+      "distratores": {
+        "A": "A malária não se transmite por contato direto pessoa a pessoa, necessitando do vetor mosquito-prego (Anopheles).",
+        "B": "O inseto barbeiro transmite a doença de Chagas, e não a malária.",
+        "C": "Escherichia (como E. coli) é uma bactéria intestinal, sem relação com a malária.",
+        "D": "Protozoários do gênero Trypanosoma causam a doença de Chagas (T. cruzi) e a doença do sono."
+      }
+    },
+    "validacao": {
+      "hash": "964eb4d6a15a7a453c93dfd7fd3bb0ade3a1d6c4b36d464ba6764016de3ca1af",
+      "fingerprint": "a846463ef3c0449237da5d3c9ae53d3e6cac55ac85c7f9949f9c495dce50f41b",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q038": {
+    "disciplina": "historia",
+    "assunto": "cultura-indigena-e-alimentacao-no-brasil",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Domesticada pelos povos originários da Amazônia e da América do Sul há milênios, a mandioca formou a base alimentar do Brasil indígena, colonial e contemporâneo.",
+      "passos": [
+        "As alternativas avaliam conhecimentos históricos e culturais sobre a mandioca no território brasileiro.",
+        "A alternativa B registra corretamente seu cultivo milenar pré-cabralino (há mais de quatro mil anos) e sua centralidade simbólica e sagrada nas culturas indígenas (como no mito de Mani)."
+      ],
+      "distratores": {
+        "A": "A mandioca é riquíssima fonte de carboidratos (amido) na alimentação humana, sem uso como alucinógeno.",
+        "C": "Seu consumo (farinha, tapioca, polvilho, aipim) está presente em todas as regiões do Brasil.",
+        "D": "Embora a mandioca-brava contenha ácido cianídrico na forma crua, o processamento tradicional (ralar, prensar, torrar ou cozinhar) elimina a toxina e sua venda é totalmente permitida.",
+        "E": "A mandioca é planta nativa da América do Sul, já amplamente cultivada muito antes da chegada de imigrantes árabes ou europeus."
+      }
+    },
+    "validacao": {
+      "hash": "b978c3893025d6c14f673ceba6a7d0b9e38b141fec0e12de8f9f7f9ae6f6f720",
+      "fingerprint": "844968a55dd5c07bbb7dba777248837b6939fa516c92eed2d44e34423d37590e",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q039": {
+    "disciplina": "biologia",
+    "assunto": "nutricao-e-fisiologia-humana",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "A compreensão textual integrada a noções de nutrição exige ligar os minerais listados às suas funções fisiológicas declaradas no texto-base.",
+      "passos": [
+        "O segundo parágrafo afirma que as folhas da moringa possuem elevado teor de minerais (cálcio, potássio, fósforo, magnésio e ferro) e que 'alguns desses minerais não só fortalecem ossos e dentes, como também colaboram na contração muscular'.",
+        "A alternativa B reproduz exatamente essa relação descrita no texto."
+      ],
+      "distratores": {
+        "A": "O texto apresenta a moringa como 'superalimento do futuro' rico em fibras benéficas ao intestino, jamais como planta tóxica.",
+        "C": "Pelo contrário, as fibras ajudam na atividade intestinal (peristaltismo) e combatem a prisão de ventre.",
+        "D": "As sementes são ricas em ácido oleico associado ao aumento do colesterol 'bom' (HDL), e não à redução dele nem à tireoide.",
+        "E": "As sementes atuam como coagulante natural atraindo partículas de sujeira em suspensão (floculação/decantação), não como biocida contra larvas de vermes."
+      }
+    },
+    "validacao": {
+      "hash": "dbec8ae03b3df5e5967bb808a77894084ea6a88a13a736df57e280eb6c8ad367",
+      "fingerprint": "095bd8c36f81fe0a7e1201dc0e6b4e3087b8483cd1cf1f8d3cf615137beab57e",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q040": {
+    "disciplina": "biologia",
+    "assunto": "bioquimica-sais-minerais-e-vitaminas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Cada sal mineral e vitamina desempenha funções metabólicas específicas: o ferro integra a hemoglobina no transporte de O₂, a vitamina C previne o escorbuto e a vitamina A atua na visão e epitélios.",
+      "passos": [
+        "Entre as cinco afirmações sobre os nutrientes citados no texto, verifica-se o papel bioquímico de ferro, potássio, magnésio e vitaminas A e C.",
+        "A alternativa A acerta integralmente ao relacionar o ferro à formação da hemoglobina, proteína das hemácias que transporta oxigênio dos pulmões aos tecidos."
+      ],
+      "distratores": {
+        "B": "O escorbuto decorre da deficiência de vitamina C, e o funcionamento dos olhos depende sobretudo da vitamina A.",
+        "C": "Anticorpos (imunoglobulinas) são proteínas produzidas por linfócitos B/plasmócitos, e não vitaminas como a vitamina A.",
+        "D": "O mineral indispensável à produção dos hormônios da glândula tireoide é o iodo, não o magnésio.",
+        "E": "Como reforça o texto da própria prova, vitaminas como a C não são sintetizadas pelo organismo humano e precisam ser obtidas na alimentação."
+      }
+    },
+    "validacao": {
+      "hash": "685958f01f6c09a8aa58d19999c0a9138c569d0d700387c827899610ca20512b",
+      "fingerprint": "daac26b0959519ca4f27934cc8fecd5aff92a02287d2ca269d987016e68a05f5",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q041": {
+    "disciplina": "quimica",
+    "assunto": "estrutura-atomica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Na notação ᴬ_Z X, o número superior A representa a massa atômica (prótons + nêutrons) e o inferior Z representa o número atômico (prótons); logo, N = A - Z.",
+      "passos": [
+        "Para o cálcio (⁴⁰₂₀Ca), temos número de massa A = 40 e número atômico Z = 20.",
+        "Calculando os nêutrons: N = 40 - 20 = 20 nêutrons, confirmando a alternativa A."
+      ],
+      "distratores": {
+        "B": "No ferro (⁵⁶₂₆Fe), 56 é o número de massa (A); seu número atômico é Z = 26.",
+        "C": "No potássio (³⁹₁₉K), o número atômico é Z = 19 (15 é o do fósforo, ³¹₁₅P).",
+        "D": "O elemento de menor número de massa entre os dados é o magnésio (²⁴₁₂Mg, A = 24), menor que o do fósforo (A = 31).",
+        "E": "O magnésio tem 24 - 12 = 12 nêutrons; o maior número de nêutrons é o do ferro (56 - 26 = 30 nêutrons)."
+      }
+    },
+    "validacao": {
+      "hash": "4cd0817b1d001370db0a22e7b335820f09f0f306aad8f86c06ba185c4b421881",
+      "fingerprint": "1a4d86a15585c30fb5f944e40c11946d692912d91297d5843064cc61e633de29",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "A"
+    }
+  },
+  "etec-2025-1-q042": {
+    "disciplina": "quimica",
+    "assunto": "polaridade-e-solubilidade-organica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Semelhante dissolve semelhante: moléculas com muitos grupos polares O–H formam ligações de hidrogênio com a água (hidrossolúveis), enquanto cadeias carbônicas longas são apolares (lipossolúveis).",
+      "passos": [
+        "Nas estruturas mostradas, a vitamina C possui quatro grupos hidroxila (O–H) distribuídos pela molécula, interagindo fortemente com a água.",
+        "Já a vitamina A exibe longa cadeia carbônica apolar com apenas um grupo O–H na ponta; portanto, a vitamina C é mais solúvel em água que a vitamina A (alternativa C)."
+      ],
+      "distratores": {
+        "A": "Com apenas uma hidroxila e longa cadeia hidrocarbônica apolar, a vitamina A é lipossolúvel.",
+        "B": "Pela presença de quatro grupos O–H espalhados, a vitamina C é hidrossolúvel (solúvel em água).",
+        "D": "A imagem mostra apenas um grupo O–H na extremidade da vitamina A, não várias hidroxilas.",
+        "E": "Os vários grupos O–H da vitamina C interagem fortemente com a água polar, e não com gorduras apolares."
+      }
+    },
+    "validacao": {
+      "hash": "08299b2e2abddf1a0484f41554fab2f3133a5e8232a8b780b91d74da45bd7ef4",
+      "fingerprint": "96edee8adea0bf01fe5c012aab1ce5d90c4f94e8bc185aa3e8eedad86969072e",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q043": {
+    "disciplina": "historia",
+    "assunto": "brasil-colonial-plantation-acucareiro",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "A economia açucareira colonial estruturou-se no modelo de plantation voltado à exportação metropolitana: monocultura, latifúndio e trabalho escravizado.",
+      "passos": [
+        "O sistema produtivo dos engenhos combinava grandes extensões de terras concentradas (latifúndio) com cultivo exclusivo da cana (monocultura).",
+        "O trabalho pesado nas lavouras e moendas baseou-se na mão de obra escravizada indígena e, sobretudo, africana (alternativa C)."
+      ],
+      "distratores": {
+        "A": "O período colonial não realizou reforma agrária nem se sustentou em trabalho assalariado e policultura nos engenhos exportadores.",
+        "B": "Rotação trienal e servo feudal pertencem à Europa medieval, não aos engenhos coloniais brasileiros.",
+        "D": "Agricultura familiar e mão de obra livre não constituíram o tripé estruturante da grande lavoura açucareira colonial.",
+        "E": "As sesmarias e engenhos pertenciam a senhores privados e operavam por trabalho escravizado, nunca voluntário nem coletivo."
+      }
+    },
+    "validacao": {
+      "hash": "f0c2a23a2fc14d8735b66e2616fc6dd1eba87276b3acc089e547a46bd7b47950",
+      "fingerprint": "71317d4215b4a19a6bb6f6ddad6bed479821c54adf5e1e1df1f4e59707a8d9da",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q044": {
+    "disciplina": "historia",
+    "assunto": "antiguidade-egito-e-escrita",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "No Egito Antigo, tiras entrelaçadas e prensadas do caule da planta Cyperus papyrus davam origem às folhas de papiro utilizadas como suporte para a escrita.",
+      "passos": [
+        "Além de cordas e pequenas embarcações no rio Nilo, os egípcios processavam a medula do caule do papiro em lâminas finas e flexíveis.",
+        "Sobre esses rolos de papiro registravam textos administrativos, literários e religiosos em escrita hieroglífica e hierática (alternativa C)."
+      ],
+      "distratores": {
+        "A": "A hegemonia militar baseava-se em armas de bronze/ferro e carros de guerra, nunca em armas feitas de papiro.",
+        "B": "Canais de irrigação eram obras de engenharia hidráulica escavadas no solo às margens do Nilo.",
+        "D": "Cosméticos oculares egípcios (como o kohl) eram feitos com minerais moídos como malaquita e galena, não papiro.",
+        "E": "Não era essa a utilidade clássica associada ao uso do papiro como material fino e resistente."
+      }
+    },
+    "validacao": {
+      "hash": "2bb117e135c5a4f879df4949235f623087125dad3ebf86b8d27507a1dfabb020",
+      "fingerprint": "d1b0f50529f23898a823ff9fc5a9525227229b3a8f30b99f68526507f9d7e81c",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q045": {
+    "disciplina": "geografia",
+    "assunto": "agrofloresta-e-desenvolvimento-sustentavel",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Sistemas agroflorestais (como os implantados por Ernest Götsch) aliam recuperação de solo, água e biodiversidade com produção agrícola de alto valor econômico.",
+      "passos": [
+        "O texto conta que Götsch reflorestou 510 hectares degradados na Bahia, recuperou 14 riachos e obtém receita cultivando cacau de alto valor para exportação em 5 hectares em meio à floresta.",
+        "Esse caso comprova que conservar e recuperar o meio ambiente pode gerar renda e desenvolvimento econômico (alternativa E)."
+      ],
+      "distratores": {
+        "A": "A fazenda antes desmatada foi recuperada por Götsch e hoje gera receitas com exportação de cacau para Portugal.",
+        "B": "Em meio às árvores restauradas, produzem-se frutas, legumes e cacau de qualidade.",
+        "C": "A criação convencional anterior de porcos e mandioca foi exatamente o que esgotou o solo e assoreou os 14 riachos.",
+        "D": "O exemplo demonstra o oposto: regeneração ambiental associada a geração de renda sem destruir a natureza."
+      }
+    },
+    "validacao": {
+      "hash": "9a18a8d96f612c6dc19983ef1ea9438f429498569b190c55dcef5d5cdbf257b4",
+      "fingerprint": "1a3fadf7622c295951a1e597dc24faa1d81b796a475ba8dd11f813c15967193c",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q046": {
+    "disciplina": "portugues",
+    "assunto": "coesao-referencial-e-pronomes",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Na coesão referencial anafórica, pronomes relativos e pessoais retomam substantivos antecedentes com os quais concordam em gênero, número e sentido.",
+      "passos": [
+        "No último parágrafo, na frase '\"A mandioca, o bacuri e a castanha-do-pará são alguns exemplos de frutos que (VIII) foram manipulados por eles (IX)\"', o relativo 'que (VIII)' retoma 'frutos'.",
+        "O pronome pessoal 'eles (IX)' retoma o agente humano citado no período imediatamente anterior: 'pelos povos indígenas' (alternativa E)."
+      ],
+      "distratores": {
+        "A": "Em 'Fruta hoje muito apreciada... ela (I)... para criá-la (II)', ambos os pronomes retomam 'o cupuaçu' / 'fruta', e não 'culinária'.",
+        "B": "II ('criá-la') refere-se à fruta cupuaçu, enquanto III ('aquelas') e IV ('nelas') referem-se às florestas primárias.",
+        "C": "IV ('nelas') retoma 'florestas primárias', e V ('ele') retoma 'o cupuaçu'.",
+        "D": "VI ('isso') resume toda a ação anterior (cruzar espécimes vegetais para aprimoramento), e VII ('na qual') retoma 'época geológica' / 'Holoceno'."
+      }
+    },
+    "validacao": {
+      "hash": "532c361c7c8f499442ff09e933764f4b6f786d2aafaa32a16ca6dda568b58bf0",
+      "fingerprint": "e5a0a8914a0753c76c2053b276783053350cc8cb15ec96575f25bd7ccf427c06",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "E"
+    }
+  },
+  "etec-2025-1-q047": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "A compreensão fiel de um texto científico-histórico exige correlacionar corretamente datas, períodos e definições presentes nos parágrafos.",
+      "passos": [
+        "O primeiro parágrafo situa o desenvolvimento inicial do cupuaçu 'entre 5 e 8 mil anos atrás' no médio-alto Rio Negro.",
+        "O quinto parágrafo acrescenta que 'uma segunda fase da domesticação se deu mais recentemente, nos últimos dois séculos' (cerca de 200 anos), confirmando a alternativa C."
+      ],
+      "distratores": {
+        "A": "Pesquisadores e mateiros constataram que nas florestas primárias (sem interferência humana) NÃO se encontrava o cupuaçu.",
+        "B": "O texto informa que o cupuaçu foi fruto de técnicas elaboradas de manejo humano a partir do cupuí silvestre, não surgindo por acaso de interferência esporádica.",
+        "D": "Povos pré-colombianos atuaram milhares de anos antes de Charles Darwin (século XIX), que apenas conceituou o mecanismo como 'seleção artificial'.",
+        "E": "O último parágrafo afirma exatamente que essas técnicas NÃO comprometiam a floresta e que 'o desmatamento só viria com a ocupação europeia'."
+      }
+    },
+    "validacao": {
+      "hash": "4dfc54d5168b8832b7ff6687d9f55e1568cef94e9e5bdbae22fafd7eb3ad0808",
+      "fingerprint": "f2f83e9733b3178fc1f1455b81483948665c085244df18f4e93a6657eb2fe1d1",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "C"
+    }
+  },
+  "etec-2025-1-q048": {
+    "disciplina": "portugues",
+    "assunto": "conjuncoes-e-relacoes-logico-discursivas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "A conjunção condicional 'se', associada a construções hipotéticas ('era razoável supor que... seria'), estabelece condição e formulação de hipótese científica.",
+      "passos": [
+        "Na passagem da alternativa D, a oração iniciada por 'Se' introduz uma condição lógica a partir da qual os pesquisadores inferem ('era razoável supor que ele seria...') uma hipótese explicativa.",
+        "Nenhuma das demais alternativas contém conectivo condicional ou formulação hipotética equivalente (alternativa D)."
+      ],
+      "distratores": {
+        "A": "'Entre' indica intervalo temporal no passado ('Entre 5 e 8 mil anos atrás'), enunciando um fato datado.",
+        "B": "'Não' atua como advérbio de negação em afirmação categórica, não como hipótese.",
+        "C": "'Antes da' e 'para' expressam anterioridade temporal e finalidade, respectivamente, sobre um fato histórico.",
+        "E": "'Antes da' marca tempo anterior à colonização, sem exprimir hipótese."
+      }
+    },
+    "validacao": {
+      "hash": "c2894a79d37fa6da3fb411a0c0825117ee5cc9409212a782f4660816a76024dd",
+      "fingerprint": "9ef0d442d1f5a81ffa50dd629a5aecb65af64685bc893a9a4473d28b40f0337e",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "D"
+    }
+  },
+  "etec-2025-1-q049": {
+    "disciplina": "portugues",
+    "assunto": "pontuacao-e-aposto-explicativo",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Travessões duplos podem isolar um aposto explicativo, acrescentando esclarecimento ou definição sobre um termo que o leitor talvez desconheça.",
+      "passos": [
+        "No segundo parágrafo, o trecho '– os guias locais da região amazônica –' vem logo após o substantivo 'mateiros'.",
+        "Sua função discursiva é esclarecer ao leitor quem são os mateiros, configurando portanto uma explicação (alternativa B)."
+      ],
+      "distratores": {
+        "A": "O trecho define 'mateiros' em total acordo com o contexto, sem qualquer oposição ou contradição.",
+        "C": "Não há correção de erro anterior (retificação), e sim detalhamento explicativo de um termo regional.",
+        "D": "Não lista diversos elementos em sequência, apresentando apenas uma definição unitária.",
+        "E": "Não contém conselho, alerta nem proibição ao leitor."
+      }
+    },
+    "validacao": {
+      "hash": "6d34bb6bdca87f629de2f95039055d3efa552fe820524f553753e13dfe52061f",
+      "fingerprint": "3c5de3479097a458468e5844766b4191a32041ed9fc864b93f4430679d05d1a3",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2025-1-q050": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-poema",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Na leitura poética, metáforas orgânicas ('árvore torta', 'perdendo folhas', 'queimei a ponta') figuram dificuldades humanas superadas por resiliência e autoaceitação.",
+      "passos": [
+        "O eu lírico narra obstáculos ('horta que não deveria ter dado espaço', folhas perdidas, galhos queimados) e conclui: 'crescer é um pouco de se adaptar com se aceitar'.",
+        "Mesmo reconhecendo que o processo 'é um pouco injusto, mas é necessário', suas raízes o empurram para o alto, sintetizando aceitação de si e resiliência diante das adversidades (alternativa B)."
+      ],
+      "distratores": {
+        "A": "O poema afirma expressamente o contrário: crescer 'é um pouco injusto', além de não pregar subserviência.",
+        "C": "O eu lírico diz que chora em dias de chuva 'pra ninguém perceber', evitando expor o sofrimento para depender dos outros.",
+        "D": "O verso 'alcancei o sol cedo demais, queimei a ponta dos meus galhos' mostra justamente os danos da pressa, não defendendo sucesso a qualquer custo.",
+        "E": "Os versos finais ('minhas raízes me empurram pro céu, sou árvore que queria ser estrela') expressam aspiração e superação, não conformismo passivo."
+      }
+    },
+    "validacao": {
+      "hash": "38bbbe13d709a1dd3806a0cd0043d767c0e4f5b5e47d870716048145f2712d17",
+      "fingerprint": "7ffa8d227bd5ed85fd71442ee5e7742f292d9709ec0a0815ab27a7f176831cb7",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q001": {
+    "disciplina": "biologia",
+    "assunto": "saude-e-fisiologia-humana",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "A promoção da saúde integral depende de alimentação equilibrada, hidratação adequada, sono reparador e prática regular de exercícios físicos.",
+      "passos": [
+        "Exercícios físicos regulares melhoram a sensibilidade à insulina, regulam a pressão arterial, fortalecem a massa óssea (prevenindo osteopenia) e ampliam a flexibilidade.",
+        "Todas as demais alternativas recomendam condutas comprovadamente nocivas ou falsas sobre prevenção, confirmando a alternativa B."
+      ],
+      "distratores": {
+        "A": "Refeições balanceadas fortalecem o sistema imunológico e previnem carências nutricionais.",
+        "C": "Exames periódicos permitem diagnóstico precoce, mas não impedem isoladamente a infecção do mal de Chagas (transmitida pelo barbeiro) nem bloqueiam o surgimento de doenças.",
+        "D": "A baixa ingestão de água favorece a concentração da urina e aumenta o risco de cálculos renais.",
+        "E": "A luz azul de telas antes de dormir inibe a melatonina e prejudica a qualidade do sono."
+      }
+    },
+    "validacao": {
+      "hash": "4b00a26f9d8ea8d0f1680388ffd4e35ca6db1850369ca5f0f16b7964f3d6a022",
+      "fingerprint": "7d1cb5a3d8b23f5eaaa55ef92c4f83b8e56367772b673283145354fe0d1560cd",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q002": {
+    "disciplina": "historia",
+    "assunto": "renascimento-cultural-e-cientifico",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "O Renascimento uniu arte, empirismo e observação direta da natureza e do corpo humano (humanismo e antropocentrismo), superando dogmas medievais que proibiam dissecações.",
+      "passos": [
+        "O desenho de Leonardo da Vinci retrata com precisão feixes musculares de ombro, braço e pescoço obtidos por observação anatômica direta.",
+        "Isso reflete a investigação experimental por dissecação e exame corporal que impulsionou a anatomia e a medicina renascentistas (alternativa C)."
+      ],
+      "distratores": {
+        "A": "Os renascentistas buscaram inspiração na Antiguidade Clássica greco-romana e no empirismo, criticando o teocentrismo medieval.",
+        "B": "O Renascimento adotou o antropocentrismo (valorização do ser humano), e não o apagamento da figura humana.",
+        "D": "Pinturas sobre telas e afrescos atingiram o auge no Renascimento; não houve substituição das telas por 'obras de arte vivas'.",
+        "E": "O estudo anatômico tinha fins artísticos e científicos, não constituindo criação do fisiculturismo moderno."
+      }
+    },
+    "validacao": {
+      "hash": "ef92986a61d5daa483ecfcfbb9d347cd7e13e6e5991c0dc521b71703897e2999",
+      "fingerprint": "a92e93f53244805720047d3aed7cbabf5fb8050f298d13183a8e0523b54594db",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q003": {
+    "disciplina": "quimica",
+    "assunto": "tabela-periodica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Na Tabela Periódica, a coluna 1 (família 1A / metais alcalinos e hidrogênio) abre com o elemento hidrogênio (H) no 1º período, seguido pelo lítio (Li) abaixo dele e pelo berílio (Be) na coluna 2A.",
+      "passos": [
+        "Observando a fotografia do quebra-cabeça, as três peças já encaixadas na base da esquerda são H (Hidrogênio), Li (Lítio) e Be (Berílio).",
+        "Dentre os cinco elementos citados no texto como principais no corpo humano (oxigênio, carbono, hidrogênio, nitrogênio e cálcio), apenas o hidrogênio já está encaixado (alternativa C)."
+      ],
+      "distratores": {
+        "A": "O oxigênio (O) pertence à família 6A (grupo 16), à direita da tabela, onde as casas ainda estão vazias na imagem.",
+        "B": "O carbono (C) pertence à família 4A (grupo 14), não estando encaixado na coluna esquerda.",
+        "D": "O nitrogênio (N) pertence à família 5A (grupo 15), região vazia na fotografia.",
+        "E": "O cálcio (Ca) fica no 4º período da coluna 2A (abaixo do Mg), casa que também está vazia na imagem."
+      }
+    },
+    "validacao": {
+      "hash": "c4fdaea2ce4504f6a315a4b5dc6ff89792d328b7e8ca0e70749abc973328452b",
+      "fingerprint": "bb7a393f1ed585cddfde41bb5a41e232878391a2e742e2bb3ec123df94a78c2f",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q004": {
+    "disciplina": "quimica",
+    "assunto": "quimica-do-cotidiano-sais-minerais",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "O sal de cozinha comum é constituído principalmente por cloreto de sódio (NaCl), sendo a principal fonte dietética de íons sódio (Na⁺).",
+      "passos": [
+        "O texto menciona o elemento sódio como mineral essencial ao equilíbrio dos fluidos corporais.",
+        "Na alimentação cotidiana, o composto rico em sódio mais representativo é o cloreto de sódio presente no sal de cozinha (alternativa E)."
+      ],
+      "distratores": {
+        "A": "O leite destaca-se sobretudo pelo elevado teor de cálcio e proteínas, não sendo constituído principalmente de sódio.",
+        "B": "A carne fornece principalmente proteínas, lipídios, ferro e zinco.",
+        "C": "O açúcar comum (sacarose, C₁₂H₂₂O₁₁) é formado apenas por carbono, hidrogênio e oxigênio, sem sódio.",
+        "D": "A pimenta não tem o sódio como constituinte principal."
+      }
+    },
+    "validacao": {
+      "hash": "b0fb71286d2119ecfe1bbda0d3858044800ffa51b5a0779b0752f1e493ab16a9",
+      "fingerprint": "5fc168c45bf76554133cf62cbc2c83dccc11caf87c1d81a2cf8af98616c5b107",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q005": {
+    "disciplina": "biologia",
+    "assunto": "sistema-digestorio-e-emulsificacao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "A bile produzida pelo fígado e armazenada na vesícula biliar contém sais/ácidos biliares (sem enzimas), que emulsificam gorduras em gotículas menores no duodeno.",
+      "passos": [
+        "Ao quebrar gotas grandes de lipídios insolúveis em microgotículas dispersas na água, os ácidos biliares agem exatamente como um detergente natural.",
+        "Esse aumento da área superficial exposta facilita a hidrólise química realizada pelas enzimas lipases no intestino delgado (alternativa E)."
+      ],
+      "distratores": {
+        "A": "Lipídios são formados por ácidos graxos e álcool (como glicerol), não por aminoácidos (unidades das proteínas); além disso, a emulsificação é física, não hidrólise enzimática.",
+        "B": "A emulsificação viabiliza e acelera a digestão e absorção dos lipídios, em vez de impedi-la.",
+        "C": "Os ácidos biliares atuam no lúmen do duodeno facilitando a digestão, não impulsionando lipídios intactos até as células do corpo.",
+        "D": "A emulsificação ocorre no duodeno pela bile, enquanto a amilase salivar atua na boca digerindo amido."
+      }
+    },
+    "validacao": {
+      "hash": "30f524a584d46c783cc67b044b19c63438f78a6e4dae7c85f72315c1b62593ef",
+      "fingerprint": "51a7c32e4af881d4c1eaa4a4bf3658985665a9fb436de176b9a888c2cb783fcb",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q006": {
+    "disciplina": "portugues",
+    "assunto": "coesao-e-interpretacao-de-texto",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Na progressão temática do texto expositivo, uma frase-ponte ('algo mudou') anuncia as explicações causais desenvolvidas nos parágrafos seguintes.",
+      "passos": [
+        "Após observar que humanos conseguem sustentar um cérebro grande sem comer mais de 9 horas por dia, o 5º parágrafo afirma que 'alguma coisa mudou'.",
+        "Os parágrafos 6 a 8 respondem diretamente o que mudou: a inclusão de proteína animal na dieta (tipo de alimento) e o ato de cozinhar os alimentos (modo de preparo), confirmando a alternativa D."
+      ],
+      "distratores": {
+        "A": "A mudança envolveu justamente a inclusão, e não a exclusão, da proteína animal.",
+        "B": "Os gorilas do exemplo alimentam-se basicamente de folhas por 8 horas e ilustram justamente a dieta anterior que 'não mudou'.",
+        "C": "Quem tem estrutura tridimensional rompida pelo calor é a molécula dos alimentos cozidos, não o cérebro dos primatólogos.",
+        "E": "O texto explica o papel da proteína animal e do cozimento, e não o consumo de flores e frutas por humanos."
+      }
+    },
+    "validacao": {
+      "hash": "b2ff2f486c43148a1916d9025638f9997522d228c9814a224f00b5573becf226",
+      "fingerprint": "cd1b66ae3b79ebc063282c6e27e5d8021cf944a00d07a4908ad9c2a9232a2363",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q007": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "A compreensão textual exige converter frações declaradas no texto ('um quinto') em seu valor percentual equivalente (20%) mantendo fiel o sentido da afirmação.",
+      "passos": [
+        "No primeiro parágrafo lê-se que o cérebro responde por 2% da massa corporal, mas 'consome um quinto de toda a energia ingerida'.",
+        "Como 1/5 = 0,20 = 20%, a alternativa C traduz exatamente essa proporção de energia diária consumida pelo cérebro."
+      ],
+      "distratores": {
+        "A": "Comer folhas cruas (in natura) obriga o gorila a gastar cerca de oito horas diárias comendo 18 kg de comida.",
+        "B": "O cozimento facilita a digestão e reduz o tempo e o esforço necessários para obter calorias.",
+        "D": "A dieta cozida — e não a dieta restrita a alimentos crus — foi a que facilitou a digestão e aumentou a energia absorvida.",
+        "E": "O aumento de absorção calórica e a economia de tempo permitidos pelo cozimento favoreceram o crescimento cerebral."
+      }
+    },
+    "validacao": {
+      "hash": "44c4ebb222fdf7785223eabe7ade136e66e07f0dd0020c2a90b36e07e58bed7e",
+      "fingerprint": "545c4e5e2f9e81757f8e7f68160ffe4987a06074d14aece1ace27c450756e3bf",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q008": {
+    "disciplina": "biologia",
+    "assunto": "evolucao-humana-e-nutricao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Alterações na dieta ao longo da evolução dos hominídeos — maior densidade calórica via proteína animal e cocção — liberaram tempo e energia metabólica para expansão cerebral e habilidades complexas.",
+      "passos": [
+        "O sexto parágrafo afirma que a adoção de dieta baseada em proteína animal gerou a criação de diversas habilidades de obtenção de alimento e forneceu mais calorias com menos esforço.",
+        "Esse processo favoreceu o crescimento cerebral e a evolução humana, exatamente como resume a alternativa D."
+      ],
+      "distratores": {
+        "A": "O texto mostra o oposto: a biologia do cérebro humano evoluiu em forte interação com mudanças comportamentais e alimentares.",
+        "B": "A proteína animal teve papel essencial — não diminuto — para sustentar o crescimento do cérebro.",
+        "C": "O texto aponta benefícios evolutivos do aporte calórico da proteína animal, não afirmando prejuízo à formação humana.",
+        "E": "O parágrafo afirma que 'muitos cientistas afirmam' e apresenta a tese como respaldo científico ao crescimento cerebral."
+      }
+    },
+    "validacao": {
+      "hash": "aae7e3f119f4160bf4128bba04c71db0714d7e1584b592a5692e5a6c41a2ef4c",
+      "fingerprint": "511d04d9eab5d305f311f513092eee1d168c57ca959954269d782619e65063eb",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q009": {
+    "disciplina": "portugues",
+    "assunto": "sintaxe-oracoes-subordinadas-e-coesao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Quando anteposta à oração principal no sentido de 'porque / já que', a conjunção 'como' introduz oração subordinada adverbial causal.",
+      "passos": [
+        "Em 'Como se alimentam basicamente de folhas, eles precisam ingerir nada menos que 18 quilogramas...', a primeira oração indica a causa/motivo pelo qual os gorilas precisam comer tanto.",
+        "Substituindo por 'Já que se alimentam basicamente de folhas...', comprova-se o valor causal da conjunção 'como' (alternativa A)."
+      ],
+      "distratores": {
+        "B": "O sujeito de 'alimentam' está determinado (elíptico/retomado por 'eles', os gorilas); 'se' integra o verbo pronominal 'alimentar-se'.",
+        "C": "'Basicamente' significa 'fundamentalmente, em sua maioria', modificando a composição da dieta, sem ideia de 'inapropriado'.",
+        "D": "Em '18 quilogramas de comida', a preposição 'de' especifica o conteúdo medido, não expressando exclusão.",
+        "E": "'Precisam ingerir' expressa necessidade rotineira e diária constante ('diariamente'), jamais algo eventual."
+      }
+    },
+    "validacao": {
+      "hash": "7a5dbc92e740ad72111189fe7212a9e04caf09187cad51a143fb99958b507fbe",
+      "fingerprint": "144491a0dee1bfc1c40be8354463ca584009d9a2988766d6887cba357638fa25",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q010": {
+    "disciplina": "biologia",
+    "assunto": "sistema-nervoso-e-anatomia-encefalica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "A análise de dados neuroanatômicos exige somar e comparar corretamente as populações celulares entre cérebro, cerebelo e tronco encefálico.",
+      "passos": [
+        "Somando as células totais das três divisões listadas no texto: 77 bilhões (cérebro) + 85 bilhões (cerebelo) + 8,4 bilhões (outras partes) = 170,4 bilhões de células no encéfalo.",
+        "Como 170,4 bilhões é superior a 100 bilhões, a alternativa D é verdadeira."
+      ],
+      "distratores": {
+        "A": "A região com maior massa é o cérebro (1 250 g contra 150 g do cerebelo).",
+        "B": "No cérebro há 61 bilhões de gliócitos e 16 bilhões de neurônios; 61 ÷ 16 ≈ 3,8 vezes (menos de 4 vezes, muito abaixo de 10 vezes).",
+        "C": "A maior concentração e quantidade de neurônios está no cerebelo (69 bilhões contra 16 bilhões no cérebro).",
+        "E": "Somando os tipos: neurônios = 16 + 69 + 0,7 = 85,7 bilhões; gliócitos = 61 + 16 + 7,7 = 84,7 bilhões. Portanto, há ligeiramente mais neurônios do que gliócitos."
+      }
+    },
+    "validacao": {
+      "hash": "7747d4c79eb8fff698e58d6b27a0c299b742bc17bf13996eea287ae2805a7b96",
+      "fingerprint": "6153e368510cee69a46c0c44e11e4cb8b4e78848abf65602522783f9dc1c212b",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q011": {
+    "disciplina": "matematica",
+    "assunto": "sistemas-de-equacoes-lineares",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Para equacionar um sistema linear a partir de dados em texto, multiplica-se a quantidade de cada unidade (em bilhões) pela sua respectiva massa unitária e iguala-se à massa total de cada compartimento.",
+      "passos": [
+        "No cerebelo (massa total 150 g), há 69 bilhões de neurônios e 16 bilhões de gliócitos: 69N + 16G = 150.",
+        "No cérebro (massa total 1 250 g), há 16 bilhões de neurônios e 61 bilhões de gliócitos: 16N + 61G = 1 250, formando o sistema da alternativa B."
+      ],
+      "distratores": {
+        "A": "Troca 69N por 61N na primeira equação e mistura 69N com a massa do cérebro (1 250 g).",
+        "C": "Troca os coeficientes de N e G do cérebro com os do cerebelo nas equações.",
+        "D": "Usa 16N + 69G = 150 no cerebelo, invertendo os valores de neurônios (69 bi) e gliócitos (16 bi).",
+        "E": "Troca os valores de cérebro e cerebelo entre as duas igualdades."
+      }
+    },
+    "validacao": {
+      "hash": "9859465155e79666298ec1c6939b1ae37d83df59b569e9e8d45dc5b27d27d895",
+      "fingerprint": "d905aec6775ec6edcdbf7b32d1939b04c59e78a3f3f9b627d0d63c3acd95596a",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q012": {
+    "disciplina": "biologia",
+    "assunto": "genetica-mendeliana",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Em uma herança autossômica recessiva (como o albinismo, genótipo aa), dois genitores de fenótipo normal heterozigotos (Aa × Aa) podem gerar descendentes homozigotos recessivos (aa) com 25% de probabilidade.",
+      "passos": [
+        "Se o albinismo manifesta-se apenas em homozigose recessiva (aa), indivíduos com pigmentação normal podem ser homozigotos dominantes (AA) ou portadores heterozigotos (Aa).",
+        "No cruzamento Aa × Aa, os gametas a de cada genitor podem se unir originando filho aa (albino), confirmando a alternativa C."
+      ],
+      "distratores": {
+        "A": "Infecções adquiridas na pele não alteram os gametas nem originam condição genética hereditária recessiva.",
+        "B": "Um pai albino (aa) e outro não albino homozigoto (AA) geram 100% de filhos heterozigotos (Aa), todos com pigmentação normal.",
+        "D": "Dois pais não albinos homozigotos (AA × AA) só transmitem alelos dominantes (A), gerando 100% de filhos AA (não albinos).",
+        "E": "Subnutrição infantil é fator ambiental, não gerando o genótipo recessivo hereditário do albinismo."
+      }
+    },
+    "validacao": {
+      "hash": "03ad077a24a0c660694a2045e53260f9e8b2c2e878b54cc39c07451ddb0a5639",
+      "fingerprint": "15b37c91e4e0c690ad4e72a161173c2f01d95c1d467741510f8ccf4c720398a5",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q013": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto-e-ditados-populares",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Relacionar contextos sociais a provérbios exige identificar qual expressão popular sintetiza a crítica ao julgamento baseado em diferenças aparentes ou pertencimento a minorias.",
+      "passos": [
+        "O texto explica que os X-Men simbolizam minorias discriminadas pela maioria dominante devido a características distintas.",
+        "O ditado 'Não julgue um livro pela capa' adverte diretamente contra o preconceito baseado na aparência ou características superficiais de uma pessoa (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Trata da inveja ou idealização do que pertence ao outro, não de combate ao preconceito.",
+        "C": "Refere-se à improvisação prática com recursos disponíveis diante de um problema.",
+        "D": "Alude à dificuldade de distinguir diferenças em situações pouco claras ou incertas.",
+        "E": "Recomenda respeito e silêncio para ouvir enquanto outra pessoa fala."
+      }
+    },
+    "validacao": {
+      "hash": "181efe74a872959d7bcc08116bccebdb697b72f636cde1269ea00267e8933179",
+      "fingerprint": "f1f862251575ec2a9c43386f8380f7a30f47f643d5f3d8a2c45868069cb74923",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q014": {
+    "disciplina": "fisica",
+    "assunto": "hidrostatica-pressao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Na fórmula P = F / A, mantendo-se a força F constante, a pressão P e a área A são grandezas inversamente proporcionais.",
+      "passos": [
+        "Como A está no denominador de P = F / A, diminuir a área A aumenta a pressão P, caracterizando grandezas inversamente proporcionais (lacuna I = inversamente).",
+        "Afiar uma faca afina o gume, causando diminuição da área de contato (lacuna II = diminuição) e resultando em pressão maior (lacuna III = maior, alternativa C)."
+      ],
+      "distratores": {
+        "A": "Classifica erroneamente P e A como diretamente proporcionais.",
+        "B": "Erra tanto a proporcionalidade (direta) quanto o efeito de afiar uma faca (que reduz a área e aumenta a pressão).",
+        "D": "Acerta que são inversamente proporcionais, mas afiar a faca diminui — não aumenta — a área da lâmina.",
+        "E": "A menor área de contato produz pressão maior (e não menor) para a mesma força aplicada."
+      }
+    },
+    "validacao": {
+      "hash": "b8b9d875d7319dec09ebc8509175100618dc828a4c97eabb72e3d528d27a8d91",
+      "fingerprint": "c61c52b3a512c5f8ea587c75d43a06f6ee5bb93e16ee29b189fab2c96b3514e9",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q015": {
+    "disciplina": "historia",
+    "assunto": "cultura-e-identidade-indigena",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Os povos indígenas do Brasil apresentam grande diversidade linguística e cultural; suas pinturas corporais constituem códigos simbólicos, identitários e rituais próprios de cada etnia.",
+      "passos": [
+        "O texto afirma que as pinturas vão além da estética, expressando identidade cultural comunitária, usos, saberes e tradições ancestrais.",
+        "Como há centenas de etnias indígenas distintas no Brasil, esses significados e grafismos são profundos e diversificados (alternativa B)."
+      ],
+      "distratores": {
+        "A": "O texto afirma justamente que, 'além da relevância estética', as pinturas carregam saberes e preceitos simbólicos e ritualísticos.",
+        "C": "Trata-se de práticas tradicionais ancestrais comunitárias, não de consumo capitalista de mercadorias.",
+        "D": "As pinturas corporais tradicionais (feitas com urucum e jenipapo) são temporárias e laváveis, não modificações físicas irreversíveis.",
+        "E": "Não visam modificar anatomicamente o corpo por padrão de beleza individualista, mas comunicar pertencimento étnico e rituais."
+      }
+    },
+    "validacao": {
+      "hash": "be876bd62d25d6a110ed0795550d9e2a12771365a9bafbbc66e1b8120c346744",
+      "fingerprint": "249297a36d63cbe9a84edcbd2e823948e6dee0b606ed040f0f80e279b92c83ce",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q016": {
+    "disciplina": "geografia",
+    "assunto": "questao-indigena-e-garimpo-ilegal",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "A demarcação legal de terras indígenas não assegura sozinha a proteção do território quando faltam fiscalização contínua e retirada de invasores ilegais.",
+      "passos": [
+        "O texto informa que as terras Yanomami foram demarcadas em 1992, porém milhares de garimpeiros continuam invadindo ilegalmente o território, poluindo rios com mercúrio e expondo indígenas a violência e doenças.",
+        "Essa síntese corresponde fielmente à alternativa E."
+      ],
+      "distratores": {
+        "A": "Os garimpeiros ilegais — e não os Yanomami — são os responsáveis por lançar mercúrio nos rios durante a extração de ouro.",
+        "B": "O mercúrio polui os rios e envenena os próprios Yanomami em decorrência da atividade garimpeira ilegal.",
+        "C": "Foram os povos indígenas Yanomami (20% mortos em sete anos) as vítimas de doenças trazidas pelos garimpeiros invasores.",
+        "D": "A invasão provocou a morte de 20% dos Yanomami, e não aumento populacional."
+      }
+    },
+    "validacao": {
+      "hash": "0879afe963b6f97df9d029f6a3950de6670ca8b006c3b73fa0fe35762ba87d8f",
+      "fingerprint": "02bc3c01ef720e670b69e106453d6424302f20cbda166646cf4d3942554c9fb9",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q017": {
+    "disciplina": "biologia",
+    "assunto": "sustentabilidade-e-consumo-consciente",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Atitudes individuais de consumo consciente — como evitar desperdício de água tratada e energia — reduzem a pressão sobre ecossistemas e recursos naturais.",
+      "passos": [
+        "Entre as opções apresentadas, fechar a torneira ao escovar os dentes reduz diretamente o desperdício de água potável no dia a dia.",
+        "Todas as demais alternativas propõem ações ambientalmente destrutivas (desmatar APP, ampliar plásticos descartáveis, aumentar consumo de carne ou desperdiçar eletricidade), validando a alternativa C."
+      ],
+      "distratores": {
+        "A": "Áreas de Preservação Permanente (APP) são protegidas por lei; retirar madeira delas agrava a degradação ambiental.",
+        "B": "Plásticos descartáveis derivam em sua maioria de petróleo e geram poluição persistente.",
+        "D": "A expansão da pecuária bovina é uma das grandes forças ligadas ao desmatamento e emissão de metano.",
+        "E": "Deixar luzes acesas sem necessidade gera desperdício de energia e maior impacto ambiental."
+      }
+    },
+    "validacao": {
+      "hash": "8f4c8f528dfa0f74a197da17aab316352da40f43518742529d1f8d082c1f480b",
+      "fingerprint": "c224f1c67d38101596b74972d56775b98053ead8a88d7199c1bbc98c68dda772",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q018": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Para calcular o valor máximo correspondente a um intervalo percentual, aplica-se o maior percentual do intervalo sobre a massa total de referência.",
+      "passos": [
+        "O texto indica que o homem citado pesa 70 kg e que a água representa de 52% a 55% da massa corporal nas mulheres (adotando-se a equivalência do texto: 1 kg de água = 1 L).",
+        "Usando o limite máximo de 55% para uma mulher de 70 kg: 0,55 × 70 = 38,5 kg, que equivale a 38,5 litros (alternativa B)."
+      ],
+      "distratores": {
+        "A": "36,4 litros corresponde ao limite mínimo de 52% (0,52 × 70 = 36,4), e não ao máximo pedido.",
+        "C": "42,0 litros corresponde aos 60% do corpo masculino (0,60 × 70 = 42).",
+        "D": "55,0 confunde a porcentagem (55%) com o volume em litros.",
+        "E": "70,0 representa a massa corporal total da pessoa, como se 100% do corpo fosse água."
+      }
+    },
+    "validacao": {
+      "hash": "576bb7274cd739dc9808721a0b0aaf079835dec4b9b486f1f4186dbe22353f5b",
+      "fingerprint": "9ab9a6189c0f388b2f5529ecee471fea5d048a3205cda91f2b03e9e07e7ab459",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q019": {
+    "disciplina": "quimica",
+    "assunto": "formulas-quimicas-agua",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "A fórmula molecular da água é H₂O, indicando que cada molécula contém 2 átomos de hidrogênio combinados com 1 átomo de oxigênio.",
+      "passos": [
+        "Na notação H₂O, o índice 2 pertence ao símbolo H (hidrogênio) e o índice implícito 1 pertence ao símbolo O (oxigênio).",
+        "Portanto, na ordem pedida (hidrogênio e oxigênio, respectivamente), a proporção atômica é 2 para 1 (alternativa B)."
+      ],
+      "distratores": {
+        "A": "Inverte a proporção da fórmula H₂O para HO₂.",
+        "C": "Sugere fórmula 1:1 (HO), incorreta para a molécula da água.",
+        "D": "Atribui números arbitrários sem relação com a estequiometria molecular de H₂O.",
+        "E": "Apresenta proporção incompatível com a fórmula química da água."
+      }
+    },
+    "validacao": {
+      "hash": "2232d3d06d33eb74b541dd4789fd25158f8738a90a598a1b3b0fa7b7fe260131",
+      "fingerprint": "bca4bd5fd062c9c2357ae6cfdda5d3830e22c5541035e75ce93caea714dd9b9e",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q020": {
+    "disciplina": "fisica",
+    "assunto": "termologia-calor-latente-e-termorregulacao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "A evaporação é uma mudança endotérmica do estado líquido para o gasoso que consome calor latente da pele, resfriando o organismo.",
+      "passos": [
+        "Na sudorese, a água do suor passa do estado líquido para vapor na superfície da pele por evaporação (lacuna I).",
+        "Para evaporar, a água absorve calor térmico do corpo (lacuna II = absorve), fazendo a temperatura corpórea diminuir (lacuna III = diminui, alternativa D)."
+      ],
+      "distratores": {
+        "A": "Condensação é a passagem de gás para líquido, além de a evaporação do suor resfriar — e não aumentar — a temperatura corporal.",
+        "B": "A sudorese envolve evaporação (líquido → vapor), que absorve calor em vez de liberá-lo.",
+        "C": "Se a água absorve calor do corpo, a temperatura corporal diminui (não aumenta).",
+        "E": "A evaporação absorve calor do corpo para vencer as forças intermoleculares, reduzindo a temperatura."
+      }
+    },
+    "validacao": {
+      "hash": "d8243ccda754f108baf81b4d1ad1b62cb6f0fac64d1e57e419acb420037eecdd",
+      "fingerprint": "fe1758ab79279183e8f56fb49112c2e9cbaa4a268dab7fdf801debe06b095cac",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q021": {
+    "disciplina": "quimica",
+    "assunto": "estrutura-atomica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Para um átomo eletricamente neutro no estado fundamental: número de prótons = Z, número de elétrons = Z e número de nêutrons = A - Z.",
+      "passos": [
+        "Como Z = 26, o átomo neutro de ferro possui 26 prótons e 26 elétrons.",
+        "Subtraindo Z de A = 56: nêutrons = 56 - 26 = 30. Assim, tem-se 26 prótons, 26 elétrons e 30 nêutrons (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Usa o número de massa A = 56 diretamente como quantidade de nêutrons sem subtrair Z = 26.",
+        "C": "Troca as quantidades de elétrons e nêutrons e confunde elétrons com o número de massa 56.",
+        "D": "Confunde Z com A, atribuindo 56 prótons e 56 elétrons ao ferro.",
+        "E": "Usa 56 para prótons e elétrons em vez de Z = 26."
+      }
+    },
+    "validacao": {
+      "hash": "86f84caa981a2319f923f9d21d32bb70ec525606dbf1f14d31d883f0b691b5d0",
+      "fingerprint": "df05f98628040cc6493897bb90f9d3c772d8cdb30373e708505b91d95e9e3944",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q022": {
+    "disciplina": "biologia",
+    "assunto": "fisiologia-do-sangue-e-hemograma",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "No sangue, hemácias transportam O₂, leucócitos atuam na defesa imunológica contra infecções e plaquetas (trombócitos) participam da coagulação sanguínea.",
+      "passos": [
+        "Comparando a tabela aos valores de referência femininos: a Paciente (1) apresenta 87 mil plaquetas/mm³, bem abaixo do mínimo de 150 mil/mm³ (plaquetopenia).",
+        "Como as plaquetas atuam no tamponamento de lesões vasculares e na cascata de coagulação, sua baixa contagem gera dificuldade de coagulação sanguínea (alternativa E)."
+      ],
+      "distratores": {
+        "A": "A Paciente (1) tem leucócitos normais (6 040/mm³, dentro de 3 500–10 500/mm³); quem tem leucopenia (2 400/mm³) é a Paciente (3).",
+        "B": "A Paciente (2) tem plaquetas normais (380 mil/mm³); seu déficit está nas hemácias (2,38 milhões/mm³, anemia).",
+        "C": "A Paciente (3) tem hemácias normais (4,76 milhões/mm³); quem tem baixa de hemácias e menor transporte de O₂ é a Paciente (2).",
+        "D": "A Paciente (2) tem leucócitos normais (7 800/mm³); sua alteração é queda acentuada nas hemácias."
+      }
+    },
+    "validacao": {
+      "hash": "3482a6dccf5709760f36030982a4fc9ea37f381153c0c1c1ec86c626616ca56f",
+      "fingerprint": "397097f600b574b32468962e74e2b250165dabe20da766cabd5884c2a8514929",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q023": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-poema",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Na poesia contemporânea afro-brasileira de Lubi Prates, o corpo negro inscreve memória, pertencimento racial e agência discursiva diante do mundo.",
+      "passos": [
+        "Nos versos 'meu corpo é meu lugar de fala / e eu falo com meus cabelos e meus olhos e meu nariz... e eu falo com minha raça', os traços corporais são assumidos como voz ativa.",
+        "Logo, o corpo expressa identidade negra e constrói o diálogo/posicionamento do sujeito no mundo (alternativa D)."
+      ],
+      "distratores": {
+        "A": "O poema reivindica voz e afirmação racial pelo próprio corpo, sem retratar uma história pacífica de acolhimento.",
+        "B": "O tom do poema é afirmativo e presente ('meu corpo é meu lugar de fala'), e não saudosista nem silenciado.",
+        "C": "Pelo contrário, o eu lírico expõe e afirma explicitamente seus traços fenotípicos e sua raça sem se moldar.",
+        "E": "Há orgulho e afirmação identitária de cabelos, olhos, nariz e raça, nunca aversão à própria aparência."
+      }
+    },
+    "validacao": {
+      "hash": "9b49448f003c0e527d723ade603ac7ec2aca531747e8311d922b6871a9a2ceb4",
+      "fingerprint": "70ed03215fddef8ee3fdb21cfc4eac15f939064f6f214d59241f6e1bce353941",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q024": {
+    "disciplina": "portugues",
+    "assunto": "generos-textuais-verso-estrofe-e-oracao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Na versificação e sintaxe: cada linha do poema é um verso, cada bloco separado por espaço é uma estrofe, e o número de orações corresponde à quantidade de verbos ou locuções verbais.",
+      "passos": [
+        "Observando o poema na página oficial, o texto está disposto em versos curtos divididos em quatro blocos (quatro estrofes).",
+        "Contando os verbos conjugados no poema inteiro ('é', 'falo', 'é', 'falo'), há exatamente quatro orações (alternativa C)."
+      ],
+      "distratores": {
+        "A": "Os blocos separados por linhas em branco em um poema são estrofes (4), não parágrafos (3).",
+        "B": "O texto não está escrito em prosa corrida nem possui 12 orações.",
+        "D": "Mistura o gênero 'prosa' com o conceito de 'estrofes', próprio do texto em versos.",
+        "E": "Não se trata de prosa poética em parágrafos contínuos, mas de poema claramente estruturado em versos e estrofes."
+      }
+    },
+    "validacao": {
+      "hash": "1c227648c6a25fd8887ca340ad177e99cca1c2e23afb90a3838993c9e15711fb",
+      "fingerprint": "75f16341d8da6a89b4a0b774e4813ab1ced6912434926696fc0509d001a5b31e",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q025": {
+    "disciplina": "quimica",
+    "assunto": "termoquimica-quebra-e-formacao-de-ligacoes",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Na Termoquímica, processos que absorvem energia do meio são chamados endotérmicos, enquanto processos que liberam energia são exotérmicos.",
+      "passos": [
+        "O segundo parágrafo declara textualmente: 'A quebra de ligações é um processo que absorve energia'.",
+        "Todo processo em que ocorre absorção de energia classifica-se como endotérmico (alternativa B — gabarito oficial retificado)."
+      ],
+      "distratores": {
+        "A": "Inverte a definição, pois quem libera energia é o processo exotérmico (como a formação de ligações).",
+        "C": "Isotérmico refere-se a temperatura constante, não à ausência de troca energética na quebra de ligações.",
+        "D": "Descreve a formação de ligações (processo exotérmico que libera energia), mas a pergunta pede especificamente a quebra.",
+        "E": "Associa incorretamente absorção de energia ao termo 'exotérmico'."
+      }
+    },
+    "validacao": {
+      "hash": "c332ab8a37eb546da5ac688b596430003a0156d6ee1ea5df72dea5d22d230a24",
+      "fingerprint": "12b6df08212453b4a94b11ad0ff3380326deacdec689988cf0dc0b11455cd4a8",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q026": {
+    "disciplina": "portugues",
+    "assunto": "generos-textuais-campanha-e-funcao-conativa",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Campanhas publicitárias de conscientização usam a função apelativa (conativa) da linguagem por meio de pronomes possessivos/pessoais de segunda/terceira pessoa e verbos no imperativo.",
+      "passos": [
+        "O cartaz interpela diretamente o leitor com o pronome possessivo 'Sua' ('Sua decisão muda destinos') e os verbos no imperativo 'Não deixe' e 'Doe'.",
+        "Esse recurso busca persuadir o interlocutor a adotar uma ação concreta em prol da doação de órgãos (alternativa E)."
+      ],
+      "distratores": {
+        "A": "A linguagem não verbal é, pelo contrário, muito comum e central em cartazes publicitários.",
+        "B": "Os verbos do cartaz estão no presente ('muda') e no imperativo ('não deixe', 'doe'), não no pretérito.",
+        "C": "A linguagem do cartaz é clara, acessível e poética para alcançar toda a população, não restrita ao meio acadêmico.",
+        "D": "Há uso de metáfora em 'alçar novos voos', mas sem qualquer intenção irônica."
+      }
+    },
+    "validacao": {
+      "hash": "7104d8a1196af2eedc503d28621fafeaa73d357aa9fe370c67fd4ffb4262b316",
+      "fingerprint": "15e42a0e81810d81e395ee596b876a0cc2214f51eda8bbfd473bf8a20509cfb5",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q027": {
+    "disciplina": "portugues",
+    "assunto": "semantica-e-linguagem-figurada",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Em textos publicitários, metáforas visuais e verbais traduzem valores éticos concretos; aqui, sementes ao vento simbolizam a continuidade da vida via doação.",
+      "passos": [
+        "No cartaz, o pulmão é desenhado com sementes de dente-de-leão voando: deixar 'cair por terra' equivale a perder a chance de doar órgãos que podem dar nova vida ('alçar novos voos') a quem espera na fila.",
+        "Portanto, a frase orienta a não desperdiçar a oportunidade de ajudar quem precisa de um doador (alternativa E)."
+      ],
+      "distratores": {
+        "A": "O cartaz incentiva decisão solidária e confiante, jamais desconfiança.",
+        "B": "No Brasil, a doação de órgãos ocorre via Sistema Nacional de Transplantes (SUS), não visando listas de instituições privadas.",
+        "C": "A campanha apela exatamente ao altruísmo e solidariedade ampla, não restringindo a familiares ou negando altruísmo.",
+        "D": "O apelo refere-se a salvar quem ainda aguarda um órgão, e não a quem já recebeu transplante."
+      }
+    },
+    "validacao": {
+      "hash": "b40ffee9cb943998961eac8a60a585f436b1d9d73841501681a8d588078b5515",
+      "fingerprint": "5b27aaa9aea565a5b75b91234eade41e94dc70985bc2109615dc55103ca50962",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q028": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto-e-etica",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "A leitura articulada das frases do cartaz ('Sua decisão muda destinos') destaca a dimensão ética entre escolha individual e impacto coletivo.",
+      "passos": [
+        "O pronome 'Sua' enfatiza que a decisão de manifestar o desejo de doar órgãos (e comunicá-lo à família) é pessoal/particular.",
+        "Ao mesmo tempo, 'muda destinos' mostra que essa escolha privada transforma diretamente a vida de outros indivíduos que aguardam transplantes (alternativa A)."
+      ],
+      "distratores": {
+        "B": "A decisão de ser doador depende de solidariedade e consentimento, sem relação com aparência física.",
+        "C": "A iniciativa parte de uma decisão individual/familiar, não sendo uma votação ou ação coletiva obrigatória.",
+        "D": "Não existe restrição etária aos anciões para decidir sobre doação.",
+        "E": "O próprio slogan 'muda destinos' demonstra fortes consequências sociais positivas."
+      }
+    },
+    "validacao": {
+      "hash": "e3681b0da5d3be16db5e7153865c21adf9421f44766b089a918fbefc5ef26f5e",
+      "fingerprint": "914b828fadc6bda7e25fd515183a5777c156fde7493ac50dfa4e8002cc690182",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q029": {
+    "disciplina": "historia",
+    "assunto": "antiguidade-classica-grecia",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Na Grécia Antiga, o ideal pedagógico da kalokagathia integrava a beleza e o vigor físico (cultivados nos ginásios) à virtude moral e intelectual masculina.",
+      "passos": [
+        "Nas cidades-estado gregas (especialmente na cultura clássica ateniense e pan-helênica dos Jogos Olímpicos), a forma física harmoniosa do homem livre expressava equilíbrio interior e inteligência.",
+        "Isso corresponde exatamente ao ideal descrito na alternativa B."
+      ],
+      "distratores": {
+        "A": "Os gregos buscavam equilíbrio entre o físico (ginásio) e o intelecto/política (filosofia e ágora), nunca desprezando atividades intelectuais.",
+        "C": "As mulheres atenienses eram em geral excluídas dos espaços públicos políticos e dos Jogos Olímpicos originais, dominados por homens.",
+        "D": "Pessoas escravizadas não participavam dos Jogos Olímpicos antigos nem alcançavam ascensão cidadã por meio deles.",
+        "E": "Apenas cidadãos gregos livres (não estrangeiros/bárbaros nem escravizados) podiam competir nos Jogos Olímpicos."
+      }
+    },
+    "validacao": {
+      "hash": "31c503550260ff77719646fd327c6376d61e6b96a3e247aacf5e231e31896950",
+      "fingerprint": "b109a4f10e84ba89cdd1a66a7987fec4942bc8cd57bbc962da051432a42ac244",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q030": {
+    "disciplina": "fisica",
+    "assunto": "mecanica-maquinas-simples",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Alavanca é uma máquina simples constituída por uma barra rígida que pode girar em torno de um ponto de apoio fixo (fulcro) para multiplicar força ou amplitude de movimento.",
+      "passos": [
+        "No corpo humano, o osso do antebraço funciona como barra rígida, a articulação do cotovelo atua como ponto de apoio fixo e o bíceps aplica a força potente para erguer a carga (halter).",
+        "Essa configuração mecânica corresponde exatamente a uma alavanca (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Polia (roldana) é uma roda sulcada por onde passa um cabo ou corda.",
+        "C": "Rosca (parafuso) equivale a um plano inclinado enrolado em torno de um cilindro.",
+        "D": "Engrenagem consiste em rodas dentadas acopladas para transmitir rotação e torque.",
+        "E": "Mola é um elemento elástico que armazena energia potencial elástica ao deformar-se."
+      }
+    },
+    "validacao": {
+      "hash": "0dbe5135b0c1a4dba26dadc9bd956e863e7b39f9570f18229d8c3574d18d76ec",
+      "fingerprint": "13a855cd788c506cbf27e37aaee0cefaa0f6bb01bfd99a1b391bc5b5cc003a2b",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q031": {
+    "disciplina": "geografia",
+    "assunto": "conceitos-geograficos-espaco-geografico",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Na obra de Milton Santos, o espaço geográfico é um sistema indissociável de sistemas de objetos (naturais e técnicos) e sistemas de ações humanas em constante transformação.",
+      "passos": [
+        "O texto define o espaço geográfico como a união entre o arranjo de objetos (naturais e sociais) e 'a sociedade em movimento' que os preenche e transforma.",
+        "Logo, ele resulta da relação dinâmica entre o ser humano e o meio em que habita e do qual participa (alternativa C)."
+      ],
+      "distratores": {
+        "A": "A sociedade é justamente apresentada como 'sociedade em movimento' que anima o espaço, nunca um objeto estático.",
+        "B": "O espaço geográfico envolve a atuação coletiva e histórica da sociedade como um todo, não apenas atos isolados desconexos.",
+        "D": "Dinâmicas do núcleo terrestre pertencem à geofísica/geologia interna, não à definição socioespacial de Milton Santos.",
+        "E": "Espaço geográfico diz respeito à superfície terrestre humanizada, e não ao espaço sideral astronômico."
+      }
+    },
+    "validacao": {
+      "hash": "4412fdf963e6e365a7632b8db85f5c23583086fe2ffbaec619153f8d892be2dc",
+      "fingerprint": "064dd4723c9873fa8ec7461442475136b5285b572400ead5f874079d3a555b73",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q032": {
+    "disciplina": "historia",
+    "assunto": "imperialismo-e-neocolonialismo",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "O Neocolonialismo do século XIX justificou a partilha e dominação da África e da Ásia por meio de pseudociências racistas ('racismo científico', darwinismo social e 'fardo do homem branco').",
+      "passos": [
+        "O enunciado destaca o domínio imperialista europeu sobre povos africanos e asiáticos com fenótipos distintos no contexto da expansão industrial.",
+        "Para legitimar essa exploração colonial, potências europeias difundiram teorias pseudocientíficas de suposta superioridade racial europeia, como o darwinismo social e o racismo científico (alternativa C)."
+      ],
+      "distratores": {
+        "A": "A crise financeira de 2008 pertence ao século XXI, sem relação com o Neocolonialismo dos séculos XIX–XX.",
+        "B": "A Guerra Fria bipolar ocorreu após a Segunda Guerra Mundial (1945–1991), momento inclusive de descolonização afro-asiática.",
+        "D": "A Guerra dos Cem Anos (1337–1453) ocorreu na Baixa Idade Média, séculos antes do Neocolonialismo industrial.",
+        "E": "Não se relaciona à política ambiental da França no século XXI."
+      }
+    },
+    "validacao": {
+      "hash": "0e93e03d5b5444518f024bd065fb36e99e5620111726255572235ea9f5979d73",
+      "fingerprint": "30009ef32400af003871801ff49de11018d55334763e16cc5d554fd4e6519e1d",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q033": {
+    "disciplina": "matematica",
+    "assunto": "trigonometria-triangulo-retangulo",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "No triângulo retângulo, a tangente de um ângulo agudo é a razão entre o cateto oposto e o cateto adjacente: tg θ = cateto oposto / cateto adjacente.",
+      "passos": [
+        "Do olho do cadeirante até o topo da tela forma-se um triângulo retângulo com cateto oposto = altura da tela = 17 m e cateto adjacente = distância horizontal D dos olhos até a tela. Usando tg 30° = 17 / D = 17 / 30, obtemos D = 30 m.",
+        "No esquema, a marca onde inicia a cota d fica a 1,20 m da parede esquerda, enquanto os olhos estão a 0,6 m dessa parede — portanto 1,20 - 0,60 = 0,6 m à frente dos olhos. Logo, d = 30,0 - 0,6 = 29,4 m (alternativa B)."
+      ],
+      "distratores": {
+        "A": "30,0 m é a distância total dos olhos até a tela, sem descontar os 0,6 m entre a posição dos olhos e o início da cota d.",
+        "C": "28,8 m resulta de subtrair 1,20 m inteiros de 30,0 m, ignorando que os olhos já estão a 0,6 m da parede.",
+        "D": "Resulta de descontar 1,80 m (somando 1,20 + 0,60 em vez de subtrair 1,20 - 0,60).",
+        "E": "Desconta ainda mais do que a soma das cotas horizontais mostradas."
+      }
+    },
+    "validacao": {
+      "hash": "d71b7fa0f09ded760128b2c0ceb10bbbab4f898d2c2e6b743874f2da1ecf65ce",
+      "fingerprint": "d9c9c2171ce136ef0cf3a2c7264d53c386fd17e96cda41e2bfb0d7dcdfa23e15",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q034": {
+    "disciplina": "fisica",
+    "assunto": "optica-da-visao-e-ametropias",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Na miopia, o globo ocular alongado ou a convergência excessiva faz os raios luminosos se cruzarem antes da retina, prejudicando a nitidez para longe; corrige-se com lentes divergentes (côncavas).",
+      "passos": [
+        "O texto e a Imagem 1 mostram a imagem nítida formando-se à frente da retina, provocando visão borrada de objetos distantes.",
+        "Na Imagem 2, uma lente côncava divergente afasta os raios para deslocar o foco exatamente até a retina — quadro clássico da miopia (alternativa A)."
+      ],
+      "distratores": {
+        "B": "Catarata é a opacificação do cristalino natural do olho, tratada cirurgicamente e não por lentes divergentes.",
+        "C": "Glaucoma decorre geralmente de aumento da pressão intraocular com dano ao nervo óptico.",
+        "D": "Astigmatismo decorre de curvatura irregular da córnea/cristalino e corrige-se com lentes cilíndricas.",
+        "E": "Na hipermetropia, a imagem tende a se formar atrás da retina (dificuldade para perto), exigindo lentes convergentes."
+      }
+    },
+    "validacao": {
+      "hash": "5ccc13d4eb2422dd7f38ef02c8649a2a83c01d9f41132d68b50f223767d81bd6",
+      "fingerprint": "4a3d58b10d2f0958e13bac3164ec89457f4dff832334241e28a04491f3138939",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q035": {
+    "disciplina": "fisica",
+    "assunto": "optica-geometrica-refracao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Refração luminosa é o desvio sofrido pela luz ao atravessar meios transparentes com diferentes índices de refração (ar, córnea, humor aquoso, cristalino e vítreo).",
+      "passos": [
+        "O texto define o cristalino como uma 'lente biconvexa' que ajusta o foco das imagens sobre a retina.",
+        "Lentes funcionam fisicamente desviando os raios de luz que as atravessam por meio do fenômeno da refração (alternativa B)."
+      ],
+      "distratores": {
+        "A": "Reflexão ocorre quando a luz bate em uma superfície (como um espelho) e retorna ao meio de origem, não formando imagens através do cristalino.",
+        "C": "Difração é o contorno de ondas ao passar por fendas ou obstáculos de dimensões comparáveis ao comprimento de onda.",
+        "D": "Polarização seleciona planos de oscilação de ondas transversais.",
+        "E": "Dispersão separa a luz branca em suas cores componentes (como no arco-íris ou prisma)."
+      }
+    },
+    "validacao": {
+      "hash": "a388ed54ff568a26d8bb2f49ed3669ff4d6797a4f1d14c966f6b40447c449082",
+      "fingerprint": "486c1ba56b877d20e779533fa3f25a44a49d57e92fc2d100c3e9032861a6158c",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q036": {
+    "disciplina": "fisica",
+    "assunto": "optica-lentes-esfericas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "Lentes de bordas espessas no ar atuam como lentes divergentes e possuem pelo menos uma face côncava predominante: bicôncava, plano-côncava e convexo-côncava.",
+      "passos": [
+        "Para corrigir a miopia, utilizam-se lentes divergentes (como a côncava mostrada na Imagem 2), que espalham levemente os raios antes de entrarem no olho.",
+        "Os três perfis geométricos das lentes de bordas grossas (divergentes em meio menos refringente como o ar) são bicôncavas, plano-côncavas e convexo-côncavas (alternativa E)."
+      ],
+      "distratores": {
+        "A": "Lentes biconvexas, plano-convexas e côncavo-convexas são lentes de bordas finas (convergentes), usadas na hipermetropia.",
+        "B": "Classifica erroneamente perfis côncavos (divergentes) como se fossem convergentes.",
+        "C": "Não existem tipos padronizados simplesmente chamados 'côncavas e convexas' para classificar todas as lentes divergentes.",
+        "D": "Atribui ao grupo divergente os perfis de bordas finas (biconvexa, plano-convexa, côncavo-convexa), que são convergentes."
+      }
+    },
+    "validacao": {
+      "hash": "0cfe1b73905a0fb0bd506b46017cae73207e58e6be3e338d67a554bf2afad8e0",
+      "fingerprint": "de28d7e68ce853bb415d4a6729776c4034013c825f0f32d05e65952164b110af",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q037": {
+    "disciplina": "geografia",
+    "assunto": "dinamica-terrestre-terremotos",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "Abalos sísmicos resultam naturalmente de forças endógenas (tectônica de placas e falhamentos), mas também podem ser induzidos por intervenções humanas profundas no subsolo.",
+      "passos": [
+        "O texto informa que a maioria dos terremotos naturais ocorre ao longo de falhas geológicas e limites de placas tectônicas (forças endógenas).",
+        "Ao mesmo tempo, documenta 730 locais onde ações humanas provocaram terremotos inclusive longe das bordas de placas, confirmando a alternativa A."
+      ],
+      "distratores": {
+        "B": "O texto afirma explicitamente que a maioria dos terremotos continua tendo origem natural em falhas geológicas.",
+        "C": "Segundo o segundo período, pesquisadores descobriram justamente que atividades humanas podem induzir terremotos de 'magnitudes elevadas'.",
+        "D": "A atividade sísmica humana aumentou nos últimos 150 anos, e 'agentes bióticos' em geral não substituem a causa tectônica natural nem pararam há 150 anos.",
+        "E": "Além de ocorrerem também em limites convergentes/transformantes, os sismos induzidos pelo homem acontecem longe das extremidades das placas."
+      }
+    },
+    "validacao": {
+      "hash": "5efecb9f76f053a3be15db4ffb1d2bea90713accf29f7e4b1345dae4792d36b7",
+      "fingerprint": "4b39431a324f79fa1aaa22abf3ea0fd6391aad7ded9ec44527e02129dcccc11f",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q038": {
+    "disciplina": "biologia",
+    "assunto": "fisiologia-cardiorrespiratoria",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Durante o exercício físico, o aumento das frequências respiratória e cardíaca eleva o débito sanguíneo e a entrega de O₂ aos músculos para respiração celular aeróbica.",
+      "passos": [
+        "O texto descreve que o coração bate mais depressa (aumentando frequência e fluxo sanguíneo) para levar mais sangue oxigenado dos pulmões até os músculos ativos.",
+        "Nas células musculares, esse oxigênio reage com glicogênio e gorduras gerando energia para o esforço físico (alternativa D)."
+      ],
+      "distratores": {
+        "A": "A atividade física fisiológica adapta o organismo sem causar infecções renais ou problemas pulmonares.",
+        "B": "Durante o esforço aeróbico aumenta — não diminui — o aporte de oxigênio e a produção energética nos músculos.",
+        "C": "O texto diz expressamente que a frequência cardíaca aumenta ('bate mais depressa'), nunca reduz.",
+        "E": "Maior captação pulmonar e maior fluxo sanguíneo aumentam, em vez de diminuir, a oxigenação muscular."
+      }
+    },
+    "validacao": {
+      "hash": "d8f6830bbc21eccef957fe5275ed713bad4bfa64d8c386f1bfa7597b335b0cba",
+      "fingerprint": "8b83dabee36142ec7cc46c1fe82abdcdc75d7ec753669804776921c4c0cf1be6",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q039": {
+    "disciplina": "biologia",
+    "assunto": "nutricao-vitaminas-e-escorbuto",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "O escorbuto é uma avitaminose causada pela deficiência grave de vitamina C (ácido ascórbico), prejudicando a síntese de colágeno e provocando sangramentos gengivais e amolecimento dentário.",
+      "passos": [
+        "Contando 71 dias inclusive a partir da queda em 13 de outubro de 1972: restam 19 dias em outubro (de 13 a 31 inclusive) + 30 dias de novembro = 49 dias; faltam 71 - 49 = 22 dias em dezembro, ou seja, 22 de dezembro (lacuna I = 22).",
+        "O escorbuto ('dentes afrouxados') é causado pela carência de vitamina C (lacuna II = C, alternativa A)."
+      ],
+      "distratores": {
+        "B": "Acerta a vitamina C para o escorbuto, mas erra a data de início do resgate para 25 de dezembro.",
+        "C": "Erra tanto o dia (23) quanto a vitamina (vitamina A associa-se à cegueira noturna, não ao escorbuto).",
+        "D": "Erra a data (25) e atribui escorbuto à vitamina D (cujo déficit causa raquitismo).",
+        "E": "Acerta o dia 22, mas troca vitamina C por vitamina D."
+      }
+    },
+    "validacao": {
+      "hash": "e8e1f68afe09abd3dd3aa093edb7f9a02de564d0e486aeea64c2132ba1bdcc86",
+      "fingerprint": "efa6ba283a7988dd733ec666f6b2a4cc8d9644c3def5291d3b3fc323358b3394",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q040": {
+    "disciplina": "matematica",
+    "assunto": "razao-e-velocidade-media",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "E",
+      "conceito": "A velocidade escalar média em km/h é obtida dividindo a distância total percorrida (km) pelo intervalo de tempo total convertido em horas (1 dia = 24 horas).",
+      "passos": [
+        "Os três jovens percorreram Δs = 60 km durante Δt = 10 dias = 10 × 24 h = 240 horas.",
+        "Calculando a velocidade média: v = 60 km ÷ 240 h = 1/4 km/h = 0,25 km/h (alternativa E)."
+      ],
+      "distratores": {
+        "A": "6,00 resulta de dividir 60 km por 10 dias (obtendo km/dia) em vez de converter dias em horas.",
+        "B": "Resulta de dividir 60 por um intervalo arbitrário incorreto (15 h).",
+        "C": "Equivale a dividir por um tempo incorreto próximo de 35 h.",
+        "D": "Corresponde a considerar apenas 8 horas por dia (60 ÷ 80 = 0,75), informação que não consta no problema."
+      }
+    },
+    "validacao": {
+      "hash": "68fbd2a36fb780d8c2afa9b6e3238e0f728da978de7aaae6b6a872a2c561d6b1",
+      "fingerprint": "08b5532128e91d5333dd412a0a1dd8e5563c502156753308b90dbe489d00951d",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "E"
+    }
+  },
+  "etec-2024-2-q041": {
+    "disciplina": "geografia",
+    "assunto": "desenvolvimento-sustentavel-e-amazonia",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "O conceito contemporâneo de desenvolvimento sustentável integra crescimento econômico, justiça social e conservação ambiental dos biomas estratégicos.",
+      "passos": [
+        "O texto defende políticas sociais e econômicas consistentes focadas em erradicar a pobreza, reduzir desigualdades e preservar a Amazônia.",
+        "A alternativa C sintetiza com precisão esses pilares apresentados no texto."
+      ],
+      "distratores": {
+        "A": "O texto afirma exatamente o contrário: destruir a Amazônia condenaria o Brasil ao isolamento internacional e ao retrocesso.",
+        "B": "A passagem sustenta que é indispensável aliar desenvolvimento social e econômico à preservação ambiental.",
+        "D": "A Amazônia é citada como patrimônio central em um mundo ameaçado pela emergência climática global.",
+        "E": "Instalar indústrias no interior intacto da floresta contradiz a preservação amazônica defendida no texto."
+      }
+    },
+    "validacao": {
+      "hash": "85109252728106c80283f9a5f7f85a2a1391985ddf6a5380ca58aeb113e06c95",
+      "fingerprint": "4868316d035072956bbf7005947a16220205b0a22d2c2f4bc60765e7c6e30cf6",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q042": {
+    "disciplina": "biologia",
+    "assunto": "sistema-endocrino-ciclo-circadiano-e-graficos",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "A interpretação de gráficos fisiológicos requer localizar corretamente o horário no eixo horizontal (abcissas) e ler o valor correspondente na curva do eixo vertical (ordenadas).",
+      "passos": [
+        "No eixo horizontal, o ponto exatamente intermediário entre 'Seis da manhã' (6 h) e 'Meio-dia' (12 h) corresponde às 9 h da manhã.",
+        "Observando a curva nessa posição (pouco antes do último ponto que já toca 10 pg/mL antes do meio-dia), vê-se que a concentração já caiu para próximo de 10–15 pg/mL, claramente abaixo de 20 pg/mL (alternativa D)."
+      ],
+      "distratores": {
+        "A": "O patamar constante de 10 pg/mL vai aproximadamente das 9–10 h da manhã até quase meia-noite (mais de 12 horas seguidas).",
+        "B": "Às três horas da tarde (entre meio-dia e seis da tarde), a concentração é constante e igual a 10 pg/mL, nunca 50 pg/mL.",
+        "C": "A concentração também passa por 40 pg/mL antes das seis da manhã (logo após a meia-noite, durante a subida).",
+        "E": "Entre meia-noite e seis da manhã a concentração sobe até o pico (50 pg/mL) por volta das 3 h e depois cai para 40 pg/mL às 6 h — portanto não é apenas crescente."
+      }
+    },
+    "validacao": {
+      "hash": "c0fc955dfa17624be4d15d0229a530ae55ea75eb7c89ae051759f026b37d65c6",
+      "fingerprint": "d0382090810bc141726526a0dceb79199956885faea88240597abe5b2d6000b5",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q043": {
+    "disciplina": "biologia",
+    "assunto": "sistema-endocrino-tireoide",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "Os hormônios tireoidianos T₃ (tri-iodotironina) e T₄ (tiroxina) dependem de iodo em sua síntese; sua deficiência reduz a taxa metabólica basal (hipotireoidismo) e pode causar bócio endêmico.",
+      "passos": [
+        "Como o iodo compõe os hormônios da glândula tireoide (responsáveis pela regulação metabólica celular), sua falta na dieta impede a produção hormonal adequada.",
+        "Essa insuficiência caracteriza o hipotireoidismo e reduz o metabolismo vital do organismo (alternativa C)."
+      ],
+      "distratores": {
+        "A": "A insulina é produzida pelas células beta do pâncreas, não pela tireoide.",
+        "B": "O iodo é um elemento mineral (não vitamina), e vitaminas em geral não são produzidas pelas glândulas endócrinas.",
+        "D": "Hipervitaminose é excesso tóxico de vitaminas, sem relação com falta de iodo.",
+        "E": "Falta de iodo provoca deficiência na produção de T₃/T₄ (hipotireoidismo), e não excesso de hormônios tireoidianos (hipertireoidismo)."
+      }
+    },
+    "validacao": {
+      "hash": "f93d0984c02ea6f103dbe7273b18c905b47d37c5fc5520c8f102f56625d82778",
+      "fingerprint": "2a1b01624ab8b02765ea659e7cf9314f7d60b7d43ccf3de895bbf11df69aa6ff",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q044": {
+    "disciplina": "quimica",
+    "assunto": "radioatividade-emissao-alfa",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "A",
+      "conceito": "A partícula alfa (⁴₂α) equivale ao núcleo de um átomo de hélio: possui número de massa A = 4 e número atômico (carga nuclear) Z = 2.",
+      "passos": [
+        "Na representação ⁴₊₂α fornecida na reação ¹³¹₅₃I → ⁴₊₂α + ¹²⁷₅₁Sb, o índice inferior Z = 2 indica 2 prótons.",
+        "O número de nêutrons é dado por A - Z = 4 - 2 = 2 nêutrons; sem elétrons orbitais, a partícula alfa é formada por 2 prótons e 2 nêutrons (alternativa A)."
+      ],
+      "distratores": {
+        "B": "A partícula alfa tem carga positiva (+2) exatamente por ser um núcleo sem elétrons.",
+        "C": "2 prótons e 4 nêutrons resultariam em número de massa A = 6, e não A = 4.",
+        "D": "Se tivesse 2 nêutrons e 2 elétrons (sem prótons), não seria núcleo atômico nem teria carga +2.",
+        "E": "Combinação fisicamente incompatível com A = 4 e carga +2."
+      }
+    },
+    "validacao": {
+      "hash": "a0be4a1f75570bdf7037c4ecc22cabddd19d90aafdddcc25efaf75c308c5d03d",
+      "fingerprint": "660afd4a90eb005d11494674cdc1c656abdaedb94c4d765dfd355c37817dfc2c",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "A"
+    }
+  },
+  "etec-2024-2-q045": {
+    "disciplina": "historia",
+    "assunto": "segunda-guerra-mundial-bombas-atomicas",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Em agosto de 1945, no desfecho da Segunda Guerra Mundial (1939–1945), os Estados Unidos lançaram bombas atômicas sobre as cidades japonesas de Hiroshima e Nagasaki.",
+      "passos": [
+        "O texto menciona estudos do Hospital de Genbaku (referente às vítimas da bomba atômica em Hiroshima/Nagasaki) com crianças expostas à radiação atômica em 1945.",
+        "Esse episódio ocorreu ao final da Segunda Guerra Mundial (alternativa D)."
+      ],
+      "distratores": {
+        "A": "A Guerra Russo-Japonesa ocorreu entre 1904 e 1905, antes da existência de armas nucleares.",
+        "B": "A Guerra da Coreia ocorreu entre 1950 e 1953, sem emprego de bombas atômicas no Japão.",
+        "C": "A Guerra do Vietnã estendeu-se de meados da década de 1950 a 1975 no Sudeste Asiático.",
+        "E": "A Primeira Guerra Mundial ocorreu entre 1914 e 1918, décadas antes de 1945 e da bomba atômica."
+      }
+    },
+    "validacao": {
+      "hash": "0336727806b3c6df28f33eecf8c877f46798959ab31e603a8cd2005e79e25196",
+      "fingerprint": "8a26f3b520afb347f95cdd270636deca47a7e944a18db42f81f89fac92b10736",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q046": {
+    "disciplina": "geografia",
+    "assunto": "urbanizacao-e-gentrificacao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "B",
+      "conceito": "Gentrificação é o processo de revitalização e valorização imobiliária de bairros urbanos antigos e populares, elevando o custo de vida e substituindo moradores de baixa renda por grupos mais ricos.",
+      "passos": [
+        "O texto situa o fenômeno em 'grandes cidades', bairros operários e zonas antigas populares que passam a atrair moradores de rendas mais elevadas.",
+        "Essa dinâmica de encarecimento imobiliário expulsa moradores de menor renda enquanto atrai população de maior renda em áreas urbanas (alternativa B)."
+      ],
+      "distratores": {
+        "A": "O fluxo ocorre no sentido inverso: saem moradores pobres e entram moradores de maior poder aquisitivo.",
+        "C": "Gentrificação é fenômeno essencialmente urbano, não rural.",
+        "D": "Assentamentos rurais e reforma agrária não correspondem ao conceito urbano de gentrificação.",
+        "E": "Não se trata de áreas rurais nem de expansão de moradias populares para os pobres em bairros ricos."
+      }
+    },
+    "validacao": {
+      "hash": "ed43d4bd1ef03c4aab9e56dc54587617b068e05900681fe13f2503f6a4064581",
+      "fingerprint": "b240099683f480f7db7a91ce270730f37baafe844d18bf9e8379aa32f2080aa3",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "B"
+    }
+  },
+  "etec-2024-2-q047": {
+    "disciplina": "geografia",
+    "assunto": "fome-desigualdade-e-josue-de-castro",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Josué de Castro demonstrou em sua obra clássica ('Geografia da Fome', 'Homens e Caranguejos') que a fome no Brasil é um fenômeno político, econômico e social — e não mera fatalidade natural.",
+      "passos": [
+        "O enunciado explica que Castro retratou moradores em miséria extrema nos manguezais do rio Capibaribe (Recife/PE), associando sua sobrevivência e ciclo vital ao dos caranguejos.",
+        "O conceito de 'homem-caranguejo' denuncia justamente como desigualdades sociais e econômicas empurram populações à miséria extrema nos mangues (alternativa D)."
+      ],
+      "distratores": {
+        "A": "O rio Capibaribe e seus manguezais ficam no litoral de Pernambuco (Nordeste), e não no interior do Centro-Oeste.",
+        "B": "Manguezais são ecossistemas costeiros salobros na foz de rios, jamais localizados no sertão semiárido da Caatinga.",
+        "C": "A obra critica a desigualdade e a fome humana, sem propor aterramento de mangues no Sudeste.",
+        "E": "A realidade retratada é brasileira (Recife, Pernambuco), registrada no romance de 1967."
+      }
+    },
+    "validacao": {
+      "hash": "e297c985b83afbe5000f8f24c53458db9c456e17dc53d7f3f9a82c1996f2ce33",
+      "fingerprint": "746dc5915c96b303390bb75c378429478a7bc66f21ffa914b92d930651bd5e4e",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q048": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "A compreensão textual foca a tese central defendida pelo autor acerca da relação inevitável entre amadurecimento, autonomia e risco.",
+      "passos": [
+        "No segundo parágrafo lê-se literalmente: 'Um adulto, portanto, não é alguém capaz de eliminar os riscos das escolhas; é alguém capaz de realizar escolhas e investir nelas, aceitando os riscos que as envolvem'.",
+        "Essa definição corresponde exatamente à alternativa D."
+      ],
+      "distratores": {
+        "A": "O texto afirma que 'não há maturidade sem escolha, nem escolha sem riscos'.",
+        "B": "Embora as escolhas sejam inevitáveis, todas envolvem riscos inevitáveis.",
+        "C": "O autor nega expressamente que um adulto consiga eliminar ou anular riscos.",
+        "E": "O texto avisa o oposto: 'O mundo não vai parar para que você realize suas escolhas'."
+      }
+    },
+    "validacao": {
+      "hash": "de8e0e82ff3b4348c21ed121657263025847937fd89bd3d9fc48d6275a7ad9e1",
+      "fingerprint": "a11078630381806ecb71d3637c6172866a3031806f916a66bd90e94dbe419506",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
+  },
+  "etec-2024-2-q049": {
+    "disciplina": "biologia",
+    "assunto": "saude-publica-e-meningite",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "C",
+      "conceito": "A prevenção coletiva de doenças infecciosas graves como a meningite baseia-se em vacinação em massa, transparência epidemiológica e atendimento médico imediato diante de sintomas.",
+      "passos": [
+        "O texto destaca que a falta de comunicação retardou a procura hospitalar (letal pela evolução rápida da doença) e que a resposta eficaz envolveu importar milhões de vacinas.",
+        "Logo, prevenção e tratamento adequados exigem vacinação em dia, informação correta e atendimento médico rápido (alternativa C)."
+      ],
+      "distratores": {
+        "A": "Vitamina C e pensamento positivo não substituem vacina nem tratamento clínico contra meningite; ocultar informações agravou a epidemia.",
+        "B": "Recusar vacinas e manter aglomerações em aulas aumenta o contágio.",
+        "D": "Dispensar ajuda médica diante dos sintomas iniciais é potencialmente fatal na meningite.",
+        "E": "Dieta vegana, baixa hidratação e 'autocura' não previnem nem tratam meningite."
+      }
+    },
+    "validacao": {
+      "hash": "ccf5dda0d1f31eacd69cfa86960fca96a4a1a8048c827b8840b0aa7ce647ff79",
+      "fingerprint": "827eb969b1ff7f3102b763cc6b796efdbfcd2a27ef92a316668d673df7ecffee",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "C"
+    }
+  },
+  "etec-2024-2-q050": {
+    "disciplina": "portugues",
+    "assunto": "leitura-de-tirinha-e-interpretacao",
+    "resolucaoEstruturada": {
+      "alternativaCorreta": "D",
+      "conceito": "Em tiras alegóricas, personagens como o coração (emoção) e o cérebro (razão) representam forças complementares necessárias para enfrentar grandes desafios.",
+      "passos": [
+        "Nos dois primeiros quadrinhos, o coração tenta sozinho mover um bloco gigante ('PROBLEMÃO') usando apenas força emocional, sem movê-lo.",
+        "Quando o cérebro responde 'Não, você não está [usando toda a sua força]... não me pediu ajuda', evidencia que superar problemas complexos requer unir razão e emoção (alternativa D)."
+      ],
+      "distratores": {
+        "A": "A tira propõe cooperação entre cérebro e coração, não exclusão das emoções.",
+        "B": "Nos primeiros quadrinhos o coração age só pela emoção e fracassa em mover o problemão.",
+        "C": "O cérebro se oferece para ajudar o coração em conjunto, sem propor ignorar sentimentos.",
+        "E": "A lição da tira é integrar ajuda do pensamento racional à energia emocional, e não força física isolada sem emoção."
+      }
+    },
+    "validacao": {
+      "hash": "e4a712156d9457601a71a20427614c1fbcb5e00f2e57f07f68df9c6e69ed540c",
+      "fingerprint": "276834e361e820379d1af1b45ed7d5337e2e807bd23946b3a09a8cd6d1007a4a",
+      "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "gabarito": "D"
+    }
   }
 }

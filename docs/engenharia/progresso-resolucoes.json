@@ -795,6 +795,501 @@
       "hash": "62f432bf3f3cc7732a8a55e4eb41724934d5e8e7782742c09be9267615f8a8f8",
       "status": "validada",
       "motivo": null
+    },
+    "etec-2025-1-q001": {
+      "hash": "e3b0971fd473f351542e516e05c5525632d239417e8c18b7d94caca9923c8f20",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q002": {
+      "hash": "8574b443254081b496e42559931642a4a92bbb68fec4f93b0182b24d5e664910",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q003": {
+      "hash": "c107e933b30d440f9b754f7dbe5fbcf6172bf577910efcb87ac1a2b40cf2582d",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q004": {
+      "hash": "5f7fe18f1726d78a89d78ea2fee5153423e58c5298ee99581f5d7603c08d72e6",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q005": {
+      "hash": "ae1cb5be435e3066d5d799d4aaef8505c8a2807d1667ab06c7c44b6bdc663cde",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q006": {
+      "hash": "09d45e732aa559b3d336caeb575eb6b701988117f2967897be8b73eae02f8471",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q007": {
+      "hash": "3793831b18949bff44e67541749b8cdef47c696edb487fd81d318a901afeaa54",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q008": {
+      "hash": "a6cbb0974d3e7e911eff6331e9e75d9eb1ff842092f99669487e0cc0d452cdaf",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q009": {
+      "hash": "ea64f523ec85cd75cdec6c1e86f377c80e01829388dcd8dec1b0ae81dd4d73f1",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q010": {
+      "hash": "53695d2a153c7643920459e67487ac06a9a6b77fe3c37fd669e30cdefafce129",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q011": {
+      "hash": "8b6e818b0f27bcc35515ff010acaeaaa58b79f32fed56d654ed5ad9fd2dafc61",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q012": {
+      "hash": "40df9a3cadaaf9d9157fee2c07748a472d04ff79e9c744ebfd55da7ba1a97cc5",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q013": {
+      "hash": "0fcacff2e81deae80de18b5a643cff632d7a2b4b79785fc9db011a71b2a23f0b",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q014": {
+      "hash": "915cb28d9ff054c2c5efc0cd7c91d3a0476f31f9d1525d3b07a86b9b85aaad49",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q015": {
+      "hash": "7a381e2c6491eb4223c309e499fd650bbcf85c07e3b4aa3a32595c127dbd9042",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q016": {
+      "hash": "ac29869930e47020bb2c6469dbf61709437b816f1cbab39bbb00865495e5d0ff",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q017": {
+      "hash": "8097c574e3664a58c612a55b67ba48d0b4949559acde3c5cafe0911d4fbc2615",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q018": {
+      "hash": "cc1a0c9305c5de7a45f8d18cbb0b958ff28695dd8739efb5106123ff675864f3",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q020": {
+      "hash": "adace4a35a58eccb53e22e0887f6ff728fa14ad7875b96050ba40b8350f13469",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q021": {
+      "hash": "8651c69d9fa5e7bbff8cf30d6360d4a530147778ef2a6a69f87525efe77cb74d",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q022": {
+      "hash": "65565d62f6ef5f74a244681b0512eff3384e048bc47dd9c3169ad0a9dc8445b9",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q023": {
+      "hash": "632f47ea1f086d9696a75056cce942bf0bc6d44e00b4d929bd34ed4f87c54e4a",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q024": {
+      "hash": "5ef402b763441eb66b827d8eac38c3dfd5707be83e0e5758443dc5d6223bb86f",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q025": {
+      "hash": "83b8e263d5b798017934ef6796bca8b5697cc8754b5873db787ee61c48847202",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q026": {
+      "hash": "e21efb7214aec6f453bc18cdfc8616d052a4f96f84c40f1dbba5c9a3a943e585",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q027": {
+      "hash": "ef65149c047e47d69cb2565028cb8a21b408edea0f64d8644d1f2640791f0b56",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q028": {
+      "hash": "4ad47128c86e6b75a4df5876f05f5b511942157d64ec56ff9091303c94d30a17",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q029": {
+      "hash": "557597f5d33386381d099e9b2a8b9fa36b1818ce33730f152fc0352121d5f0f5",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q030": {
+      "hash": "2f3e2b5325c1e8ce175efc553697927e746f3d238f9e31f4ebb70e61a234b5b1",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q031": {
+      "hash": "061561f343f3f420463a2643c24c53436fb76f11ae0942dba73281d50b0a736f",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q032": {
+      "hash": "e2ede03dd5315e169c423e84f2987fe3c5f72ed87a4ef4930bb60b9c8d3312f9",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q033": {
+      "hash": "c97f8b79fa1f584b9f428ee52929d57390a90fabc47c915d0f496bd4a63013d4",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q034": {
+      "hash": "b4a2b7b52caeab665d0c88d3dc249a01c5f1a75bcda53b23b1c67a2607803134",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q035": {
+      "hash": "ae4814c0b4ebc4cd932d220b35aa503031d6fcf3acf783e92b45285752b01c60",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q036": {
+      "hash": "2d6629981eaf8883ae0a1cf5a686f90217efb143e57371e764dc407c5fffb76a",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q037": {
+      "hash": "964eb4d6a15a7a453c93dfd7fd3bb0ade3a1d6c4b36d464ba6764016de3ca1af",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q038": {
+      "hash": "b978c3893025d6c14f673ceba6a7d0b9e38b141fec0e12de8f9f7f9ae6f6f720",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q039": {
+      "hash": "dbec8ae03b3df5e5967bb808a77894084ea6a88a13a736df57e280eb6c8ad367",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q040": {
+      "hash": "685958f01f6c09a8aa58d19999c0a9138c569d0d700387c827899610ca20512b",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q041": {
+      "hash": "4cd0817b1d001370db0a22e7b335820f09f0f306aad8f86c06ba185c4b421881",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q042": {
+      "hash": "08299b2e2abddf1a0484f41554fab2f3133a5e8232a8b780b91d74da45bd7ef4",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q043": {
+      "hash": "f0c2a23a2fc14d8735b66e2616fc6dd1eba87276b3acc089e547a46bd7b47950",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q044": {
+      "hash": "2bb117e135c5a4f879df4949235f623087125dad3ebf86b8d27507a1dfabb020",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q045": {
+      "hash": "9a18a8d96f612c6dc19983ef1ea9438f429498569b190c55dcef5d5cdbf257b4",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q046": {
+      "hash": "532c361c7c8f499442ff09e933764f4b6f786d2aafaa32a16ca6dda568b58bf0",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q047": {
+      "hash": "4dfc54d5168b8832b7ff6687d9f55e1568cef94e9e5bdbae22fafd7eb3ad0808",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q048": {
+      "hash": "c2894a79d37fa6da3fb411a0c0825117ee5cc9409212a782f4660816a76024dd",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q049": {
+      "hash": "6d34bb6bdca87f629de2f95039055d3efa552fe820524f553753e13dfe52061f",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2025-1-q050": {
+      "hash": "38bbbe13d709a1dd3806a0cd0043d767c0e4f5b5e47d870716048145f2712d17",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q001": {
+      "hash": "4b00a26f9d8ea8d0f1680388ffd4e35ca6db1850369ca5f0f16b7964f3d6a022",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q002": {
+      "hash": "ef92986a61d5daa483ecfcfbb9d347cd7e13e6e5991c0dc521b71703897e2999",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q003": {
+      "hash": "c4fdaea2ce4504f6a315a4b5dc6ff89792d328b7e8ca0e70749abc973328452b",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q004": {
+      "hash": "b0fb71286d2119ecfe1bbda0d3858044800ffa51b5a0779b0752f1e493ab16a9",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q005": {
+      "hash": "30f524a584d46c783cc67b044b19c63438f78a6e4dae7c85f72315c1b62593ef",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q006": {
+      "hash": "b2ff2f486c43148a1916d9025638f9997522d228c9814a224f00b5573becf226",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q007": {
+      "hash": "44c4ebb222fdf7785223eabe7ade136e66e07f0dd0020c2a90b36e07e58bed7e",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q008": {
+      "hash": "aae7e3f119f4160bf4128bba04c71db0714d7e1584b592a5692e5a6c41a2ef4c",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q009": {
+      "hash": "7a5dbc92e740ad72111189fe7212a9e04caf09187cad51a143fb99958b507fbe",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q010": {
+      "hash": "7747d4c79eb8fff698e58d6b27a0c299b742bc17bf13996eea287ae2805a7b96",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q011": {
+      "hash": "9859465155e79666298ec1c6939b1ae37d83df59b569e9e8d45dc5b27d27d895",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q012": {
+      "hash": "03ad077a24a0c660694a2045e53260f9e8b2c2e878b54cc39c07451ddb0a5639",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q013": {
+      "hash": "181efe74a872959d7bcc08116bccebdb697b72f636cde1269ea00267e8933179",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q014": {
+      "hash": "b8b9d875d7319dec09ebc8509175100618dc828a4c97eabb72e3d528d27a8d91",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q015": {
+      "hash": "be876bd62d25d6a110ed0795550d9e2a12771365a9bafbbc66e1b8120c346744",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q016": {
+      "hash": "0879afe963b6f97df9d029f6a3950de6670ca8b006c3b73fa0fe35762ba87d8f",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q017": {
+      "hash": "8f4c8f528dfa0f74a197da17aab316352da40f43518742529d1f8d082c1f480b",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q018": {
+      "hash": "576bb7274cd739dc9808721a0b0aaf079835dec4b9b486f1f4186dbe22353f5b",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q019": {
+      "hash": "2232d3d06d33eb74b541dd4789fd25158f8738a90a598a1b3b0fa7b7fe260131",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q020": {
+      "hash": "d8243ccda754f108baf81b4d1ad1b62cb6f0fac64d1e57e419acb420037eecdd",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q021": {
+      "hash": "86f84caa981a2319f923f9d21d32bb70ec525606dbf1f14d31d883f0b691b5d0",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q022": {
+      "hash": "3482a6dccf5709760f36030982a4fc9ea37f381153c0c1c1ec86c626616ca56f",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q023": {
+      "hash": "9b49448f003c0e527d723ade603ac7ec2aca531747e8311d922b6871a9a2ceb4",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q024": {
+      "hash": "1c227648c6a25fd8887ca340ad177e99cca1c2e23afb90a3838993c9e15711fb",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q025": {
+      "hash": "c332ab8a37eb546da5ac688b596430003a0156d6ee1ea5df72dea5d22d230a24",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q026": {
+      "hash": "7104d8a1196af2eedc503d28621fafeaa73d357aa9fe370c67fd4ffb4262b316",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q027": {
+      "hash": "b40ffee9cb943998961eac8a60a585f436b1d9d73841501681a8d588078b5515",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q028": {
+      "hash": "e3681b0da5d3be16db5e7153865c21adf9421f44766b089a918fbefc5ef26f5e",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q029": {
+      "hash": "31c503550260ff77719646fd327c6376d61e6b96a3e247aacf5e231e31896950",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q030": {
+      "hash": "0dbe5135b0c1a4dba26dadc9bd956e863e7b39f9570f18229d8c3574d18d76ec",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q031": {
+      "hash": "4412fdf963e6e365a7632b8db85f5c23583086fe2ffbaec619153f8d892be2dc",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q032": {
+      "hash": "0e93e03d5b5444518f024bd065fb36e99e5620111726255572235ea9f5979d73",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q033": {
+      "hash": "d71b7fa0f09ded760128b2c0ceb10bbbab4f898d2c2e6b743874f2da1ecf65ce",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q034": {
+      "hash": "5ccc13d4eb2422dd7f38ef02c8649a2a83c01d9f41132d68b50f223767d81bd6",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q035": {
+      "hash": "a388ed54ff568a26d8bb2f49ed3669ff4d6797a4f1d14c966f6b40447c449082",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q036": {
+      "hash": "0cfe1b73905a0fb0bd506b46017cae73207e58e6be3e338d67a554bf2afad8e0",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q037": {
+      "hash": "5efecb9f76f053a3be15db4ffb1d2bea90713accf29f7e4b1345dae4792d36b7",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q038": {
+      "hash": "d8f6830bbc21eccef957fe5275ed713bad4bfa64d8c386f1bfa7597b335b0cba",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q039": {
+      "hash": "e8e1f68afe09abd3dd3aa093edb7f9a02de564d0e486aeea64c2132ba1bdcc86",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q040": {
+      "hash": "68fbd2a36fb780d8c2afa9b6e3238e0f728da978de7aaae6b6a872a2c561d6b1",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q041": {
+      "hash": "85109252728106c80283f9a5f7f85a2a1391985ddf6a5380ca58aeb113e06c95",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q042": {
+      "hash": "c0fc955dfa17624be4d15d0229a530ae55ea75eb7c89ae051759f026b37d65c6",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q043": {
+      "hash": "f93d0984c02ea6f103dbe7273b18c905b47d37c5fc5520c8f102f56625d82778",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q044": {
+      "hash": "a0be4a1f75570bdf7037c4ecc22cabddd19d90aafdddcc25efaf75c308c5d03d",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q045": {
+      "hash": "0336727806b3c6df28f33eecf8c877f46798959ab31e603a8cd2005e79e25196",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q046": {
+      "hash": "ed43d4bd1ef03c4aab9e56dc54587617b068e05900681fe13f2503f6a4064581",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q047": {
+      "hash": "e297c985b83afbe5000f8f24c53458db9c456e17dc53d7f3f9a82c1996f2ce33",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q048": {
+      "hash": "de8e0e82ff3b4348c21ed121657263025847937fd89bd3d9fc48d6275a7ad9e1",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q049": {
+      "hash": "ccf5dda0d1f31eacd69cfa86960fca96a4a1a8048c827b8840b0aa7ce647ff79",
+      "status": "validada",
+      "motivo": null
+    },
+    "etec-2024-2-q050": {
+      "hash": "e4a712156d9457601a71a20427614c1fbcb5e00f2e57f07f68df9c6e69ed540c",
+      "status": "validada",
+      "motivo": null
     }
   }
 }

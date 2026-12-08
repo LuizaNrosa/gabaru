@@ -9,6 +9,13 @@
     ]
   },
   {
+    "file": "public/acervo/etec/2025-2/gabarito.pdf",
+    "sha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+    "parts": [
+      "acervo-parts/etec/2025-2/gabarito.pdf.part0"
+    ]
+  },
+  {
     "file": "public/acervo/coluni/2017/prova.pdf",
     "sha256": "7c655ac298a49b5c6823722e1557a947a762669d6fa295272e8edf5dd3e48dd0",
     "parts": [

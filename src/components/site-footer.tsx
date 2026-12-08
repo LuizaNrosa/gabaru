@@ -13,8 +13,7 @@ export function SiteFooter() {
             questões e ferramentas para preparar seu próximo passo.
           </p>
           <p className="mt-3 text-xs text-n4">
-            Plataforma em construção · © {new Date().getFullYear()} Luiza
-            Nascimento Rosa.
+            © {new Date().getFullYear()} Luiza Nascimento Rosa.
           </p>
         </div>
         <nav aria-label="Caminhos">
@@ -31,6 +30,8 @@ export function SiteFooter() {
           <Link href="/nota-de-corte/fuvest">Nota de corte FUVEST</Link>
           <Link href="/nota-de-corte/unicamp">Nota de corte Unicamp</Link>
           <Link href="/provas">Acervo de provas</Link>
+          <Link href="/provas/etec">Provas anteriores ETEC</Link>
+          <Link href="/apostilas/matematica-etec">Apostila de Matemática ETEC</Link>
           <Link href="/guia-etec">Guia gratuito da ETEC</Link>
           <Link href="/treino">Treino gratuito</Link>
           <Link href="/questoes">Banco de questões</Link>

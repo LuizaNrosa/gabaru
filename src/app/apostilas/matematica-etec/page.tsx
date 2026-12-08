@@ -35,7 +35,7 @@ export default function Page(){
  const vendaAberta=getServerEnv().LOJA_ENABLED==='1';
  const url=SITE_URL+base;
  const schema={'@context':'https://schema.org','@graph':[
-  produtoDigitalSchema({siteUrl:SITE_URL,url,nome:produto.titulo,descricao:String(metadata.description),imagens:IMAGENS_PRODUTO,precoCentavos:produto.precoCentavos,vendaAberta}),
+  produtoDigitalSchema({siteUrl:SITE_URL,url,nome:produto.titulo,descricao:String(metadata.description),imagens:IMAGENS_PRODUTO,precoCentavos:produto.precoCentavos,vendaAberta,sku:produto.id}),
   {'@type':'Book','@id':url+'#livro',name:produto.titulo,image:SITE_URL+IMAGENS_PRODUTO[3],inLanguage:'pt-BR',bookFormat:'https://schema.org/EBook',educationalLevel:'Ensino Fundamental II',
    hasPart:apostilaMatematica.capitulos.map(c=>({'@type':'Chapter',position:c.numero,name:c.titulo,url:`${url}/${c.slug}`}))},
   {'@type':'FAQPage','@id':url+'#faq',mainEntity:faq.map(f=>({'@type':'Question',name:f.question,acceptedAnswer:{'@type':'Answer',text:f.answer}}))},

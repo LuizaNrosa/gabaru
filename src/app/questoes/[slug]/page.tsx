@@ -8,10 +8,11 @@ import { schemaGraph } from '@/lib/seo/schema-graph';
 import { JsonLd } from '@/components/json-ld';
 import { QuestionWorkspace } from '@/components/question-workspace';
 import { EditorialByline } from '@/components/editorial-byline';
+import { ctaApostilaParaQuestao } from '@/lib/seo/apostila-cta.mjs';
 type Props={params:Promise<{slug:string}>};
 export function generateStaticParams(){return [...questoesIndexaveis].sort((a,b)=>Number(b.nivelQualidade==='nivel-2-resolucao-comentada')-Number(a.nivelQualidade==='nivel-2-resolucao-comentada')||b.ano-a.ano).slice(0,200).map(q=>({slug:q.slug}));}
 export async function generateMetadata({params}:Props){const q=questaoPorSlug.get((await params).slug);return metaPagina({titulo:q?`${q.banca.toUpperCase()} ${q.ano}: ${q.tema}`:'Questão não encontrada',descricao:q?.enunciado.slice(0,155)??'Consulte o banco de questões do Gabaru.',caminho:`/questoes/${q?.slug??''}`,semIndice:!q||q.nivelQualidade==='nivel-0-quarentena'});}
-export default async function Page({params}:Props){const q=questaoPorSlug.get((await params).slug);if(!q)notFound();const exam=catalogo.cadernos.find(e=>e.id===q.edicao);const related=questoesPublicadas.filter(r=>r.id!==q.id&&r.assunto===q.assunto).slice(0,3);const title=`${q.banca.toUpperCase()} ${q.ano} — Questão ${q.numero}`;
+export default async function Page({params}:Props){const q=questaoPorSlug.get((await params).slug);if(!q)notFound();const exam=catalogo.cadernos.find(e=>e.id===q.edicao);const related=questoesPublicadas.filter(r=>r.id!==q.id&&r.assunto===q.assunto).slice(0,3);const apostilaCta=ctaApostilaParaQuestao(q);const title=`${q.banca.toUpperCase()} ${q.ano} — Questão ${q.numero}`;
  return <main tabIndex={-1} id="conteudo-principal" className="gb-container v2-page"><nav aria-label="Trilha de navegação" className="v2-breadcrumb"><Link href="/questoes">Questões</Link><span aria-hidden="true">/</span><Link href={`/banca/${q.banca}`}>{q.banca.toUpperCase()}</Link><span aria-hidden="true">/</span><Link href={`/disciplina/${q.disciplina}`}>{nomeTaxonomia(q.disciplina)}</Link></nav><h1 className="gb-page-title">{title}</h1><p className="v2-lead">{q.tema} · <Link className="underline" href={`/assunto/${q.assunto}`}>{nomeTaxonomia(q.assunto)}</Link> · Dificuldade: {nomeTaxonomia(q.dificuldade)}.</p>
  {q.nivelQualidade==='nivel-0-quarentena'&&<p className="gb-notice">Transcrição em revisão editorial. Confira textos e figuras no caderno oficial; esta página não é enviada aos buscadores no sitemap.</p>}
  <JsonLd dados={schemaGraph({path:`/questoes/${q.slug}`,title,questions:q.statusPublicacao==='completa'?[q]:[],breadcrumbs:[{name:'Início',path:'/'},{name:'Questões',path:'/questoes'},{name:title,path:`/questoes/${q.slug}`}]})}/>
@@ -42,6 +43,7 @@ export default async function Page({params}:Props){const q=questaoPorSlug.get((a
   </details>
  )}
  {exam&&<Link className="v2-source" href={exam.href}>Abrir o caderno completo: {exam.titulo}</Link>}
+ {apostilaCta&&<aside aria-label="Estude para a ETEC com a apostila" className="gb-study-cta"><p className="gb-eyebrow">APOSTILA ETEC · GABARU</p><h2 className="text-xl font-bold">{apostilaCta.titulo}</h2><p className="mt-2">{apostilaCta.descricao}</p><div className="mt-4 flex flex-wrap items-center gap-4"><Link className="gb-button gb-button-primary" href={apostilaCta.href}>{apostilaCta.ctaTexto}</Link><Link className="underline" href={apostilaCta.amostraHref}>{apostilaCta.amostraTexto}</Link></div></aside>}
  {related.length>0&&<section aria-labelledby="relacionadas-titulo"><h2 id="relacionadas-titulo" className="v2-subtitle">Continue no mesmo assunto</h2><ul className="v2-results mt-5">{related.map(r=><li className="v2-result" key={r.id}><Link href={`/questoes/${r.slug}`}>{r.banca.toUpperCase()} {r.ano} · Questão {r.numero}: {r.tema}</Link></li>)}</ul></section>}
  </main>;
 }

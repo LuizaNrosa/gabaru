@@ -17,12 +17,13 @@ export const DIAS_ARREPENDIMENTO = 7;
 
 /**
  * @param {{siteUrl:string,url:string,nome:string,descricao:string,imagens:string[],
- *   precoCentavos:number,vendaAberta:boolean,avaliacoes?:{media:number,total:number}|null}} p
+ *   precoCentavos:number,vendaAberta:boolean,sku?:string,avaliacoes?:{media:number,total:number}|null}} p
  */
 export function produtoDigitalSchema(p){
  const abs=(u)=>u.startsWith('http')?u:p.siteUrl+u;
  const imagens=p.imagens.map(abs);
  const produto={'@type':'Product','@id':p.url+'#produto',name:p.nome,description:p.descricao,url:p.url,image:imagens,
+  ...(p.sku?{sku:p.sku}:{}),
   brand:{'@type':'Brand',name:'Gabaru'}};
  if(p.vendaAberta){
   produto.offers={'@type':'Offer',url:p.url,price:(p.precoCentavos/100).toFixed(2),priceCurrency:'BRL',

@@ -85,6 +85,7 @@ export default function CustoCursinhoEtecPage() {
         <h2 id="estudar-titulo" className="gb-section-title">Como começar de graça</h2>
         <p className="mt-3 max-w-2xl text-n5">Resolva uma prova anterior, confira o gabarito e anote os temas em que errou. Se você precisa de horários fixos, aulas ao vivo ou acompanhamento, considere esses serviços ao comparar os cursinhos.</p>
         <div className="gb-actions">
+          <Link href="/etec#planos-etec" className="gb-text-link">Ver planos Gabaru ETEC (1, 6 e 12 meses)</Link>
           <Link href="/provas/etec" className="gb-button">Consultar provas da ETEC</Link>
           <Link href="/nota-de-corte/etec" className="gb-text-link">Consultar notas de corte</Link>
         </div>

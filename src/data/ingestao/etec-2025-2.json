@@ -1,0 +1,2522 @@
+{
+  "banca": "etec",
+  "edicao": "2025-2",
+  "provaSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+  "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+  "esperadas": 50,
+  "aceitas": {
+    "etec-2025-2-q001": {
+      "id": "etec-2025-2-q001",
+      "numero": 1,
+      "enunciado": "A imagem apresentada no texto é uma representação Revista Superinteressante – Ed. 475 – maio de 2025. p.25.",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 1 a 5.\n\nDESCOMPASSO — A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.\n\nCÓRTEX PRÉ-FRONTAL: É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de \"noção\". Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.\n\nSISTEMA LÍMBICO: Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.\n\nINTERCONEXÃO: Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.\n\nRevista Superinteressante – Ed. 475 – maio de 2025. p.25.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de um neurônio em processo de mielinização."
+        },
+        {
+          "letra": "B",
+          "texto": "das diferentes fases do desenvolvimento infantil."
+        },
+        {
+          "letra": "C",
+          "texto": "de um comparativo do tamanho do cérebro humano em diferentes idades."
+        },
+        {
+          "letra": "D",
+          "texto": "de um cérebro humano, cortado, destacando regiões específicas."
+        },
+        {
+          "letra": "E",
+          "texto": "da estrutura interna de um nervo craniano."
+        }
+      ],
+      "correta": "D",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2025/2025-2/q-001-p02.png",
+          "width": 838,
+          "height": 684,
+          "pagina": 2,
+          "bbox": [
+            88.0,
+            124.0,
+            507.0,
+            466.0
+          ],
+          "alt": "Infográfico \"Descompasso\" da Revista Superinteressante mostrando um corte sagital do cérebro humano com destaque vermelho para o córtex pré-frontal, azul para o sistema límbico e gráfico comparativo de mielinização entre 5 e 30 anos.",
+          "caption": "Infográfico \"Descompasso\" (Revista Superinteressante, Ed. 475, maio de 2025) — caderno ETEC 2025/2, página 2."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          2
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q002": {
+      "id": "etec-2025-2-q002",
+      "numero": 2,
+      "enunciado": "De acordo com o texto, a impulsividade e a tendência a se arriscar, características do período da adolescência, ocorrem porque",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 1 a 5.\n\nDESCOMPASSO — A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.\n\nCÓRTEX PRÉ-FRONTAL: É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de \"noção\". Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.\n\nSISTEMA LÍMBICO: Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.\n\nINTERCONEXÃO: Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.\n\nRevista Superinteressante – Ed. 475 – maio de 2025. p.25.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o processo de amadurecimento cerebral acontece de maneira irregular."
+        },
+        {
+          "letra": "B",
+          "texto": "o córtex pré-frontal possui um processo de mielinização mais rápido que o do sistema límbico."
+        },
+        {
+          "letra": "C",
+          "texto": "o córtex pré-frontal cresce mais rápido que o sistema límbico."
+        },
+        {
+          "letra": "D",
+          "texto": "o sistema límbico inibe a mielinização do córtex pré-frontal."
+        },
+        {
+          "letra": "E",
+          "texto": "é neste período que a interconexão entre diferentes áreas do cérebro se intensifica."
+        }
+      ],
+      "correta": "A",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2025/2025-2/q-001-p02.png",
+          "width": 838,
+          "height": 684,
+          "pagina": 2,
+          "bbox": [
+            88.0,
+            124.0,
+            507.0,
+            466.0
+          ],
+          "alt": "Infográfico \"Descompasso\" da Revista Superinteressante mostrando um corte sagital do cérebro humano com destaque vermelho para o córtex pré-frontal, azul para o sistema límbico e gráfico comparativo de mielinização entre 5 e 30 anos.",
+          "caption": "Infográfico \"Descompasso\" (Revista Superinteressante, Ed. 475, maio de 2025) — caderno ETEC 2025/2, página 2."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          2
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q003": {
+      "id": "etec-2025-2-q003",
+      "numero": 3,
+      "enunciado": "O processo de mielinização mencionado no texto está diretamente relacionado com",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 1 a 5.\n\nDESCOMPASSO — A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.\n\nCÓRTEX PRÉ-FRONTAL: É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de \"noção\". Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.\n\nSISTEMA LÍMBICO: Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.\n\nINTERCONEXÃO: Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.\n\nRevista Superinteressante – Ed. 475 – maio de 2025. p.25.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o aumento da massa cinzenta no cérebro."
+        },
+        {
+          "letra": "B",
+          "texto": "a aceleração e aprimoramento da comunicação entre os neurônios."
+        },
+        {
+          "letra": "C",
+          "texto": "a diminuição da velocidade de transmissão dos impulsos nervosos."
+        },
+        {
+          "letra": "D",
+          "texto": "a redução da atividade metabólica cerebral."
+        },
+        {
+          "letra": "E",
+          "texto": "a divisão de tarefas que cada área cerebral realiza."
+        }
+      ],
+      "correta": "B",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2025/2025-2/q-001-p02.png",
+          "width": 838,
+          "height": 684,
+          "pagina": 2,
+          "bbox": [
+            88.0,
+            124.0,
+            507.0,
+            466.0
+          ],
+          "alt": "Infográfico \"Descompasso\" da Revista Superinteressante mostrando um corte sagital do cérebro humano com destaque vermelho para o córtex pré-frontal, azul para o sistema límbico e gráfico comparativo de mielinização entre 5 e 30 anos.",
+          "caption": "Infográfico \"Descompasso\" (Revista Superinteressante, Ed. 475, maio de 2025) — caderno ETEC 2025/2, página 2."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          2
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q004": {
+      "id": "etec-2025-2-q004",
+      "numero": 4,
+      "enunciado": "Sobre o córtex pré-frontal, o texto afirma que “ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos”. Sabendo disso, quando alguém afirma que adolescentes são tão capazes quanto adultos para todas as suas tomadas de decisão, esta afirmação",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 1 a 5.\n\nDESCOMPASSO — A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.\n\nCÓRTEX PRÉ-FRONTAL: É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de \"noção\". Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.\n\nSISTEMA LÍMBICO: Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.\n\nINTERCONEXÃO: Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.\n\nRevista Superinteressante – Ed. 475 – maio de 2025. p.25.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é totalmente corroborada pelo texto."
+        },
+        {
+          "letra": "B",
+          "texto": "ignora a informação sobre o desenvolvimento tardio do córtex pré-frontal."
+        },
+        {
+          "letra": "C",
+          "texto": "está focada principalmente no desenvolvimento do córtex pré-frontal."
+        },
+        {
+          "letra": "D",
+          "texto": "está destacando a importância da experiência de vida, que não é mencionada no texto."
+        },
+        {
+          "letra": "E",
+          "texto": "apresenta uma visão análoga à que o texto nos traz, diferenciando-se apenas no que diz respeito à maior interconexão entre as diferentes áreas cerebrais que ocorre no período da adolescência."
+        }
+      ],
+      "correta": "B",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2025/2025-2/q-001-p02.png",
+          "width": 838,
+          "height": 684,
+          "pagina": 2,
+          "bbox": [
+            88.0,
+            124.0,
+            507.0,
+            466.0
+          ],
+          "alt": "Infográfico \"Descompasso\" da Revista Superinteressante mostrando um corte sagital do cérebro humano com destaque vermelho para o córtex pré-frontal, azul para o sistema límbico e gráfico comparativo de mielinização entre 5 e 30 anos.",
+          "caption": "Infográfico \"Descompasso\" (Revista Superinteressante, Ed. 475, maio de 2025) — caderno ETEC 2025/2, página 2."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          3
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q005": {
+      "id": "etec-2025-2-q005",
+      "numero": 5,
+      "enunciado": "O texto combina linguagem verbal e não-verbal para nos passar informações. Esta combinação tem como principal objetivo",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 1 a 5.\n\nDESCOMPASSO — A adolescência é um período de intenso amadurecimento cerebral. Mas a mielinização, que turbina o processamento do órgão, não acontece de maneira uniforme – o que explica a impulsividade e a tendência a se arriscar.\n\nCÓRTEX PRÉ-FRONTAL: É o responsável pelo planejamento de longo prazo, tomada de decisões, raciocínio lógico e todo o resto que você chama de \"noção\". Ele só amadurece totalmente, completando o processo de mielinização, por volta dos 25 anos.\n\nSISTEMA LÍMBICO: Em linhas gerais, essa é a parte mais raiz do seu cérebro, que lida com impulsos básicos como fome, libido e medo. Na adolescência, os sentimentos ficam mais vívidos e caóticos – essa é a primeira área a amadurecer.\n\nINTERCONEXÃO: Muito mais importante do que o mero crescimento do cérebro na adolescência é a maior interconexão entre diferentes áreas do órgão, que se acentua nesse período da vida. Isso permite aprendizados complexos e a adaptação às regras sociais.\n\nRevista Superinteressante – Ed. 475 – maio de 2025. p.25.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "simplificar excessivamente a complexidade do desenvolvimento cerebral."
+        },
+        {
+          "letra": "B",
+          "texto": "enfatizar a beleza estética da anatomia cerebral."
+        },
+        {
+          "letra": "C",
+          "texto": "apresentar dados estatísticos sobre o crescimento do cérebro."
+        },
+        {
+          "letra": "D",
+          "texto": "confundir o leitor com o excesso de informações irrelevantes."
+        },
+        {
+          "letra": "E",
+          "texto": "tornar a explicação mais acessível e didática."
+        }
+      ],
+      "correta": "E",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2025/2025-2/q-001-p02.png",
+          "width": 838,
+          "height": 684,
+          "pagina": 2,
+          "bbox": [
+            88.0,
+            124.0,
+            507.0,
+            466.0
+          ],
+          "alt": "Infográfico \"Descompasso\" da Revista Superinteressante mostrando um corte sagital do cérebro humano com destaque vermelho para o córtex pré-frontal, azul para o sistema límbico e gráfico comparativo de mielinização entre 5 e 30 anos.",
+          "caption": "Infográfico \"Descompasso\" (Revista Superinteressante, Ed. 475, maio de 2025) — caderno ETEC 2025/2, página 2."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          3
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q006": {
+      "id": "etec-2025-2-q006",
+      "numero": 6,
+      "enunciado": "Vimos no texto que somente quem sabia ler e escrever tinha direito a votar durante o período da primeira república. Esta exigência excluía grande parte da população. De acordo com o texto e com os conhecimentos que você adquiriu ao longo de sua formação escolar, podemos afirmar que esta exclusão estava relacionada principalmente com a",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 6 a 10.\n\nSistema Eleitoral na Primeira República\n\nNo início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.\n\nNo entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.\n\nO resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "falta de interesse da população pela política."
+        },
+        {
+          "letra": "B",
+          "texto": "dificuldade de acesso aos locais de votação."
+        },
+        {
+          "letra": "C",
+          "texto": "proibição legal da participação das pessoas que viviam no meio rural."
+        },
+        {
+          "letra": "D",
+          "texto": "exclusão da parcela mais pobre da população das decisões políticas do país."
+        },
+        {
+          "letra": "E",
+          "texto": "influência da Igreja Católica nas eleições."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          3
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q007": {
+      "id": "etec-2025-2-q007",
+      "numero": 7,
+      "enunciado": "Apesar das muitas diferenças contextuais, o “voto de cabresto” mencionado no texto pode ser comparado, em termos de manipulação eleitoral, com a seguinte prática contemporânea:",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 6 a 10.\n\nSistema Eleitoral na Primeira República\n\nNo início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.\n\nNo entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.\n\nO resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o debate público de ideias entre os candidatos."
+        },
+        {
+          "letra": "B",
+          "texto": "a propaganda eleitoral gratuita nos meios de comunicação."
+        },
+        {
+          "letra": "C",
+          "texto": "a compra de votos ou a pressão de patrões sobre seus empregados eleitores."
+        },
+        {
+          "letra": "D",
+          "texto": "a fiscalização da votação realizada por partidos políticos."
+        },
+        {
+          "letra": "E",
+          "texto": "a divulgação de pesquisas de intenção de votos."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          3
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q008": {
+      "id": "etec-2025-2-q008",
+      "numero": 8,
+      "enunciado": "A menção à “Comissão Verificadora favorável ao presidente” e que “não raro, distorcia resultados” utiliza uma linguagem que denota",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 6 a 10.\n\nSistema Eleitoral na Primeira República\n\nNo início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.\n\nNo entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.\n\nO resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "imparcialidade e transparência no processo eleitoral."
+        },
+        {
+          "letra": "B",
+          "texto": "confiança nas instituições da República."
+        },
+        {
+          "letra": "C",
+          "texto": "uma crítica à manipulação dos resultados eleitorais."
+        },
+        {
+          "letra": "D",
+          "texto": "uma defesa da atuação do presidente na época."
+        },
+        {
+          "letra": "E",
+          "texto": "uma descrição neutra do funcionamento da comissão."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          4
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q009": {
+      "id": "etec-2025-2-q009",
+      "numero": 9,
+      "enunciado": "Considerando que o objetivo de um sistema eleitoral é garantir a representatividade da população, é correto afirmar que o modelo da Primeira República",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 6 a 10.\n\nSistema Eleitoral na Primeira República\n\nNo início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.\n\nNo entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.\n\nO resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atingiu esse objetivo, plenamente, pois a maioria dos cidadãos votava."
+        },
+        {
+          "letra": "B",
+          "texto": "atingiu esse objetivo, embora em parte, pois alguns grupos puderam participar."
+        },
+        {
+          "letra": "C",
+          "texto": "não atingiu esse objetivo, pois a elite da população, por ser menos numerosa, não se sentia representada."
+        },
+        {
+          "letra": "D",
+          "texto": "provavelmente atingiu esse objetivo, mas não há informações suficientes para avaliar."
+        },
+        {
+          "letra": "E",
+          "texto": "não atingiu esse objetivo, pois a participação era restrita e os resultados eram manipulados."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          4
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q010": {
+      "id": "etec-2025-2-q010",
+      "numero": 10,
+      "enunciado": "Observe a imagem: Considerando o contexto apresentado pelo texto, e relacionando-o com a charge acima, podemos afirmar que a charge",
+      "textoBase": {
+        "texto": "Leia o texto abaixo para responder às questões de 6 a 10.\n\nSistema Eleitoral na Primeira República\n\nNo início da primeira república foi instituído o voto aberto para maiores de 21 anos aos cidadãos que sabiam ler e escrever. No entanto, soldados e religiosos estavam excluídos do processo eleitoral. Já as mulheres viviam uma situação ambígua, pois a Constituição brasileira especificava que somente os homens podiam votar, mas não proibia explicitamente o voto feminino. Esta brecha foi aproveitada para que algumas mulheres solicitassem seu direito ao voto.\n\nNo entanto, a maioria da população era analfabeta e dos 12 milhões de habitantes, somente 10% conseguia participar do processo eleitoral. As eleições eram marcadas por fraudes e os coronéis indicavam em quem o eleitor pobre deveria votar, o chamado voto de cabresto.\n\nO resultado das eleições estava a cargo da Comissão Verificadora. Essa comissão era favorável ao presidente e, não raro, distorcia resultados aprovando nomes de deputados e senadores aliados.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ironiza um sistema de alianças baseado na troca de favores políticos que foi estabelecido no período da Primeira República e que ficou conhecido também como “política do café com leite”."
+        },
+        {
+          "letra": "B",
+          "texto": "representa a seriedade dos políticos paulistas e mineiros, os mais respeitados durante o período da Primeira República."
+        },
+        {
+          "letra": "C",
+          "texto": "faz referência à alternância entre o bem e o mal, associados às cores branca e preta das roupas dos personagens políticos."
+        },
+        {
+          "letra": "D",
+          "texto": "ilustra a alternância de poder entre políticos com ideologias de direita e de esquerda, que permanece até hoje na política brasileira."
+        },
+        {
+          "letra": "E",
+          "texto": "demonstra a busca pelo equilíbrio na representatividade política dos diversos grupos sociais que formavam a sociedade"
+        }
+      ],
+      "correta": "A",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2025/2025-2/q-010-p04.png",
+          "width": 683,
+          "height": 485,
+          "pagina": 4,
+          "bbox": [
+            127.0,
+            370.0,
+            468.5,
+            612.5
+          ],
+          "alt": "Charge política da Primeira República mostrando dois homens em uma gangorra equilibrada sobre os nomes SP e MG, simbolizando a alternância de poder entre São Paulo e Minas Gerais.",
+          "caption": "O equilíbrio de poder entre os estados de São Paulo e Minas Gerais na Primeira República — caderno ETEC 2025/2, página 4."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          4
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q011": {
+      "id": "etec-2025-2-q011",
+      "numero": 11,
+      "enunciado": "Um comerciante compra um produto por R$120,00 e o vende por R$150,00. Assinale a porcentagem de lucro (ganho) que este comerciante obtém nesta venda.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15%"
+        },
+        {
+          "letra": "B",
+          "texto": "22%"
+        },
+        {
+          "letra": "C",
+          "texto": "14%"
+        },
+        {
+          "letra": "D",
+          "texto": "25%"
+        },
+        {
+          "letra": "E",
+          "texto": "18%"
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          5
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q012": {
+      "id": "etec-2025-2-q012",
+      "numero": 12,
+      "enunciado": "A expressão algébrica –3x + 4y² – (6xy)/5 – 2x² possui, para x = 1 e y = 0, um valor numérico igual a",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "−5."
+        },
+        {
+          "letra": "B",
+          "texto": "4."
+        },
+        {
+          "letra": "C",
+          "texto": "−3."
+        },
+        {
+          "letra": "D",
+          "texto": "2."
+        },
+        {
+          "letra": "E",
+          "texto": "−1."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          5
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q013": {
+      "id": "etec-2025-2-q013",
+      "numero": 13,
+      "enunciado": "Num condomínio, foi criada uma cisterna para captar a água da chuva. Esta cisterna tem a forma de um prisma de base retangular (bloco retangular) com medidas 8 m de comprimento, 5 m de largura e 1 m de altura. A capacidade (volume) máxima de água que esta cisterna poderá armazenar é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30.000 litros."
+        },
+        {
+          "letra": "B",
+          "texto": "40.000 litros."
+        },
+        {
+          "letra": "C",
+          "texto": "300 litros."
+        },
+        {
+          "letra": "D",
+          "texto": "40 litros."
+        },
+        {
+          "letra": "E",
+          "texto": "400 litros."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          5
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q014": {
+      "id": "etec-2025-2-q014",
+      "numero": 14,
+      "enunciado": "Em uma escola, foram escolhidos alguns alunos para um recital de flauta. Abaixo, está a tabela com os nomes e respectivas idades: Desta forma, podemos afirmar que a média aritmética das idades destes alunos é",
+      "tabelas": [
+        {
+          "pagina": 5,
+          "linhas": [
+            [
+              "Nome",
+              "Idade (em anos)"
+            ],
+            [
+              "Paula",
+              "14"
+            ],
+            [
+              "Camila",
+              "12"
+            ],
+            [
+              "Pedro",
+              "16"
+            ],
+            [
+              "Sílvio",
+              "12"
+            ],
+            [
+              "Eduardo",
+              "14"
+            ],
+            [
+              "Maria",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "14 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "11 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "15 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "13 anos."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          5
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q015": {
+      "id": "etec-2025-2-q015",
+      "numero": 15,
+      "enunciado": "Em uma cesta há 18 frutas, sendo 3 maçãs, 9 peras e 6 laranjas. Se uma fruta for retirada aleatoriamente da cesta, a probabilidade da fruta retirada ser uma pera é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/2."
+        },
+        {
+          "letra": "B",
+          "texto": "4/5."
+        },
+        {
+          "letra": "C",
+          "texto": "1/4."
+        },
+        {
+          "letra": "D",
+          "texto": "2/3."
+        },
+        {
+          "letra": "E",
+          "texto": "1/6."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q016": {
+      "id": "etec-2025-2-q016",
+      "numero": 16,
+      "enunciado": "A soma dos ângulos internos, ângulo interno, ângulo externo e número de diagonais de um pentágono regular são, respectivamente:",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "540°, 102°, 72°, 7."
+        },
+        {
+          "letra": "B",
+          "texto": "580°, 108°, 72°, 5."
+        },
+        {
+          "letra": "C",
+          "texto": "540°, 108°, 72°, 5."
+        },
+        {
+          "letra": "D",
+          "texto": "540°, 102°, 72°, 5."
+        },
+        {
+          "letra": "E",
+          "texto": "580°, 102°, 72°, 7."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q017": {
+      "id": "etec-2025-2-q017",
+      "numero": 17,
+      "enunciado": "Camila trabalha numa cooperativa de artesanato onde se produzem caixas feitas de capim dourado e recebe, por dia de trabalho, R$ 25,00, e mais R$ 1,50 por cada caixa que ela produz. O valor V que Camila ganha num dia de trabalho, sendo c a quantidade de caixas que produz, é dado pela fórmula:",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "V = 25,00/c + 1,50"
+        },
+        {
+          "letra": "B",
+          "texto": "V = 25,00 ⋅ c /1,50"
+        },
+        {
+          "letra": "C",
+          "texto": "V = 25,00 ⋅ c + 1,50"
+        },
+        {
+          "letra": "D",
+          "texto": "V = 1,50 ⋅ 25,00 ⋅ c"
+        },
+        {
+          "letra": "E",
+          "texto": "V = 1,50 ⋅ c + 25,00"
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q018": {
+      "id": "etec-2025-2-q018",
+      "numero": 18,
+      "enunciado": "Eduardo trabalha com envelopamento e vai envelopar a tampa de um freezer que tem o formato de um quadrado de área 9 m² . Podemos afirmar que o lado da tampa deste freezer, em cm e em mm, é respectivamente:",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "300 cm e 3 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "30 cm e 3 mm."
+        },
+        {
+          "letra": "C",
+          "texto": "300 cm e 3000 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "300 cm e 30000 mm."
+        },
+        {
+          "letra": "E",
+          "texto": "30 cm e 3000 mm."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q019": {
+      "id": "etec-2025-2-q019",
+      "numero": 19,
+      "enunciado": "A alternativa que contém somente números que possuem raiz quadrada exata é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1, 4, 16, 18, 36."
+        },
+        {
+          "letra": "B",
+          "texto": "36, 49, 81, 100, 144."
+        },
+        {
+          "letra": "C",
+          "texto": "25, 36, 47, 64, 121."
+        },
+        {
+          "letra": "D",
+          "texto": "1, 25, 64, 81, 136."
+        },
+        {
+          "letra": "E",
+          "texto": "36, 49, 64, 82, 100."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q020": {
+      "id": "etec-2025-2-q020",
+      "numero": 20,
+      "enunciado": "A expressão que têm como resultado o número 4 é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(2 · 4)² ÷ 64"
+        },
+        {
+          "letra": "B",
+          "texto": "32 ÷ (2²)"
+        },
+        {
+          "letra": "C",
+          "texto": "(16 ÷ 4)² ÷ 16"
+        },
+        {
+          "letra": "D",
+          "texto": "(9 − 5)² ÷ 4¹"
+        },
+        {
+          "letra": "E",
+          "texto": "64 ÷ 2³"
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          7
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q021": {
+      "id": "etec-2025-2-q021",
+      "numero": 21,
+      "enunciado": "“A floresta amazônica é a maior floresta tropical do mundo. Ela abriga milhares de espécies de plantas e animais e tem papel fundamental na regulação do clima global. A destruição da floresta pode agravar o aquecimento do planeta.” (Adaptado de matéria da revista “Ciência Hoje das Crianças”.) De acordo com o texto, uma das consequências do desmatamento da Amazônia é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a intensificação do aquecimento global."
+        },
+        {
+          "letra": "B",
+          "texto": "o aumento da diversidade biológica."
+        },
+        {
+          "letra": "C",
+          "texto": "a diminuição da produção industrial."
+        },
+        {
+          "letra": "D",
+          "texto": "o crescimento das áreas urbanas."
+        },
+        {
+          "letra": "E",
+          "texto": "a melhora na qualidade do ar."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          7
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q022": {
+      "id": "etec-2025-2-q022",
+      "numero": 22,
+      "enunciado": "Os mapas são representações reduzidas da superfície terrestre. Eles servem para orientar, localizar e apresentar informações sobre o espaço geográfico, como o relevo, o clima ou a população. O principal objetivo de um mapa, segundo o texto, é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exibir imagens em escala real."
+        },
+        {
+          "letra": "B",
+          "texto": "representar fenômenos históricos."
+        },
+        {
+          "letra": "C",
+          "texto": "registrar apenas acidentes naturais."
+        },
+        {
+          "letra": "D",
+          "texto": "registrar eventos naturais em tempo real."
+        },
+        {
+          "letra": "E",
+          "texto": "mostrar a localização e informações do espaço geográfico."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          7
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q023": {
+      "id": "etec-2025-2-q023",
+      "numero": 23,
+      "enunciado": "“Com o aumento da urbanização no Brasil, muitas cidades cresceram rapidamente, mas sem planejamento. Isso causou problemas como a falta de moradia adequada, o aumento do trânsito e a poluição do ar e da água.” (Texto adaptado de reportagem do IBGE Teen.) Segundo o texto, um dos principais desafios das cidades brasileiras está relacionado à",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "construção de ferrovias."
+        },
+        {
+          "letra": "B",
+          "texto": "ausência de rios navegáveis."
+        },
+        {
+          "letra": "C",
+          "texto": "expansão das áreas agrícolas."
+        },
+        {
+          "letra": "D",
+          "texto": "urbanização acelerada e desordenada."
+        },
+        {
+          "letra": "E",
+          "texto": "escassez de população rural e à migração para as áreas urbanas."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          7
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q024": {
+      "id": "etec-2025-2-q024",
+      "numero": 24,
+      "enunciado": "“A desertificação é um processo de degradação do solo em regiões secas. Ela pode ser causada pela retirada da vegetação, queimadas e uso incorreto da terra. No Brasil, a Caatinga é um dos biomas mais ameaçados.” (Fonte: MMA – Ministério do Meio Ambiente.) De acordo com o texto, o processo de desertificação:",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "está limitado à Floresta Amazônica."
+        },
+        {
+          "letra": "B",
+          "texto": "acontece apenas em áreas urbanas."
+        },
+        {
+          "letra": "C",
+          "texto": "está diretamente relacionado à ação humana."
+        },
+        {
+          "letra": "D",
+          "texto": "é causado por fenômenos naturais inevitáveis."
+        },
+        {
+          "letra": "E",
+          "texto": "é irrelevante para o clima das regiões afetadas."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          7
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q025": {
+      "id": "etec-2025-2-q025",
+      "numero": 25,
+      "enunciado": "“A desigualdade no acesso à água no Brasil é evidente. Em muitas comunidades, o abastecimento é irregular ou até inexistente. A água é um direito de todos, mas seu uso consciente e sua distribuição justa são grandes desafios.” (Fonte: Relatório da ONU sobre água e desenvolvimento.) A partir do texto, é possível concluir que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a água no Brasil é abundante e bem distribuída."
+        },
+        {
+          "letra": "B",
+          "texto": "a desigualdade no acesso à água é um problema social."
+        },
+        {
+          "letra": "C",
+          "texto": "o uso da água está restrito ao setor agrícola."
+        },
+        {
+          "letra": "D",
+          "texto": "o consumo de água não precisa de controle."
+        },
+        {
+          "letra": "E",
+          "texto": "a água é usada apenas para fins industriais."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          8
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q026": {
+      "id": "etec-2025-2-q026",
+      "numero": 26,
+      "enunciado": "“A agricultura familiar é responsável por grande parte dos alimentos que chegam à mesa dos brasileiros. Ela preserva práticas tradicionais, gera empregos e está presente principalmente nas pequenas propriedades rurais.” (Fonte: MDA – Ministério do Desenvolvimento Agrário.) Segundo o texto, uma característica da agricultura familiar é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a presença exclusiva em áreas urbanas."
+        },
+        {
+          "letra": "B",
+          "texto": "a produção em larga escala para exportação."
+        },
+        {
+          "letra": "C",
+          "texto": "o uso intensivo de agrotóxicos e mecanização."
+        },
+        {
+          "letra": "D",
+          "texto": "a preservação de práticas tradicionais e geração de emprego."
+        },
+        {
+          "letra": "E",
+          "texto": "a ausência de importância econômica para a economia brasileira."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          8
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q027": {
+      "id": "etec-2025-2-q027",
+      "numero": 27,
+      "enunciado": "“O transporte público de qualidade é essencial para garantir o direito de ir e vir. Nas cidades onde ele é eficiente, há menos carros nas ruas, menos poluição e mais mobilidade para todos.” (Fonte: Observatório das Metrópoles.) Segundo o texto, o transporte público eficiente contribui para",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar o uso de automóveis particulares."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir problemas de trânsito e poluição."
+        },
+        {
+          "letra": "C",
+          "texto": "intensificar a poluição atmosférica."
+        },
+        {
+          "letra": "D",
+          "texto": "diminuir a mobilidade urbana."
+        },
+        {
+          "letra": "E",
+          "texto": "prejudicar o comércio local."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          8
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q028": {
+      "id": "etec-2025-2-q028",
+      "numero": 28,
+      "enunciado": "“A globalização intensificou as trocas entre países, mas também aumentou a concentração da produção industrial em regiões mais desenvolvidas. Isso gerou dependência econômica e desigualdade entre os países periféricos e centrais.” (Fonte: Geografia Crítica – Editora Scipione.) O texto permite concluir que a globalização",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "eliminará as fronteiras entre os países."
+        },
+        {
+          "letra": "B",
+          "texto": "garantiu a igualdade econômica global."
+        },
+        {
+          "letra": "C",
+          "texto": "tornou todos os países autossuficientes."
+        },
+        {
+          "letra": "D",
+          "texto": "diminuiu a concentração da produção industrial."
+        },
+        {
+          "letra": "E",
+          "texto": "aumentou a desigualdade entre países centrais e periféricos."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          8
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q029": {
+      "id": "etec-2025-2-q029",
+      "numero": 29,
+      "enunciado": "Em um bairro da zona leste de uma grande cidade, moradores se uniram para transformar um terreno abandonado em um espaço coletivo com horta comunitária, reciclagem e oficinas. A ideia é melhorar a qualidade de vida e fortalecer a cidadania. Diante disso, a ação dos moradores é exemplo de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "prática de cidadania ativa e sustentável."
+        },
+        {
+          "letra": "B",
+          "texto": "ocupação ilegal de território."
+        },
+        {
+          "letra": "C",
+          "texto": "crescimento urbano desordenado."
+        },
+        {
+          "letra": "D",
+          "texto": "desvalorização dos espaços públicos."
+        },
+        {
+          "letra": "E",
+          "texto": "negligência e até um certo “preconceito” ambiental."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          8
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q030": {
+      "id": "etec-2025-2-q030",
+      "numero": 30,
+      "enunciado": "“A maior parte da população brasileira vive em áreas urbanas, mas isso não significa que todas tenham acesso igual aos serviços básicos. A desigualdade social ainda marca o espaço urbano com áreas mais favorecidas e outras mais vulneráveis.” (Fonte: Atlas da Vulnerabilidade Social no Brasil.) De acordo com o texto, o espaço urbano no Brasil é",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "livre de desigualdades sociais."
+        },
+        {
+          "letra": "B",
+          "texto": "totalmente homogêneo e bem distribuído."
+        },
+        {
+          "letra": "C",
+          "texto": "marcado por contrastes sociais e desiguais acessos."
+        },
+        {
+          "letra": "D",
+          "texto": "composto apenas por moradias de alto padrão."
+        },
+        {
+          "letra": "E",
+          "texto": "uniformemente urbanizado, mas com elementos suburbanos em poucas cidades."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          8
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q031": {
+      "id": "etec-2025-2-q031",
+      "numero": 31,
+      "enunciado": "Leia o trecho de um anúncio publicitário de 1927: O anúncio acima revela aspectos da sociedade da Primeira República. Assinale a alternativa que melhor interpreta esse contexto.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O consumo era incentivado por meio de discursos voltados à igualdade racial."
+        },
+        {
+          "letra": "B",
+          "texto": "A publicidade valorizava a elite e o padrão europeu como ideal de beleza e status."
+        },
+        {
+          "letra": "C",
+          "texto": "A industrialização impediu a existência de propagandas com estereótipos sociais."
+        },
+        {
+          "letra": "D",
+          "texto": "O público-alvo dos anúncios era o operariado fabril."
+        },
+        {
+          "letra": "E",
+          "texto": "As propagandas daquela época incentivavam o consumo consciente e ecológico."
+        }
+      ],
+      "correta": "B",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2025/2025-2/q-031-p09.png",
+          "width": 833,
+          "height": 615,
+          "pagina": 9,
+          "bbox": [
+            90.0,
+            108.0,
+            506.5,
+            415.5
+          ],
+          "alt": "Reprodução de anúncio publicitário de 1927 do Sabonete Santelmo, Água de Colônia das Damas e Pó de Arroz Meiguice, exibindo um homem e uma mulher em trajes sociais elegantes e texto voltado à elite carioca e paulista.",
+          "caption": "Anúncio publicitário de 1927 (Sabonete Santelmo) — caderno ETEC 2025/2, página 9."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          9
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q032": {
+      "id": "etec-2025-2-q032",
+      "numero": 32,
+      "enunciado": "Leia o trecho da Constituição Federal de 1988: “Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos desta Constituição. ” (Art. 1º, parágrafo único) Essa afirmação está relacionada ao processo histórico de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estabelecimento de um governo parlamentarista no Brasil no final do século XX."
+        },
+        {
+          "letra": "B",
+          "texto": "fortalecimento da cidadania durante as ditaduras militares latino-americanas."
+        },
+        {
+          "letra": "C",
+          "texto": "ampliação da democracia no Brasil após o Regime Militar, garantindo o direito ao voto e à participação popular."
+        },
+        {
+          "letra": "D",
+          "texto": "imposição do poder monárquico nas colônias portuguesas e espanholas da América."
+        },
+        {
+          "letra": "E",
+          "texto": "centralização do poder no Brasil Império, impedindo qualquer tipo de participação cidadã."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          9
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q033": {
+      "id": "etec-2025-2-q033",
+      "numero": 33,
+      "enunciado": "Durante o século XVIII, a descoberta de ouro em Minas Gerais impulsionou o crescimento das vilas, o surgimento de novas rotas internas e a mudança do eixo econômico da colônia. Ao mesmo tempo, a exploração intensa dos recursos naturais gerou impactos ambientais e conflitos sociais, especialmente com os povos indígenas e escravizados. Sobre o período colonial brasileiro, marque a alternativa correta.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O ciclo do ouro concentrou-se no litoral nordestino e fortaleceu as rotas marítimas do açúcar."
+        },
+        {
+          "letra": "B",
+          "texto": "A urbanização das vilas mineradoras ocorreu com planejamento higienista e preservação ambiental."
+        },
+        {
+          "letra": "C",
+          "texto": "A exploração do ouro provocou novas dinâmicas populacionais e ampliou as fronteiras do território colonial."
+        },
+        {
+          "letra": "D",
+          "texto": "As atividades mineradoras foram exclusivamente realizadas por colonos livres, sem utilização de mão de obra escravizada."
+        },
+        {
+          "letra": "E",
+          "texto": "A mineração reduziu os conflitos territoriais e garantiu estabilidade às populações indígenas da região."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          9
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q034": {
+      "id": "etec-2025-2-q034",
+      "numero": 34,
+      "enunciado": "Leia o trecho da canção “Cálice”, de Chico Buarque e Gilberto Gil (1973): “Pai, afasta de mim esse cálice de vinho tinto de sangue” A metáfora presente na música dialoga com",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a repressão política vivida durante a Ditadura Militar, representando o desejo de calar as vozes dissidentes."
+        },
+        {
+          "letra": "B",
+          "texto": "o simbolismo religioso na luta pela redemocratização da Idade Média."
+        },
+        {
+          "letra": "C",
+          "texto": "a crítica ao consumo de bebidas alcoólicas nas periferias urbanas."
+        },
+        {
+          "letra": "D",
+          "texto": "o confronto direto contra a participação das igrejas nas eleições."
+        },
+        {
+          "letra": "E",
+          "texto": "a idealização dos militares enquanto salvadores da nação."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          10
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q035": {
+      "id": "etec-2025-2-q035",
+      "numero": 35,
+      "enunciado": "Observe os dados de escravizados trazidos para o Brasil no século XVIII (Fonte: MORAES, Cristina de Cássia Pereira. O Tráfico de Escravos para o Brasil no Século XVIII. Revista Brasileira do Caribe, vol. VIII, n. 15, jul./dez. 2007, p. 197–243). Com base na tabela e no contexto da época, é correto afirmar que",
+      "tabelas": [
+        {
+          "pagina": 10,
+          "linhas": [
+            [
+              "Período",
+              "Número Estimado de Escravizados"
+            ],
+            [
+              "1701–1720",
+              "150.000"
+            ],
+            [
+              "1721–1740",
+              "180.000"
+            ],
+            [
+              "1741–1760",
+              "210.000"
+            ],
+            [
+              "1761–1780",
+              "240.000"
+            ],
+            [
+              "1781–1800",
+              "270.000"
+            ]
+          ]
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "houve uma redução no número de escravizados ao longo do século XVIII."
+        },
+        {
+          "letra": "B",
+          "texto": "o tráfico aumentou devido à maior demanda de mão de obra nas plantações e mineração."
+        },
+        {
+          "letra": "C",
+          "texto": "a escravidão foi substituída por trabalho assalariado ainda no século XVIII."
+        },
+        {
+          "letra": "D",
+          "texto": "a Lei Áurea foi o principal motivo para o aumento registrado nos dados."
+        },
+        {
+          "letra": "E",
+          "texto": "o tráfico foi proibido durante o século XVIII, mas não impediu o aumento da escravização."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          10
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q036": {
+      "id": "etec-2025-2-q036",
+      "numero": 36,
+      "enunciado": "Durante o século XIX, epidemias como a varíola e a cólera afetaram profundamente as populações urbanas no Brasil, principalmente nas áreas mais pobres. Naquele período, os cortiços e a falta de saneamento básico eram comuns. Com base nesse contexto, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o acesso universal à saúde foi aprovado enquanto política pública ainda no início do século XX."
+        },
+        {
+          "letra": "B",
+          "texto": "as desigualdades sociais influenciavam diretamente na vulnerabilidade às doenças."
+        },
+        {
+          "letra": "C",
+          "texto": "a elite urbana liderava os movimentos por melhorias sanitárias nas periferias."
+        },
+        {
+          "letra": "D",
+          "texto": "os indígenas foram os únicos atingidos pelas epidemias nas cidades."
+        },
+        {
+          "letra": "E",
+          "texto": "a medicina era totalmente eficaz no combate a essas doenças, mas ainda não acessível aos mais pobres."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          10
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q037": {
+      "id": "etec-2025-2-q037",
+      "numero": 37,
+      "enunciado": "Leia o trecho da Declaração Universal dos Direitos Humanos (1948, Art. 23): “Toda a pessoa tem direito ao trabalho, à livre escolha do trabalho, a condições equitativas e satisfatórias de trabalho e à proteção contra o desemprego.” Sobre a história do trabalho no Brasil, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desde o período colonial, os trabalhadores tinham garantia de salário, mas sem direitos trabalhistas."
+        },
+        {
+          "letra": "B",
+          "texto": "a abolição da escravidão veio acompanhada de políticas públicas de longo prazo para inserção dos ex-escravizados no mercado formal."
+        },
+        {
+          "letra": "C",
+          "texto": "a Revolução Industrial impediu que direitos trabalhistas fossem aplicados na América Latina."
+        },
+        {
+          "letra": "D",
+          "texto": "o Brasil passou diretamente do trabalho escravo ao trabalho automatizado e informal."
+        },
+        {
+          "letra": "E",
+          "texto": "a legislação trabalhista brasileira começou a se organizar durante a Era Vargas com a CLT."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          10
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q038": {
+      "id": "etec-2025-2-q038",
+      "numero": 38,
+      "enunciado": "Leia o trecho: “No começo pensei que estivesse lutando para salvar seringueiras, depois pensei que estava lutando para salvar a Floresta Amazônica. Agora, percebo que estou lutando pela humanidade. ” Fonte:https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/ quem-foi-chico-mendes A frase de Chico Mendes remete à seguinte ideia:",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O crescimento econômico sustentável só se realiza por meio da urbanização agressiva."
+        },
+        {
+          "letra": "B",
+          "texto": "O extrativismo ilegal foi legalizado para beneficiar comunidades tradicionais."
+        },
+        {
+          "letra": "C",
+          "texto": "Os defensores da floresta atuam em favor da preservação ambiental e dos modos de vida locais."
+        },
+        {
+          "letra": "D",
+          "texto": "Os movimentos sociais não têm papel histórico relevante na proteção da Amazônia."
+        },
+        {
+          "letra": "E",
+          "texto": "A luta por terra no Brasil sempre esteve desvinculada da pauta ambiental."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          10
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q039": {
+      "id": "etec-2025-2-q039",
+      "numero": 39,
+      "enunciado": "Leia o texto: As pinturas corporais indígenas não são meramente decorativas. Elas expressam pertencimento étnico, função social, ritos de passagem e visões de mundo que dialogam com o coletivo. Sobre esse tema, assinale o item correto.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As pinturas indígenas têm importante função estética, mas não carregam significado simbólico."
+        },
+        {
+          "letra": "B",
+          "texto": "As marcas corporais foram abandonadas após o contato com a sociedade não indígena."
+        },
+        {
+          "letra": "C",
+          "texto": "A pintura corporal só existe nas etnias do Sul do Brasil."
+        },
+        {
+          "letra": "D",
+          "texto": "A arte corporal indígena revela saberes ancestrais e valores sociais fundamentais."
+        },
+        {
+          "letra": "E",
+          "texto": "A prática foi imposta aos indígenas pelas religiões monoteístas."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q040": {
+      "id": "etec-2025-2-q040",
+      "numero": 40,
+      "enunciado": "A história dos africanos e afrodescendentes no Brasil é marcada por resistência, cultura e ancestralidade. Os quilombos, como o de Palmares, não foram apenas refúgios, mas também espaços de construção de novas sociabilidades. Sobre esse assunto, identifique a alternativa correta.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os quilombos eram espaços importantes no período colonial, mas isolados, sem organização política ou social."
+        },
+        {
+          "letra": "B",
+          "texto": "A resistência negra é recente e pouco influente na cultura brasileira."
+        },
+        {
+          "letra": "C",
+          "texto": "A existência dos quilombos representa formas de luta e autonomia frente à escravidão."
+        },
+        {
+          "letra": "D",
+          "texto": "As comunidades quilombolas são espaços de identidade e memória, apesar de ainda não reconhecidas legalmente no Brasil."
+        },
+        {
+          "letra": "E",
+          "texto": "Os quilombos são espaços importantes para ex-escravizados, mas foram extintos por serem contrários à Igreja e à Coroa"
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q041": {
+      "id": "etec-2025-2-q041",
+      "numero": 41,
+      "enunciado": "Durante uma atividade interdisciplinar, estudantes observaram os diferentes estágios do ciclo da água. Eles notaram que a água evapora dos rios, lagos e oceanos, condensa na atmosfera e retorna à superfície em forma de chuva. A importância desse processo natural está diretamente relacionada à(ao)",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "redução da velocidade dos ventos."
+        },
+        {
+          "letra": "B",
+          "texto": "interrupção da formação de rios."
+        },
+        {
+          "letra": "C",
+          "texto": "remoção total de impurezas da água."
+        },
+        {
+          "letra": "D",
+          "texto": "renovação constante dos recursos hídricos."
+        },
+        {
+          "letra": "E",
+          "texto": "impedimento do crescimento vegetal."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q042": {
+      "id": "etec-2025-2-q042",
+      "numero": 42,
+      "enunciado": "Em uma exposição científica escolar, alunos demonstraram como a luz solar pode ser transformada em energia elétrica por meio de placas fotovoltaicas. Essa forma de obtenção de energia é classificada como sustentável porque",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "depende da queima de combustíveis fósseis."
+        },
+        {
+          "letra": "B",
+          "texto": "libera gases tóxicos no meio ambiente."
+        },
+        {
+          "letra": "C",
+          "texto": "exige grande consumo de água potável."
+        },
+        {
+          "letra": "D",
+          "texto": "é renovável e não poluente."
+        },
+        {
+          "letra": "E",
+          "texto": "demanda desmatamento em larga escala."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q043": {
+      "id": "etec-2025-2-q043",
+      "numero": 43,
+      "enunciado": "Ao investigar os sons produzidos por diferentes instrumentos musicais, um grupo de estudantes percebeu que variavam em altura e intensidade. Essas diferenças são explicadas por:",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Massa dos objetos."
+        },
+        {
+          "letra": "B",
+          "texto": "Pressão atmosférica."
+        },
+        {
+          "letra": "C",
+          "texto": "Frequência e amplitude das ondas sonoras."
+        },
+        {
+          "letra": "D",
+          "texto": "Natureza do material sonoro."
+        },
+        {
+          "letra": "E",
+          "texto": "Presença de luz no ambiente."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q044": {
+      "id": "etec-2025-2-q044",
+      "numero": 44,
+      "enunciado": "Durante uma aula de Ciências, foi debatido o impacto dos hábitos alimentares sobre a saúde da população. Discutiu-se a relevância das fibras alimentares e a redução de gorduras saturadas. Tais medidas ajudam na prevenção de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "doenças virais tropicais."
+        },
+        {
+          "letra": "B",
+          "texto": "distúrbios metabólicos como obesidade e diabetes tipo 2."
+        },
+        {
+          "letra": "C",
+          "texto": "doenças respiratórias crônicas."
+        },
+        {
+          "letra": "D",
+          "texto": "degeneração muscular precoce."
+        },
+        {
+          "letra": "E",
+          "texto": "comprometimento da fertilidade."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q045": {
+      "id": "etec-2025-2-q045",
+      "numero": 45,
+      "enunciado": "Dados de instituições científicas apontam que as temperaturas globais vêm aumentando ao longo das décadas. Esse fenômeno está principalmente relacionado à",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "formação da camada de ozônio."
+        },
+        {
+          "letra": "B",
+          "texto": "diminuição da atividade solar."
+        },
+        {
+          "letra": "C",
+          "texto": "emissão de gases de efeito estufa oriundos de atividades humanas."
+        },
+        {
+          "letra": "D",
+          "texto": "aceleração do movimento de rotação terrestre."
+        },
+        {
+          "letra": "E",
+          "texto": "diminuição da fotossíntese em plantas aquáticas."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q046": {
+      "id": "etec-2025-2-q046",
+      "numero": 46,
+      "enunciado": "Durante um experimento, um estudante aqueceu um líquido dentro de um recipiente fechado. Ele percebeu que o vapor acumulado exerceu pressão nas paredes do recipiente. Essa observação indica",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "perda de massa do líquido."
+        },
+        {
+          "letra": "B",
+          "texto": "agitação molecular aumentada com o calor."
+        },
+        {
+          "letra": "C",
+          "texto": "absorção de luz pelas moléculas."
+        },
+        {
+          "letra": "D",
+          "texto": "dissolução do recipiente."
+        },
+        {
+          "letra": "E",
+          "texto": "reação química com a água."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          11
+        ],
+        "colunas": 2,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q047": {
+      "id": "etec-2025-2-q047",
+      "numero": 47,
+      "enunciado": "Em atividades de observação com material orgânico, estudantes identificaram fungos e escurecimento das folhas após vários dias em ambiente úmido. Essa mudança indica",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ação de decompositores na reciclagem da matéria orgânica."
+        },
+        {
+          "letra": "B",
+          "texto": "germinação de sementes."
+        },
+        {
+          "letra": "C",
+          "texto": "perda de nutrientes do solo."
+        },
+        {
+          "letra": "D",
+          "texto": "absorção de luz pelas folhas."
+        },
+        {
+          "letra": "E",
+          "texto": "congelamento dos compostos."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          12
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q048": {
+      "id": "etec-2025-2-q048",
+      "numero": 48,
+      "enunciado": "Moradores de uma comunidade desenvolveram estratégias para garantir o acesso à água potável, como a captação da água da chuva e a construção de filtros naturais. Essa atitude representa",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumento da umidade local."
+        },
+        {
+          "letra": "B",
+          "texto": "substituição da água por energia solar."
+        },
+        {
+          "letra": "C",
+          "texto": "ausência de recursos naturais."
+        },
+        {
+          "letra": "D",
+          "texto": "soluções sustentáveis elaboradas pela própria população."
+        },
+        {
+          "letra": "E",
+          "texto": "dependência de produtos industrializados."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          12
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q049": {
+      "id": "etec-2025-2-q049",
+      "numero": 49,
+      "enunciado": "Esse dado sugere a(o)",
+      "textoBase": {
+        "texto": "Estudos demonstram que alimentos ricos em fibras modulam a absorção da glicose no organismo. Um gráfico com diferentes tipos de alimentos indicava que aqueles com maior teor de fibras apresentavam menor pico glicêmico.",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "eliminação do açúcar pelo suor."
+        },
+        {
+          "letra": "B",
+          "texto": "conversão de fibras em glicose."
+        },
+        {
+          "letra": "C",
+          "texto": "acúmulo de glicose nos tecidos com fibras."
+        },
+        {
+          "letra": "D",
+          "texto": "inibição total da absorção intestinal."
+        },
+        {
+          "letra": "E",
+          "texto": "absorção lenta da glicose e melhor controle glicêmico."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          12
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2025-2-q050": {
+      "id": "etec-2025-2-q050",
+      "numero": 50,
+      "enunciado": "Durante uma saída de campo, estudantes compararam duas regiões distintas: uma urbana e outra rural. Observaram maior diversidade de espécies na zona rural. Isso pode ser explicado por:",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maior presença de redes elétricas no campo."
+        },
+        {
+          "letra": "B",
+          "texto": "elevado índice de poluição rural."
+        },
+        {
+          "letra": "C",
+          "texto": "presença de reflorestamento urbano."
+        },
+        {
+          "letra": "D",
+          "texto": "menor interferência humana nos habitats naturais."
+        },
+        {
+          "letra": "E",
+          "texto": "troca de fauna nativa por animais domésticos."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+        "gabaritoSha256": "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+        "fonte": "https://www.cps.sp.gov.br/etec/vestibulinho/",
+        "provaUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-prova.pdf",
+        "gabaritoUrl": "https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2025/07/vestibulinho-2025-2sem-gabarito.pdf",
+        "paginas": [
+          12
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    }
+  }
+}

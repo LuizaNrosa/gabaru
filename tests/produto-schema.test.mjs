@@ -43,3 +43,7 @@ test('Product não usa propriedades fora do schema.org (inLanguage gerava aviso 
  assert.equal(produtoDigitalSchema(base).inLanguage,undefined);
  assert.equal(produtoDigitalSchema(base).offers.seller['@type'],'Organization');
 });
+test('sku é incluído quando fornecido e omitido quando ausente',()=>{
+ assert.equal(produtoDigitalSchema(base).sku,undefined);
+ assert.equal(produtoDigitalSchema({...base,sku:'apostila-matematica-etec'}).sku,'apostila-matematica-etec');
+});

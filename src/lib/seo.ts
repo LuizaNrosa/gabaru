@@ -105,11 +105,14 @@ export const jsonLd = {
       name: "Gabaru",
       url: SITE_URL,
       logo: `${SITE_URL}/marca/gabaru-logo-512.png`,
+      email: "meugabaru@gmail.com",
+      sameAs: ["https://github.com/LuizaNrosa/gabaru"],
       description: DESCRICAO_PADRAO,
       founder: {
         "@type": "Person",
         name: "Luiza Nascimento Rosa",
-        url: "https://github.com/LuizaNrosa",
+        url: `${SITE_URL}/sobre#criadores`,
+        sameAs: ["https://github.com/LuizaNrosa"],
       },
     };
   },

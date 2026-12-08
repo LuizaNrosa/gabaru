@@ -1,10 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { ETEC_ACCESS_PLANS, ETEC_DISCOUNTS, formatBRL } from '../src/lib/billing/etec-pricing.ts';
+import { ETEC_ACCESS_PLANS, ETEC_DISCOUNTS, ETEC_PLAN_INCLUDES, formatBRL } from '../src/lib/billing/etec-pricing.ts';
 
 test('ETEC: planos de 1, 6 e 12 meses com 10% no Pix e 5% no cartão', () => {
   assert.deepEqual(ETEC_DISCOUNTS, { pixPercent: 10, cardPercent: 5 });
+  assert.deepEqual([...ETEC_PLAN_INCLUDES], [
+    'Apostila das 10 provas resolvidas',
+    'Apostila teórica',
+    '50 vídeos',
+  ]);
   assert.deepEqual(
     ETEC_ACCESS_PLANS.map((p) => ({
       id: p.id,

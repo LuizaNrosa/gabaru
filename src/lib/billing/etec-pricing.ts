@@ -6,6 +6,12 @@ export const ETEC_DISCOUNTS = {
   cardPercent: 5,
 } as const;
 
+export const ETEC_PLAN_INCLUDES = [
+  'Apostila das 10 provas resolvidas',
+  'Apostila teórica',
+  '50 vídeos',
+] as const;
+
 export type EtecAccessPlan = {
   id: '1m' | '6m' | '12m';
   label: string;

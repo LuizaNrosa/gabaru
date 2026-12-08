@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { PreparacaoLink } from "@/components/preparacao-link";
-import { ETEC_ACCESS_PLANS, ETEC_DISCOUNTS, formatBRL } from "@/lib/billing/etec-pricing";
+import { ETEC_ACCESS_PLANS, ETEC_DISCOUNTS, ETEC_PLAN_INCLUDES, formatBRL } from "@/lib/billing/etec-pricing";
 import { CONTAINER, PageHero } from "@/components/ui";
 import { metaPagina } from "@/lib/seo";
 import { schemaGraph } from "@/lib/seo/schema-graph";
@@ -58,6 +58,11 @@ export default function EtecPage() {
             Direito de acesso pelo período escolhido, com {ETEC_DISCOUNTS.pixPercent}% de desconto no Pix ou{" "}
             {ETEC_DISCOUNTS.cardPercent}% de desconto no cartão de crédito.
           </p>
+          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-medium" aria-label="Conteúdo incluído">
+            {ETEC_PLAN_INCLUDES.map((item) => (
+              <li key={item}>· {item}</li>
+            ))}
+          </ul>
           <div className="mt-4 grid gap-4 sm:grid-cols-3">
             {ETEC_ACCESS_PLANS.map((plan) => (
               <article key={plan.id} className="rounded-md border border-n2 bg-white p-4">

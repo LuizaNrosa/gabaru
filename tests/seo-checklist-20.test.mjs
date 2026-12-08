@@ -29,3 +29,17 @@ test('SEO checklist 20 itens: sem noindex global esquecido e redirects diretos 3
   assert.match(envSrc, /NEXT_PUBLIC_INDEXAR:z\.enum\(\['0','1'\]\)\.default\('1'\)/);
   assert.match(nextCfg, /statusCode:\s*301/);
 });
+
+test('Netlify deploy: netlify.toml configurado e bots raspadores bloqueados no robots.txt', () => {
+  const toml = readFileSync('netlify.toml', 'utf8');
+  const sitemapCfg = readFileSync('next-sitemap.config.js', 'utf8');
+  assert.match(toml, /command\s*=\s*"npm run build"/);
+  assert.match(toml, /publish\s*=\s*"\.next"/);
+  assert.match(sitemapCfg, /Googlebot/);
+  assert.match(sitemapCfg, /OAI-SearchBot/);
+  assert.match(sitemapCfg, /PerplexityBot/);
+  assert.match(sitemapCfg, /GPTBot/);
+  assert.match(sitemapCfg, /Bytespider/);
+  assert.match(sitemapCfg, /CCBot/);
+  assert.match(sitemapCfg, /disallow:'\/'/);
+});

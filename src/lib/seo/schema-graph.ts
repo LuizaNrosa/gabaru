@@ -1,8 +1,8 @@
 import type { Graph, Person, EducationalOrganization, Quiz, Question, BreadcrumbList, LearningResource, FAQPage, VideoObject } from 'schema-dts';
 import type { Questao } from '@/lib/catalogo/types';
 export const ORIGIN='https://gabaru.com.br';
-export const author:Person={'@type':'Person','@id':`${ORIGIN}/#author`,name:'Luiza Nascimento Rosa',jobTitle:'Curadoria pedagógica'};
-export const organization:EducationalOrganization={'@type':'EducationalOrganization','@id':`${ORIGIN}/#organization`,name:'Gabaru',url:ORIGIN,areaServed:'BR',member:{'@id':`${ORIGIN}/#author`},founder:{'@type':'Person',name:'Luiza Nascimento Rosa'}};
+export const author:Person={'@type':'Person','@id':`${ORIGIN}/#author`,name:'Luiza Nascimento Rosa',jobTitle:'Curadoria pedagógica',description:'Formada em Matemática, professora e responsável pela curadoria pedagógica do Gabaru.',url:`${ORIGIN}/sobre#criadores`,sameAs:['https://github.com/LuizaNrosa']};
+export const organization:EducationalOrganization={'@type':'EducationalOrganization','@id':`${ORIGIN}/#organization`,name:'Gabaru',url:ORIGIN,logo:`${ORIGIN}/marca/gabaru-logo-512.png`,email:'meugabaru@gmail.com',sameAs:['https://github.com/LuizaNrosa/gabaru'],areaServed:'BR',member:{'@id':`${ORIGIN}/#author`},founder:{'@id':`${ORIGIN}/#author`}};
  export function questionSchema(q:Questao):Question {
  const answer=q.nivelQualidade==='nivel-0-quarentena'?undefined:q.alternativas.find(a=>a.letra===q.correta);
  const directAnswer=answer?`Na Questão ${q.numero} do ${q.banca.toUpperCase()} ${q.ano}, a alternativa correta é (${answer.letra}) ${answer.texto}.`:undefined;

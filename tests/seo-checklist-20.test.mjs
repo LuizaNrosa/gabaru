@@ -41,5 +41,5 @@ test('Netlify deploy: netlify.toml configurado e bots raspadores bloqueados no r
   assert.match(sitemapCfg, /GPTBot/);
   assert.match(sitemapCfg, /Bytespider/);
   assert.match(sitemapCfg, /CCBot/);
-  assert.match(sitemapCfg, /disallow:'\/'/);
+  assert.match(sitemapCfg, /disallow:\s*\['\/'/);
 });

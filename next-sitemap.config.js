@@ -16,7 +16,7 @@ module.exports={
  // The business catalog is the sole allowlist, including dynamically rendered routes.
  transform:async()=>null,
  additionalPaths:async()=>isIndex?[]:manifest.families[kind].map(({loc,changefreq,priority})=>({loc,lastmod:editorialDates[loc],changefreq,priority})),
- robotsTxtOptions:{includeNonIndexSitemaps:false,additionalSitemaps:isIndex?children:[],policies:[...allowedBots.map(userAgent=>({userAgent,allow:'/',disallow})),...scraperBots.map(userAgent=>({userAgent,disallow:'/'}))],
+ robotsTxtOptions:{includeNonIndexSitemaps:false,additionalSitemaps:isIndex?children:[],policies:[...allowedBots.map(userAgent=>({userAgent,allow:'/',disallow})),...scraperBots.map(userAgent=>({userAgent,disallow:['/',...disallow]}))],
  // next-sitemap uses additionalSitemaps for the index too. Advertise only that index in robots.
  transformRobotsTxt:async(_config,robots)=>robots.split('\n').filter(line=>!/^(?:sitemap|host):/i.test(line)).join('\n').trim()+'\n\nSitemap: https://gabaru.com.br/sitemap.xml\n'}
 };

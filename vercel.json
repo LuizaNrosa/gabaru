@@ -55,6 +55,15 @@
           "value": "noindex, follow"
         }
       ]
+    },
+    {
+      "source": "/acervo/etec/:edition/gabarito.pdf",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
     }
   ]
 }

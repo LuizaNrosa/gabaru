@@ -8,5 +8,6 @@ export declare function produtoDigitalSchema(p: {
   imagens: string[];
   precoCentavos: number;
   vendaAberta: boolean;
+  sku?: string;
   avaliacoes?: {media: number; total: number} | null;
 }): Record<string, unknown>;

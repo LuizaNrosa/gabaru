@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Wordmark } from "@/components/logo";
 import { EM_CONSTRUCAO } from "@/lib/construcao";
 const links = [
+  ["Vestibulinho ETEC", "/etec"],
   ["Vestibulinhos", "/pre-vestibulinho"],
   ["Nota de corte", "/nota-de-corte"],
   ["ENEM e vestibulares", "/pre-vestibular"],

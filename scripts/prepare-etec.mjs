@@ -90,5 +90,17 @@ if (pagination) {
   for (const exam of exams.filter(e => !e.pageImagesOnly)) {
     await pagination.paginateExam(exam);
   }
+  for (const exam of exams.filter(e => e.pageImagesOnly)) {
+    const cacheDir = path.join(pagination.etecPdfCache, exam.id);
+    await mkdir(cacheDir, { recursive: true });
+    for (const file of ['prova.pdf', 'gabarito.pdf']) {
+      await rename(
+        path.join('public', 'acervo', 'etec', exam.id, file),
+        path.join(cacheDir, file),
+      ).catch(error => {
+        if (error.code !== 'ENOENT') throw error;
+      });
+    }
+  }
   console.log('Cadernos ETEC paginados para publicação.');
 }

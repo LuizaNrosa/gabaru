@@ -1,15 +1,17 @@
 import {NextRequest,NextResponse} from 'next/server';
 import {createHash} from 'node:crypto';
-import {limitar} from '@/lib/seguranca';
+import {RateBucket} from '@/lib/security/bucket';
 import {readLimitedText} from '@/lib/security/input';
 
 // O proxy corre como Edge Function (Netlify) e não pode importar
 // firebase-admin, env.mjs (getServerEnv referencia segredos do servidor
 // como FIREBASE_ADMIN_PRIVATE_KEY e falha no Secrets Scanner da Netlify)
-// nem qualquer módulo só de Node: o empacotador de Edge Functions não
-// resolve esses imports e o deploy falha.
+// nem qualquer módulo só de Node (como @/lib/seguranca, que importa env.mjs):
+// o empacotador de Edge Functions arrastaria esses imports e o deploy falharia.
 // O rate limit aqui é em memória, por instância. Limites globais
 // persistentes pertencem às rotas de API, que correm em Node.
+const buckets=new RateBucket();
+function limitar(chave:string,max:number,janelaMs:number,cost=1){return buckets.consume(chave,max,janelaMs,cost);}
 function clientIp(req:NextRequest){
  if(process.env.VERCEL==='1')return req.headers.get('x-vercel-forwarded-for')??'unknown';
  return req.headers.get('x-nf-client-connection-ip')??req.headers.get('x-forwarded-for')??'shared';

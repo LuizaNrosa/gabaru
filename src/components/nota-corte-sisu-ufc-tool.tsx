@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { CarimboResultado } from "@/components/carimbo-resultado";
 import { calcularMediaSisu } from "@/lib/nota-corte/sisu-calc.mjs";
@@ -123,42 +123,49 @@ export function NotaCorteSisuUfcTool() {
     };
   }, []);
 
-  useEffect(() => {
-    if (!iesId) {
+  const reqSeqRef = useRef(0);
+
+  const aoSelecionarIes = (novoId: string) => {
+    const seq = ++reqSeqRef.current;
+    setIesId(novoId);
+    setOfertaKey("");
+    setModalidadeKey("");
+    setErroIes(false);
+
+    if (!novoId) {
       setIesDados(null);
+      setCarregandoIes(false);
       return;
     }
-    const cached = iesCache.get(iesId);
+
+    const cached = iesCache.get(novoId);
     if (cached) {
       setIesDados(cached);
-      setErroIes(false);
+      setCarregandoIes(false);
       return;
     }
-    let cancelled = false;
+
+    setIesDados(null);
     setCarregandoIes(true);
-    setErroIes(false);
-    fetch(`/dados/sisu-2026/ies/${encodeURIComponent(iesId)}.json`)
+    fetch(`/dados/sisu-2026/ies/${encodeURIComponent(novoId)}.json`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json() as Promise<SisuIesDados>;
       })
       .then((data) => {
-        iesCache.set(iesId, data);
-        if (!cancelled) {
+        iesCache.set(novoId, data);
+        if (reqSeqRef.current === seq) {
           setIesDados(data);
           setCarregandoIes(false);
         }
       })
       .catch(() => {
-        if (!cancelled) {
+        if (reqSeqRef.current === seq) {
           setErroIes(true);
           setCarregandoIes(false);
         }
       });
-    return () => {
-      cancelled = true;
-    };
-  }, [iesId]);
+  };
 
   const iesFiltradas = useMemo(() => {
     if (!indice) return [];
@@ -235,9 +242,7 @@ export function NotaCorteSisuUfcTool() {
             disabled={!indice}
             onChange={(e) => {
               setUf(e.target.value);
-              setIesId("");
-              setOfertaKey("");
-              setModalidadeKey("");
+              aoSelecionarIes("");
             }}
             className="mt-2 block min-h-12 w-full rounded border border-n2 bg-white px-3 font-normal disabled:opacity-60"
           >
@@ -258,11 +263,7 @@ export function NotaCorteSisuUfcTool() {
             id={iesIdDom}
             value={iesId}
             disabled={!indice}
-            onChange={(e) => {
-              setIesId(e.target.value);
-              setOfertaKey("");
-              setModalidadeKey("");
-            }}
+            onChange={(e) => aoSelecionarIes(e.target.value)}
             className="mt-2 block min-h-12 w-full rounded border border-n2 bg-white px-3 font-normal disabled:opacity-60"
           >
             <option value="">

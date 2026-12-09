@@ -1,0 +1,37 @@
+name: Guardrails (Oxlint + Knip)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: guardrails-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  guardrails:
+    name: Oxlint · Knip
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Lint rápido (Oxlint)
+        continue-on-error: true
+        run: npx --yes oxlint@latest --nextjs-plugin --react-plugin src
+
+      - name: Código morto e órfãos (Knip)
+        continue-on-error: true
+        run: npx --yes knip@latest --no-exit-code

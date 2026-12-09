@@ -34,6 +34,9 @@
     "validar:total": "node --test tests/catalogo-v2.test.mjs tests/qualidade-fase2.test.mjs tests/sitemap-fase2.test.mjs tests/resolucoes-checkpoint.test.mjs tests/security-total.test.mjs tests/saneamento.test.mjs tests/study-progress.test.mjs tests/incidence.test.mjs",
     "test": "node scripts/testar-unitarios.mjs",
     "validar:licencas": "node scripts/verificar-licencas.mjs",
+    "check:oxlint": "npx --yes oxlint@latest --nextjs-plugin --react-plugin src",
+    "fix:oxlint": "npx --yes oxlint@latest --fix --nextjs-plugin --react-plugin src",
+    "check:knip": "npx --yes knip@latest",
     "postbuild": "node scripts/gerar-sitemaps.mjs"
   },
   "dependencies": {

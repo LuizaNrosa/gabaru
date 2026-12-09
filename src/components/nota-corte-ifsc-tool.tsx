@@ -110,14 +110,16 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const acertosTxt = (n: number) => `${n} ${n === 1 ? "acerto" : "acertos"}`;
 
 export function NotaCorteIfscTool() {
-  const [edicaoSel, setEdicaoSel] = useState(edicoes[0].edicao);
-  const edicao = edicoes.find((e) => e.edicao === edicaoSel) ?? edicoes[0];
+  const edicaoPadrao =
+    edicoes.find((e) => !e.aguardandoResultadoEm) ?? edicoes[0];
+  const [edicaoSel, setEdicaoSel] = useState(edicaoPadrao.edicao);
+  const edicao = edicoes.find((e) => e.edicao === edicaoSel) ?? edicaoPadrao;
 
   const campi = useMemo(
     () => [...new Set(edicao.cursos.map((c) => c.campus))],
     [edicao],
   );
-  const [campusSel, setCampusSel] = useState(edicoes[0].cursos[0].campus);
+  const [campusSel, setCampusSel] = useState(edicaoPadrao.cursos[0].campus);
   const campus = campi.includes(campusSel) ? campusSel : campi[0];
   const doCampus = edicao.cursos.filter((c) => c.campus === campus);
 
@@ -125,11 +127,11 @@ export function NotaCorteIfscTool() {
     () => [...new Set(doCampus.map((c) => c.curso))],
     [doCampus],
   );
-  const [cursoSel, setCursoSel] = useState(edicoes[0].cursos[0].curso);
+  const [cursoSel, setCursoSel] = useState(edicaoPadrao.cursos[0].curso);
   const nomeCurso = nomesCurso.includes(cursoSel) ? cursoSel : nomesCurso[0];
   const doCurso = doCampus.filter((c) => c.curso === nomeCurso);
 
-  const [turnoSel, setTurnoSel] = useState(edicoes[0].cursos[0].turno);
+  const [turnoSel, setTurnoSel] = useState(edicaoPadrao.cursos[0].turno);
   const turno = doCurso.some((c) => c.turno === turnoSel)
     ? turnoSel
     : doCurso[0].turno;

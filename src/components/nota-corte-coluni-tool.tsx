@@ -99,10 +99,13 @@ const fmtCv = (n: number) =>
   });
 
 export function NotaCorteColuniTool() {
-  const [edicaoSel, setEdicaoSel] = useState(edicoes[0].edicao);
+  const edicaoPadrao =
+    edicoes.find((e) => e.modalidades.some((m) => m.corte1aChamada != null)) ??
+    edicoes[0];
+  const [edicaoSel, setEdicaoSel] = useState(edicaoPadrao.edicao);
   const edicao =
-    edicoes.find((e) => e.edicao === edicaoSel) ?? edicoes[0];
-  const [codigoSel, setCodigoSel] = useState(edicoes[0].modalidades[0].codigo);
+    edicoes.find((e) => e.edicao === edicaoSel) ?? edicaoPadrao;
+  const [codigoSel, setCodigoSel] = useState(edicaoPadrao.modalidades[0].codigo);
   const modalidade =
     edicao.modalidades.find((m) => m.codigo === codigoSel) ??
     edicao.modalidades[0];

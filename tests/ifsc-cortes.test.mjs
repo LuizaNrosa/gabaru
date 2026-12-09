@@ -28,9 +28,9 @@ const achar = (edicao, campus, curso, turno) =>
   );
 
 test("IFSC cortes: meta confere com a base oficial compilada", () => {
-  assert.equal(dados.meta.totalEdicoes, 17);
+  assert.equal(dados.meta.totalEdicoes, 18);
   assert.equal(dados.meta.edicoesComCortes, 11);
-  assert.equal(dados.meta.totalCursos, 406);
+  assert.equal(dados.meta.totalCursos, 412);
   assert.equal(dados.meta.cursosComCorte, 284);
   assert.equal(dados.meta.cursosDispensados, 12);
   assert.equal(dados.meta.totalLinhasCortes, 975);
@@ -38,15 +38,19 @@ test("IFSC cortes: meta confere com a base oficial compilada", () => {
   assert.equal(dados.meta.linhasDerivadas, 233);
 });
 
-test("IFSC cortes: edições semestrais 2026.2→2017.1 e questões por era", () => {
+test("IFSC cortes: edições semestrais 2027.1→2017.1 e questões por era", () => {
   assert.deepEqual(
     dados.edicoes.map((e) => e.edicao),
     [
+      "2027.1",
       "2026.2", "2026.1", "2025.2", "2025.1", "2024.2", "2024.1",
       "2023.2", "2023.1", "2022.2", "2022.1", "2020.1", "2019.2",
       "2019.1", "2018.2", "2018.1", "2017.2", "2017.1",
     ],
   );
+  assert.equal(dados.edicoes[0].edicao, "2027.1");
+  assert.equal(dados.edicoes[0].aguardandoResultadoEm, "2026-12-17");
+  assert.equal(dados.edicoes[0].cursos.length, 6);
   for (const e of dados.edicoes) {
     const esperado =
       e.edicao === "2024.1" ? 24 : e.edicao >= "2024.2" ? 28 : 20;
@@ -54,6 +58,7 @@ test("IFSC cortes: edições semestrais 2026.2→2017.1 e questões por era", ()
   }
   // Totais de edição conferidos com a relação candidato/vaga oficial.
   const t = Object.fromEntries(dados.edicoes.map((e) => [e.edicao, e]));
+  assert.equal(t["2027.1"].vagasTotais, 1949);
   assert.equal(t["2026.1"].vagasTotais, 1602);
   assert.equal(t["2026.1"].inscritosTotais, 7294);
   assert.equal(t["2026.1"].candidatosPorVagaEdicao, 4.55);
@@ -108,7 +113,7 @@ test("IFSC cortes: seis edições sem lista oficial ficam sem nenhuma referênci
     );
   }
   const comLista = dados.edicoes
-    .filter((e) => !semLista.includes(e.edicao))
+    .filter((e) => !semLista.includes(e.edicao) && !e.aguardandoResultadoEm)
     .map((e) => e.edicao);
   assert.equal(comLista.length, 11);
 });
@@ -161,8 +166,9 @@ test("IFSC cortes: exemplo completo 2026.1 — Florianópolis - Centro, Química
 });
 
 test("IFSC cortes: registo padrão da ferramenta (2026.2, Chapecó, DS, vespertino)", () => {
-  const c0 = dados.edicoes[0].cursos[0];
-  assert.equal(dados.edicoes[0].edicao, "2026.2");
+  const e2026_2 = dados.edicoes.find((e) => e.edicao === "2026.2");
+  const c0 = e2026_2.cursos[0];
+  assert.equal(e2026_2.edicao, "2026.2");
   assert.equal(c0.campus, "Chapecó");
   assert.equal(c0.curso, "Técnico Integrado em Desenvolvimento de Sistemas");
   assert.equal(c0.turno, "vespertino");

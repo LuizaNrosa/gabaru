@@ -9,11 +9,10 @@ const links = [
   ["Vestibulinho ETEC", "/etec"],
   ["Vestibulinhos", "/pre-vestibulinho"],
   ["Nota de corte", "/nota-de-corte"],
-  ["ENEM e vestibulares", "/pre-vestibular"],
-  ["Banco de questões", "/questoes"],
+  ["ENEM", "/pre-vestibular"],
+  ["Questões", "/questoes"],
   ["Livros", "/livros"],
   ["Videoaulas", "/videoaulas"],
-  ["Sobre", "/sobre"],
 ] as const;
 
 /** A seção está ativa quando a rota atual é ela mesma ou um filho. */

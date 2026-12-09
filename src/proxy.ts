@@ -1,16 +1,17 @@
-import {getServerEnv} from './env.mjs';
 import {NextRequest,NextResponse} from 'next/server';
 import {createHash} from 'node:crypto';
 import {limitar} from '@/lib/seguranca';
 import {readLimitedText} from '@/lib/security/input';
 
 // O proxy corre como Edge Function (Netlify) e não pode importar
-// firebase-admin nem qualquer módulo só de Node: o empacotador de
-// Edge Functions não resolve esses imports e o deploy falha.
+// firebase-admin, env.mjs (getServerEnv referencia segredos do servidor
+// como FIREBASE_ADMIN_PRIVATE_KEY e falha no Secrets Scanner da Netlify)
+// nem qualquer módulo só de Node: o empacotador de Edge Functions não
+// resolve esses imports e o deploy falha.
 // O rate limit aqui é em memória, por instância. Limites globais
 // persistentes pertencem às rotas de API, que correm em Node.
 function clientIp(req:NextRequest){
- if(getServerEnv().VERCEL==='1')return req.headers.get('x-vercel-forwarded-for')??'unknown';
+ if(process.env.VERCEL==='1')return req.headers.get('x-vercel-forwarded-for')??'unknown';
  return req.headers.get('x-nf-client-connection-ip')??req.headers.get('x-forwarded-for')??'shared';
 }
 export async function proxy(req:NextRequest){

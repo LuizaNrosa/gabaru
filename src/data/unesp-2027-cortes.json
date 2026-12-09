@@ -1,0 +1,1467 @@
+{
+  "edicao": 2027,
+  "fonte": "https://documento.vunesp.com.br/documento/stream/ODEyMzg1MQ%3d%3d",
+  "projeto": "https://www.vunesp.com.br/VNSP2514",
+  "dataPublicacao": "2026-12-07",
+  "dataColeta": "2026-12-09",
+  "totalQuestoes": 90,
+  "descricao": "Número mínimo de acertos para convocação para a segunda fase",
+  "registros": [
+    {
+      "codigo": "001",
+      "curso": "Administração - Bacharelado",
+      "cidade": "Tupã",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "002",
+      "curso": "Administração - Bacharelado",
+      "cidade": "Jaboticabal",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "003",
+      "curso": "Administração - Bacharelado",
+      "cidade": "Tupã",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "004",
+      "curso": "Administração Pública - Bacharelado",
+      "cidade": "Araraquara",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "005",
+      "curso": "Administração Pública - Bacharelado",
+      "cidade": "Araraquara",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "006",
+      "curso": "Arquitetura e Urbanismo",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 38,
+      "srvebp": 18
+    },
+    {
+      "codigo": "007",
+      "curso": "Arquitetura e Urbanismo",
+      "cidade": "Presidente Prudente",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "008",
+      "curso": "Arquivologia",
+      "cidade": "Marília",
+      "turno": "matutino",
+      "su": 23,
+      "srvebp": 18
+    },
+    {
+      "codigo": "009",
+      "curso": "Arte-Teatro - Licenciatura",
+      "cidade": "São Paulo",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "010",
+      "curso": "Artes Cênicas - Bacharelado - Habilitação em Interpretação Teatral",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "011",
+      "curso": "Artes Visuais - Bacharelado e Licenciatura",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 46,
+      "srvebp": 29
+    },
+    {
+      "codigo": "012",
+      "curso": "Artes Visuais - Bacharelado e Licenciatura",
+      "cidade": "Bauru",
+      "turno": "vespertino/noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "013",
+      "curso": "Biblioteconomia",
+      "cidade": "Marília",
+      "turno": "matutino",
+      "su": 26,
+      "srvebp": 21
+    },
+    {
+      "codigo": "014",
+      "curso": "Ciência da Computação - Bacharelado",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 49,
+      "srvebp": 30
+    },
+    {
+      "codigo": "015",
+      "curso": "Ciência da Computação - Bacharelado",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 48,
+      "srvebp": 24
+    },
+    {
+      "codigo": "016",
+      "curso": "Ciência da Computação - Bacharelado",
+      "cidade": "Presidente Prudente",
+      "turno": "vespertino/noturno",
+      "su": 44,
+      "srvebp": 26
+    },
+    {
+      "codigo": "017",
+      "curso": "Ciências Biológicas - Bacharelado",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "018",
+      "curso": "Ciências Biológicas - Bacharelado",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 43,
+      "srvebp": 18
+    },
+    {
+      "codigo": "019",
+      "curso": "Ciências Biológicas - Bacharelado",
+      "cidade": "Ilha Solteira",
+      "turno": "vespertino/noturno e Licenciatura - noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "020",
+      "curso": "Ciências Biológicas - Bacharelado e Licenciatura",
+      "cidade": "Assis",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 19
+    },
+    {
+      "codigo": "021",
+      "curso": "Ciências Biológicas - Bacharelado e Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "022",
+      "curso": "Ciências Biológicas - Bacharelado e Licenciatura",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "023",
+      "curso": "Ciências Biológicas - Bacharelado e Licenciatura",
+      "cidade": "Jaboticabal",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "024",
+      "curso": "Ciências Biológicas - Bacharelado e Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "025",
+      "curso": "Ciências Biológicas - Bacharelado em Biologia Marinha ou Gerenciamento Costeiro",
+      "cidade": "Litoral Paulista",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "026",
+      "curso": "Ciências Biológicas - Licenciatura",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "027",
+      "curso": "Ciências Biológicas - Licenciatura",
+      "cidade": "Botucatu",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 18
+    },
+    {
+      "codigo": "028",
+      "curso": "Ciências Biológicas - Licenciatura",
+      "cidade": "Litoral Paulista",
+      "turno": "noturno",
+      "su": 22,
+      "srvebp": 19
+    },
+    {
+      "codigo": "029",
+      "curso": "Ciências Biomédicas",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 45,
+      "srvebp": 18
+    },
+    {
+      "codigo": "030",
+      "curso": "Ciências da Computação - Bacharelado",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 50,
+      "srvebp": 30
+    },
+    {
+      "codigo": "031",
+      "curso": "Ciências da Computação - Bacharelado",
+      "cidade": "Rio Claro",
+      "turno": "noturno",
+      "su": 48,
+      "srvebp": 37
+    },
+    {
+      "codigo": "032",
+      "curso": "Ciências Econômicas - Bacharelado",
+      "cidade": "Araraquara",
+      "turno": "integral",
+      "su": 51,
+      "srvebp": 20
+    },
+    {
+      "codigo": "033",
+      "curso": "Ciências Econômicas - Bacharelado",
+      "cidade": "Araraquara",
+      "turno": "noturno",
+      "su": 49,
+      "srvebp": 24
+    },
+    {
+      "codigo": "034",
+      "curso": "Ciências Sociais - Bacharelado e Licenciatura",
+      "cidade": "Araraquara",
+      "turno": "matutino",
+      "su": 20,
+      "srvebp": 18
+    },
+    {
+      "codigo": "035",
+      "curso": "Ciências Sociais - Bacharelado e Licenciatura",
+      "cidade": "Marília",
+      "turno": "matutino",
+      "su": 21,
+      "srvebp": 18
+    },
+    {
+      "codigo": "036",
+      "curso": "Ciências Sociais - Bacharelado e Licenciatura",
+      "cidade": "Araraquara",
+      "turno": "noturno",
+      "su": 25,
+      "srvebp": 18
+    },
+    {
+      "codigo": "037",
+      "curso": "Ciências Sociais - Bacharelado e Licenciatura",
+      "cidade": "Marília",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "038",
+      "curso": "Comunicação Audiovisual",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "039",
+      "curso": "Design",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "040",
+      "curso": "Design",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "041",
+      "curso": "Direito",
+      "cidade": "Franca",
+      "turno": "matutino",
+      "su": 55,
+      "srvebp": 18
+    },
+    {
+      "codigo": "042",
+      "curso": "Direito",
+      "cidade": "Franca",
+      "turno": "noturno",
+      "su": 51,
+      "srvebp": 24
+    },
+    {
+      "codigo": "043",
+      "curso": "Ecologia",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 26,
+      "srvebp": 18
+    },
+    {
+      "codigo": "044",
+      "curso": "Educação Física - Bacharelado",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 19
+    },
+    {
+      "codigo": "045",
+      "curso": "Educação Física - Bacharelado",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 18
+    },
+    {
+      "codigo": "046",
+      "curso": "Educação Física - Bacharelado e Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "047",
+      "curso": "Educação Física - Bacharelado e Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "048",
+      "curso": "Educação Física - Bacharelado e Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "vespertino/noturno",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "049",
+      "curso": "Educação Física - Licenciatura",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "050",
+      "curso": "Educação Física - Licenciatura",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "051",
+      "curso": "Enfermagem",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "052",
+      "curso": "Engenharia Aeronáutica",
+      "cidade": "São João da Boa Vista",
+      "turno": "integral",
+      "su": 60,
+      "srvebp": 19
+    },
+    {
+      "codigo": "053",
+      "curso": "Engenharia Agronômica",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 36,
+      "srvebp": 18
+    },
+    {
+      "codigo": "054",
+      "curso": "Engenharia Agronômica",
+      "cidade": "Dracena",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "055",
+      "curso": "Engenharia Agronômica",
+      "cidade": "Jaboticabal",
+      "turno": "integral",
+      "su": 37,
+      "srvebp": 18
+    },
+    {
+      "codigo": "056",
+      "curso": "Engenharia Agronômica",
+      "cidade": "Registro",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "057",
+      "curso": "Engenharia Agronômica",
+      "cidade": "Ilha Solteira",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "058",
+      "curso": "Engenharia Ambiental",
+      "cidade": "Presidente Prudente",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "059",
+      "curso": "Engenharia Ambiental",
+      "cidade": "São José dos Campos",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "060",
+      "curso": "Engenharia Ambiental",
+      "cidade": "Sorocaba",
+      "turno": "integral",
+      "su": 21,
+      "srvebp": 19
+    },
+    {
+      "codigo": "061",
+      "curso": "Engenharia Ambiental",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "062",
+      "curso": "Engenharia Cartográfica e de Agrimensura",
+      "cidade": "Presidente Prudente",
+      "turno": "integral",
+      "su": 21,
+      "srvebp": 21
+    },
+    {
+      "codigo": "063",
+      "curso": "Engenharia Civil",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "064",
+      "curso": "Engenharia Civil",
+      "cidade": "Guaratinguetá",
+      "turno": "integral",
+      "su": 21,
+      "srvebp": 19
+    },
+    {
+      "codigo": "065",
+      "curso": "Engenharia Civil",
+      "cidade": "Ilha Solteira",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "066",
+      "curso": "Engenharia de Alimentos",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "067",
+      "curso": "Engenharia de Bioprocessos e Biotecnologia",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "068",
+      "curso": "Engenharia de Bioprocessos e Biotecnologia",
+      "cidade": "Araraquara",
+      "turno": "integral",
+      "su": 24,
+      "srvebp": 22
+    },
+    {
+      "codigo": "069",
+      "curso": "Engenharia de Bioprocessos e Biotecnologia",
+      "cidade": "Assis",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "070",
+      "curso": "Engenharia de Biossistemas",
+      "cidade": "Tupã",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "071",
+      "curso": "Engenharia de Controle e Automação",
+      "cidade": "Sorocaba",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "072",
+      "curso": "Engenharia de Energia",
+      "cidade": "Rosana",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "073",
+      "curso": "Engenharia de Materiais",
+      "cidade": "Guaratinguetá",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "074",
+      "curso": "Engenharia de Pesca",
+      "cidade": "Registro",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "075",
+      "curso": "Engenharia de Produção",
+      "cidade": "Guaratinguetá",
+      "turno": "integral",
+      "su": 47,
+      "srvebp": 20
+    },
+    {
+      "codigo": "076",
+      "curso": "Engenharia de Produção",
+      "cidade": "Bauru",
+      "turno": "vespertino/noturno",
+      "su": 50,
+      "srvebp": 19
+    },
+    {
+      "codigo": "077",
+      "curso": "Engenharia de Produção",
+      "cidade": "Itapeva",
+      "turno": "vespertino/noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "078",
+      "curso": "Engenharia Elétrica",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "079",
+      "curso": "Engenharia Elétrica",
+      "cidade": "Guaratinguetá",
+      "turno": "integral",
+      "su": 23,
+      "srvebp": 20
+    },
+    {
+      "codigo": "080",
+      "curso": "Engenharia Elétrica",
+      "cidade": "Ilha Solteira",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "081",
+      "curso": "Engenharia Eletrônica e de Telecomunicações",
+      "cidade": "São João da Boa Vista",
+      "turno": "integral",
+      "su": 22,
+      "srvebp": 18
+    },
+    {
+      "codigo": "082",
+      "curso": "Engenharia Florestal",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "083",
+      "curso": "Engenharia Industrial - Madeira",
+      "cidade": "Itapeva",
+      "turno": "integral",
+      "su": 21,
+      "srvebp": 18
+    },
+    {
+      "codigo": "084",
+      "curso": "Engenharia Mecânica",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 47,
+      "srvebp": 18
+    },
+    {
+      "codigo": "085",
+      "curso": "Engenharia Mecânica",
+      "cidade": "Guaratinguetá",
+      "turno": "integral",
+      "su": 53,
+      "srvebp": 19
+    },
+    {
+      "codigo": "086",
+      "curso": "Engenharia Mecânica",
+      "cidade": "Ilha Solteira",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "087",
+      "curso": "Engenharia Mecânica",
+      "cidade": "Guaratinguetá",
+      "turno": "noturno",
+      "su": 33,
+      "srvebp": 25
+    },
+    {
+      "codigo": "088",
+      "curso": "Engenharia Química",
+      "cidade": "Araraquara",
+      "turno": "integral",
+      "su": 47,
+      "srvebp": 19
+    },
+    {
+      "codigo": "089",
+      "curso": "Estatística",
+      "cidade": "Presidente Prudente",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "090",
+      "curso": "Farmácia",
+      "cidade": "Araraquara",
+      "turno": "integral",
+      "su": 48,
+      "srvebp": 20
+    },
+    {
+      "codigo": "091",
+      "curso": "Farmácia",
+      "cidade": "Araraquara",
+      "turno": "noturno",
+      "su": 43,
+      "srvebp": 30
+    },
+    {
+      "codigo": "092",
+      "curso": "Filosofia - Bacharelado e Licenciatura",
+      "cidade": "Marília",
+      "turno": "noturno",
+      "su": 21,
+      "srvebp": 18
+    },
+    {
+      "codigo": "093",
+      "curso": "Física - Bacharelado e Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 23,
+      "srvebp": 19
+    },
+    {
+      "codigo": "094",
+      "curso": "Física - Bacharelado e Licenciatura",
+      "cidade": "Guaratinguetá",
+      "turno": "noturno",
+      "su": 26,
+      "srvebp": 23
+    },
+    {
+      "codigo": "095",
+      "curso": "Física - Bacharelado em Física Biológica e Licenciatura em Física",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "096",
+      "curso": "Física - Bacharelado em Física de Materiais ou Física Computacional",
+      "cidade": "Bauru",
+      "turno": "vespertino/noturno e Licenciatura em Física - noturno",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "097",
+      "curso": "Física - Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "098",
+      "curso": "Física - Licenciatura",
+      "cidade": "Ilha Solteira",
+      "turno": "noturno",
+      "su": 32,
+      "srvebp": 32
+    },
+    {
+      "codigo": "099",
+      "curso": "Física Médica",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "100",
+      "curso": "Fisioterapia",
+      "cidade": "Presidente Prudente",
+      "turno": "integral",
+      "su": 35,
+      "srvebp": 18
+    },
+    {
+      "codigo": "101",
+      "curso": "Fisioterapia",
+      "cidade": "Marília",
+      "turno": "integral",
+      "su": 39,
+      "srvebp": 25
+    },
+    {
+      "codigo": "102",
+      "curso": "Fonoaudiologia",
+      "cidade": "Marília",
+      "turno": "integral",
+      "su": 39,
+      "srvebp": 26
+    },
+    {
+      "codigo": "103",
+      "curso": "Geografia - Bacharelado e Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 21,
+      "srvebp": 21
+    },
+    {
+      "codigo": "104",
+      "curso": "Geografia - Bacharelado e Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "matutino",
+      "su": 22,
+      "srvebp": 19
+    },
+    {
+      "codigo": "105",
+      "curso": "Geografia - Bacharelado e Licenciatura",
+      "cidade": "Ourinhos",
+      "turno": "matutino",
+      "su": 22,
+      "srvebp": 22
+    },
+    {
+      "codigo": "106",
+      "curso": "Geografia - Bacharelado e Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "noturno",
+      "su": 22,
+      "srvebp": 22
+    },
+    {
+      "codigo": "107",
+      "curso": "Geografia - Bacharelado e Licenciatura",
+      "cidade": "Ourinhos",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "108",
+      "curso": "Geografia - Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "noturno",
+      "su": 22,
+      "srvebp": 21
+    },
+    {
+      "codigo": "109",
+      "curso": "Geologia",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "110",
+      "curso": "História - Bacharelado e Licenciatura",
+      "cidade": "Franca",
+      "turno": "matutino",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "111",
+      "curso": "História - Bacharelado e Licenciatura",
+      "cidade": "Franca",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "112",
+      "curso": "História - Licenciatura",
+      "cidade": "Assis",
+      "turno": "matutino",
+      "su": 21,
+      "srvebp": 21
+    },
+    {
+      "codigo": "113",
+      "curso": "História - Licenciatura",
+      "cidade": "Assis",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "114",
+      "curso": "Jornalismo",
+      "cidade": "Bauru",
+      "turno": "matutino",
+      "su": 39,
+      "srvebp": 18
+    },
+    {
+      "codigo": "115",
+      "curso": "Jornalismo",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 35,
+      "srvebp": 24
+    },
+    {
+      "codigo": "116",
+      "curso": "Letras - Bacharelado e Licenciatura",
+      "cidade": "Araraquara",
+      "turno": "matutino",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "117",
+      "curso": "Letras - Bacharelado e Licenciatura",
+      "cidade": "Araraquara",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "118",
+      "curso": "Letras - Licenciatura",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 23,
+      "srvebp": 23
+    },
+    {
+      "codigo": "119",
+      "curso": "Letras - Licenciatura",
+      "cidade": "Assis",
+      "turno": "matutino",
+      "su": 21,
+      "srvebp": 19
+    },
+    {
+      "codigo": "120",
+      "curso": "Letras - Licenciatura",
+      "cidade": "Assis",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 18
+    },
+    {
+      "codigo": "121",
+      "curso": "Letras - Licenciatura",
+      "cidade": "São José do Rio Preto",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 19
+    },
+    {
+      "codigo": "122",
+      "curso": "Letras - Tradução - Bacharelado",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "123",
+      "curso": "Licenciatura em Música",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 24,
+      "srvebp": 18
+    },
+    {
+      "codigo": "124",
+      "curso": "Matemática - Bacharelado e Licenciatura",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "125",
+      "curso": "Matemática - Bacharelado e Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "integral",
+      "su": 26,
+      "srvebp": 19
+    },
+    {
+      "codigo": "126",
+      "curso": "Matemática - Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "matutino",
+      "su": 22,
+      "srvebp": 22
+    },
+    {
+      "codigo": "127",
+      "curso": "Matemática - Licenciatura",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "128",
+      "curso": "Matemática - Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "129",
+      "curso": "Matemática - Licenciatura",
+      "cidade": "Guaratinguetá",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "130",
+      "curso": "Matemática - Licenciatura",
+      "cidade": "Ilha Solteira",
+      "turno": "noturno",
+      "su": 27,
+      "srvebp": 24
+    },
+    {
+      "codigo": "131",
+      "curso": "Matemática - Licenciatura",
+      "cidade": "São José do Rio Preto",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "132",
+      "curso": "Medicina",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 77,
+      "srvebp": 56
+    },
+    {
+      "codigo": "133",
+      "curso": "Medicina Veterinária",
+      "cidade": "Jaboticabal",
+      "turno": "integral",
+      "su": 38,
+      "srvebp": 18
+    },
+    {
+      "codigo": "134",
+      "curso": "Medicina Veterinária",
+      "cidade": "Araçatuba",
+      "turno": "integral",
+      "su": 32,
+      "srvebp": 18
+    },
+    {
+      "codigo": "135",
+      "curso": "Medicina Veterinária",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 44,
+      "srvebp": 19
+    },
+    {
+      "codigo": "136",
+      "curso": "Meteorologia - Bacharelado",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "137",
+      "curso": "Música - Bacharelado - Habilitação em Canto",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 23,
+      "srvebp": 23
+    },
+    {
+      "codigo": "138",
+      "curso": "Música - Bacharelado - Habilitação em Composição",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 25,
+      "srvebp": 19
+    },
+    {
+      "codigo": "139",
+      "curso": "Música - Bacharelado - Habilitação em Instrumento: Cordas (Contrabaixo Acústico, Viola, Violino, Violoncelo)",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "140",
+      "curso": "Música - Bacharelado - Habilitação em Instrumento: Percussão",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 23,
+      "srvebp": 18
+    },
+    {
+      "codigo": "141",
+      "curso": "Música - Bacharelado - Habilitação em Instrumento: Sopros (Clarineta, Flauta, Instrumento Antigo - Flauta Doce, Oboé)",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "142",
+      "curso": "Música - Bacharelado - Habilitação em Instrumento: Teclados (Piano, Órgão Tubular)",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 26,
+      "srvebp": 18
+    },
+    {
+      "codigo": "143",
+      "curso": "Música - Bacharelado - Habilitação em Instrumento: Violão",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "144",
+      "curso": "Música - Bacharelado - Habilitação em Regência",
+      "cidade": "São Paulo",
+      "turno": "integral",
+      "su": 22,
+      "srvebp": 20
+    },
+    {
+      "codigo": "145",
+      "curso": "Nutrição",
+      "cidade": "Botucatu",
+      "turno": "vespertino/noturno",
+      "su": 33,
+      "srvebp": 19
+    },
+    {
+      "codigo": "146",
+      "curso": "Odontologia",
+      "cidade": "Araçatuba",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "147",
+      "curso": "Odontologia",
+      "cidade": "Araraquara",
+      "turno": "integral",
+      "su": 35,
+      "srvebp": 18
+    },
+    {
+      "codigo": "148",
+      "curso": "Odontologia",
+      "cidade": "São José dos Campos",
+      "turno": "integral",
+      "su": 39,
+      "srvebp": 20
+    },
+    {
+      "codigo": "149",
+      "curso": "Odontologia",
+      "cidade": "Araçatuba",
+      "turno": "vespertino/noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "150",
+      "curso": "Odontologia",
+      "cidade": "São José dos Campos",
+      "turno": "vespertino/noturno",
+      "su": 35,
+      "srvebp": 18
+    },
+    {
+      "codigo": "151",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Marília",
+      "turno": "matutino",
+      "su": 21,
+      "srvebp": 20
+    },
+    {
+      "codigo": "152",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "153",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Araraquara",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "154",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "noturno",
+      "su": 20,
+      "srvebp": 19
+    },
+    {
+      "codigo": "155",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Marília",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "156",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Rio Claro",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "157",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "São José do Rio Preto",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "158",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Araraquara",
+      "turno": "vespertino",
+      "su": 20,
+      "srvebp": 19
+    },
+    {
+      "codigo": "159",
+      "curso": "Pedagogia - Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "vespertino",
+      "su": 20,
+      "srvebp": 19
+    },
+    {
+      "codigo": "160",
+      "curso": "Psicologia",
+      "cidade": "Bauru",
+      "turno": "integral",
+      "su": 53,
+      "srvebp": 28
+    },
+    {
+      "codigo": "161",
+      "curso": "Psicologia",
+      "cidade": "Assis",
+      "turno": "integral",
+      "su": 50,
+      "srvebp": 18
+    },
+    {
+      "codigo": "162",
+      "curso": "Psicologia",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 49,
+      "srvebp": 37
+    },
+    {
+      "codigo": "163",
+      "curso": "Psicologia",
+      "cidade": "Assis",
+      "turno": "vespertino/noturno",
+      "su": 42,
+      "srvebp": 25
+    },
+    {
+      "codigo": "164",
+      "curso": "Química - Bacharelado em Química Ambiental e Licenciatura em Química",
+      "cidade": "São José do Rio Preto",
+      "turno": "integral",
+      "su": 21,
+      "srvebp": 19
+    },
+    {
+      "codigo": "165",
+      "curso": "Química - Bacharelado em Química e em Química Tecnológica",
+      "cidade": "Araraquara",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "166",
+      "curso": "Química - Bacharelado em Química Tecnológica",
+      "cidade": "Bauru",
+      "turno": "vespertino/noturno",
+      "su": 21,
+      "srvebp": 20
+    },
+    {
+      "codigo": "167",
+      "curso": "Química - Licenciatura",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 28,
+      "srvebp": 22
+    },
+    {
+      "codigo": "168",
+      "curso": "Química - Licenciatura",
+      "cidade": "Presidente Prudente",
+      "turno": "noturno",
+      "su": 23,
+      "srvebp": 18
+    },
+    {
+      "codigo": "169",
+      "curso": "Química - Licenciatura",
+      "cidade": "Araraquara",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "170",
+      "curso": "Relações Internacionais",
+      "cidade": "Franca",
+      "turno": "noturno",
+      "su": 41,
+      "srvebp": 29
+    },
+    {
+      "codigo": "171",
+      "curso": "Relações Internacionais",
+      "cidade": "Marília",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "172",
+      "curso": "Relações Internacionais",
+      "cidade": "Franca",
+      "turno": "vespertino",
+      "su": 20,
+      "srvebp": 20
+    },
+    {
+      "codigo": "173",
+      "curso": "Relações Públicas",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "174",
+      "curso": "Serviço Social",
+      "cidade": "Franca",
+      "turno": "matutino",
+      "su": 22,
+      "srvebp": 18
+    },
+    {
+      "codigo": "175",
+      "curso": "Serviço Social",
+      "cidade": "Franca",
+      "turno": "noturno",
+      "su": 19,
+      "srvebp": 19
+    },
+    {
+      "codigo": "176",
+      "curso": "Sistemas de Informação - Bacharelado",
+      "cidade": "Bauru",
+      "turno": "noturno",
+      "su": 45,
+      "srvebp": 33
+    },
+    {
+      "codigo": "177",
+      "curso": "Terapia Ocupacional",
+      "cidade": "Marília",
+      "turno": "integral",
+      "su": 34,
+      "srvebp": 21
+    },
+    {
+      "codigo": "178",
+      "curso": "Turismo",
+      "cidade": "Rosana",
+      "turno": "integral",
+      "su": 19,
+      "srvebp": 18
+    },
+    {
+      "codigo": "179",
+      "curso": "Zootecnia",
+      "cidade": "Dracena",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "180",
+      "curso": "Zootecnia",
+      "cidade": "Jaboticabal",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "181",
+      "curso": "Zootecnia",
+      "cidade": "Ilha Solteira",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    },
+    {
+      "codigo": "182",
+      "curso": "Zootecnia",
+      "cidade": "Botucatu",
+      "turno": "integral",
+      "su": 18,
+      "srvebp": 18
+    }
+  ]
+}

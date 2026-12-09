@@ -1,8 +1,8 @@
 {
   "meta": {
-    "geradoEm": "2026-11-03",
+    "geradoEm": "2026-12-09",
     "origem": "Base Gabaru de demanda e cortes do Vestibulinho ETEC (fontes oficiais do Centro Paula Souza/FAT e listas de classificação oficiais; ver fonteUrl por registo).",
-    "totalCombinacoes": 38,
+    "totalCombinacoes": 50,
     "combinacoesComCorte": 2,
     "nota": "Campos ausentes são lacunas da fonte pública, nunca estimativas. A nota de corte é a NOTA final (já com pontuação acrescida) do classificado na posição igual ao nº de vagas, na lista geral de 1ª opção."
   },
@@ -17,10 +17,10 @@
         {
           "edicao": "2026.1",
           "vagas": 40,
-          "inscritos": null,
+          "inscritos": 1008,
           "demandaCv": 25.2,
-          "fonteTipo": "oficial_release_via_imprensa",
-          "fonteUrl": "https://jornalznorte.com.br/educacao/saiba-quais-sao-os-cursos-mais-concorridos-do-vestibulinho-das-etecs"
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
         }
       ],
       "corte": {
@@ -86,6 +86,14 @@
       "modalidade": "integrado_mtec",
       "demanda": [
         {
+          "edicao": "2026.1",
+          "vagas": 40,
+          "inscritos": 740,
+          "demandaCv": 18.5,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        },
+        {
           "edicao": "2025.1",
           "vagas": 40,
           "inscritos": 912,
@@ -105,6 +113,14 @@
       "modalidade": "integrado_mtec",
       "demanda": [
         {
+          "edicao": "2026.1",
+          "vagas": 35,
+          "inscritos": 747,
+          "demandaCv": 21.34,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        },
+        {
           "edicao": "2025.1",
           "vagas": 35,
           "inscritos": 730,
@@ -123,6 +139,14 @@
       "turno": "Manhã",
       "modalidade": "integrado_mtec",
       "demanda": [
+        {
+          "edicao": "2026.1",
+          "vagas": 40,
+          "inscritos": 733,
+          "demandaCv": 18.33,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        },
         {
           "edicao": "2025.1",
           "vagas": 40,
@@ -161,6 +185,14 @@
       "turno": "Manhã",
       "modalidade": "integrado_mtec",
       "demanda": [
+        {
+          "edicao": "2026.1",
+          "vagas": 40,
+          "inscritos": 640,
+          "demandaCv": 16.0,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        },
         {
           "edicao": "2025.1",
           "vagas": 40,
@@ -747,6 +779,290 @@
         "ultimaNota": 13.56,
         "fonteUrl": "https://web.archive.org/web/20260317034009/https://classificacao.vestibulinho.etec.sp.gov.br/202601910254/pdf-opcao1-geral/E0036.E0002_Lista_de_Classificacao_Class.pdf"
       }
+    },
+    {
+      "unidade": "ETEC Online (EaD)",
+      "municipio": "Estado de São Paulo (EaD)",
+      "curso": "Administração - EAD",
+      "turno": "EaD",
+      "modalidade": "ead",
+      "demanda": [
+        {
+          "edicao": "2027.1",
+          "vagas": 780,
+          "inscritos": 1445,
+          "demandaCv": 1.85,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2027-1sem.asp"
+        },
+        {
+          "edicao": "2026.2",
+          "vagas": 960,
+          "inscritos": 1350,
+          "demandaCv": 1.41,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2026-2sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "ETEC Online (EaD)",
+      "municipio": "Estado de São Paulo (EaD)",
+      "curso": "Comércio - EAD",
+      "turno": "EaD",
+      "modalidade": "ead",
+      "demanda": [
+        {
+          "edicao": "2027.1",
+          "vagas": 120,
+          "inscritos": 291,
+          "demandaCv": 2.43,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2027-1sem.asp"
+        },
+        {
+          "edicao": "2026.2",
+          "vagas": 240,
+          "inscritos": 219,
+          "demandaCv": 0.91,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2026-2sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "ETEC Online (EaD)",
+      "municipio": "Estado de São Paulo (EaD)",
+      "curso": "Desenvolvimento de Sistemas - EAD",
+      "turno": "EaD",
+      "modalidade": "ead",
+      "demanda": [
+        {
+          "edicao": "2027.1",
+          "vagas": 720,
+          "inscritos": 1773,
+          "demandaCv": 2.46,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2027-1sem.asp"
+        },
+        {
+          "edicao": "2026.2",
+          "vagas": 720,
+          "inscritos": 1610,
+          "demandaCv": 2.24,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2026-2sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "ETEC Online (EaD)",
+      "municipio": "Estado de São Paulo (EaD)",
+      "curso": "Especialização em Gestão de Projetos - EAD",
+      "turno": "EaD",
+      "modalidade": "ead",
+      "demanda": [
+        {
+          "edicao": "2027.1",
+          "vagas": 540,
+          "inscritos": 822,
+          "demandaCv": 1.52,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2027-1sem.asp"
+        },
+        {
+          "edicao": "2026.2",
+          "vagas": 540,
+          "inscritos": 894,
+          "demandaCv": 1.66,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2026-2sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "ETEC Online (EaD)",
+      "municipio": "Estado de São Paulo (EaD)",
+      "curso": "Guia de Turismo - EAD",
+      "turno": "EaD",
+      "modalidade": "ead",
+      "demanda": [
+        {
+          "edicao": "2027.1",
+          "vagas": 540,
+          "inscritos": 1020,
+          "demandaCv": 1.89,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2027-1sem.asp"
+        },
+        {
+          "edicao": "2026.2",
+          "vagas": 540,
+          "inscritos": 788,
+          "demandaCv": 1.46,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2026-2sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "ETEC Online (EaD)",
+      "municipio": "Estado de São Paulo (EaD)",
+      "curso": "Secretariado - EAD",
+      "turno": "EaD",
+      "modalidade": "ead",
+      "demanda": [
+        {
+          "edicao": "2027.1",
+          "vagas": 180,
+          "inscritos": 286,
+          "demandaCv": 1.59,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2027-1sem.asp"
+        },
+        {
+          "edicao": "2026.2",
+          "vagas": 240,
+          "inscritos": 303,
+          "demandaCv": 1.26,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2026-2sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "ETEC Online (EaD)",
+      "municipio": "Estado de São Paulo (EaD)",
+      "curso": "Transações Imobiliárias - EAD",
+      "turno": "EaD",
+      "modalidade": "ead",
+      "demanda": [
+        {
+          "edicao": "2027.1",
+          "vagas": 600,
+          "inscritos": 1351,
+          "demandaCv": 2.25,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2027-1sem.asp"
+        },
+        {
+          "edicao": "2026.2",
+          "vagas": 600,
+          "inscritos": 1316,
+          "demandaCv": 2.19,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/demanda/online-2026-2sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "Etec Prof. Ilza Nascimento Pintus",
+      "municipio": "São José dos Campos",
+      "curso": "Ensino Médio com Habilitação Profissional de Técnico em Desenvolvimento de Sistemas – M-Tec – PI",
+      "turno": "Integral (manhã e tarde)",
+      "modalidade": "integrado_mtec",
+      "demanda": [
+        {
+          "edicao": "2026.1",
+          "vagas": 40,
+          "inscritos": 743,
+          "demandaCv": 18.58,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "Etec Takashi Morita",
+      "municipio": null,
+      "curso": "Ensino Médio com Habilitação Profissional de Técnico em Administração – M-Tec – PI",
+      "turno": "Integral (manhã e tarde)",
+      "modalidade": "integrado_mtec",
+      "demanda": [
+        {
+          "edicao": "2026.1",
+          "vagas": 40,
+          "inscritos": 704,
+          "demandaCv": 17.6,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "Etec Bento Quirino",
+      "municipio": "Campinas",
+      "curso": "Ensino Médio com Habilitação Profissional de Técnico em Administração – M-Tec – PI",
+      "turno": "Integral (manhã e tarde)",
+      "modalidade": "integrado_mtec",
+      "demanda": [
+        {
+          "edicao": "2026.1",
+          "vagas": 35,
+          "inscritos": 595,
+          "demandaCv": 17.0,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "Etec Lauro Gomes",
+      "municipio": "São Bernardo do Campo",
+      "curso": "Ensino Médio com Habilitação Profissional de Técnico em Desenvolvimento de Sistemas – M-Tec – PI",
+      "turno": "Integral (manhã e tarde)",
+      "modalidade": "integrado_mtec",
+      "demanda": [
+        {
+          "edicao": "2026.1",
+          "vagas": 40,
+          "inscritos": 659,
+          "demandaCv": 16.48,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
+    },
+    {
+      "unidade": "Etec Bento Quirino",
+      "municipio": "Campinas",
+      "curso": "Ensino Médio com Habilitação Profissional de Técnico em Desenvolvimento de Sistemas – M-Tec – ANP",
+      "turno": "Manhã",
+      "modalidade": "integrado_mtec",
+      "demanda": [
+        {
+          "edicao": "2026.1",
+          "vagas": 35,
+          "inscritos": 564,
+          "demandaCv": 16.11,
+          "fonteTipo": "oficial_cps",
+          "fonteUrl": "https://vestibulinho.etec.sp.gov.br/cursos-mais-procurados/2026-1sem.asp"
+        }
+      ],
+      "corte": null,
+      "listaRecuperada": null
     }
   ]
 }

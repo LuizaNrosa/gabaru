@@ -58,12 +58,21 @@ export type ModalidadeColuni = {
   nEmEspera: number | null;
   chamadas: ChamadaCorte[];
 };
+export type CorteParcialObjetivas = {
+  escala: number;
+  ac: number;
+  reserva: number;
+  status: string;
+  fonteUrl: string;
+  observacao: string;
+};
 export type EdicaoColuni = {
   edicao: number;
   era: "siglas" | "grupos";
   escala: number;
   vagasTotal: number;
   demanda: DemandaEdicao | null;
+  corteParcialObjetivas?: CorteParcialObjetivas | null;
   modalidades: ModalidadeColuni[];
 };
 
@@ -451,6 +460,36 @@ export function NotaCorteColuniTool() {
                 </p>
               )}
             </div>
+          </div>
+        ) : edicao.corteParcialObjetivas ? (
+          <div className="rounded-md border border-n2 bg-paper p-5 sm:p-6">
+            <span className="inline-flex items-center rounded border border-n3 px-2 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider text-n4">
+              Corte parcial · apenas objetivas
+            </span>
+            <h2 className="mt-3 text-xl font-bold">
+              Em {edicao.edicao}, a UFV publicou apenas o corte das questões objetivas:{" "}
+              {modalidade.codigo === "AC"
+                ? `${edicao.corteParcialObjetivas.ac} de ${edicao.corteParcialObjetivas.escala} pontos (Ampla Concorrência)`
+                : `${edicao.corteParcialObjetivas.reserva} de ${edicao.corteParcialObjetivas.escala} pontos (Reserva de vagas agregado)`}
+              .
+            </h2>
+            <p className="mt-2 leading-relaxed text-n5">
+              {edicao.corteParcialObjetivas.observacao} Por isso, não
+              comparamos este valor parcial com a régua final de 73 pontos nem
+              estimamos nota por modalidade individual até a divulgação das
+              listas finais oficiais.
+            </p>
+            <p className="mt-2 text-xs text-n4">
+              Fonte:{" "}
+              <a
+                className="underline"
+                href={edicao.corteParcialObjetivas.fonteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                portal oficial do Exame de Seleção COLUNI/UFV ↗
+              </a>
+            </p>
           </div>
         ) : (
           <div className="rounded-md border border-n2 bg-paper p-5 sm:p-6">

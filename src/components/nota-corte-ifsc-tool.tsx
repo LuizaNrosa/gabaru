@@ -63,6 +63,8 @@ export type EdicaoIfsc = {
   vagasTotais: number | null;
   inscritosTotais: number | null;
   candidatosPorVagaEdicao: number | null;
+  aguardandoResultadoEm?: string | null;
+  observacao?: string | null;
   cursos: CursoIfsc[];
 };
 
@@ -257,9 +259,11 @@ export function NotaCorteIfscTool() {
               {edicoes.map((e) => (
                 <option key={e.edicao} value={e.edicao}>
                   {e.edicao} · {e.questoes} questões
-                  {e.cursos.every((c) => c.referencias.length === 0)
-                    ? " · sem lista de pontuações"
-                    : ""}
+                  {e.aguardandoResultadoEm
+                    ? " · aguardando resultado"
+                    : e.cursos.every((c) => c.referencias.length === 0)
+                      ? " · sem lista de pontuações"
+                      : ""}
                 </option>
               ))}
             </select>
@@ -675,17 +679,26 @@ export function NotaCorteIfscTool() {
             ) : (
               <div className="rounded-md border border-n2 bg-paper p-5 sm:p-6">
                 <span className="inline-flex items-center rounded border border-n3 px-2 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider text-n4">
-                  {edicaoSemLista
-                    ? "Corte não publicado"
-                    : "Sem linha publicada"}
+                  {edicao.aguardandoResultadoEm
+                    ? "Aguardando resultado"
+                    : edicaoSemLista
+                      ? "Corte não publicado"
+                      : "Sem linha publicada"}
                 </span>
                 <h2 className="mt-3 text-xl font-bold">
-                  {edicaoSemLista
-                    ? `O IFSC não publicou a lista de pontuações da edição ${edicao.edicao}.`
-                    : `Este curso não tem linha na lista oficial de pontuações de ${edicao.edicao}.`}
+                  {edicao.aguardandoResultadoEm
+                    ? `O IFSC ainda não divulgou os aprovados de ${edicao.edicao}.`
+                    : edicaoSemLista
+                      ? `O IFSC não publicou a lista de pontuações da edição ${edicao.edicao}.`
+                      : `Este curso não tem linha na lista oficial de pontuações de ${edicao.edicao}.`}
                 </h2>
                 <p className="mt-2 leading-relaxed text-n5">
-                  {edicaoSemLista ? (
+                  {edicao.aguardandoResultadoEm ? (
+                    <>
+                      {edicao.observacao ||
+                        "Os aprovados da 1ª chamada ainda não foram publicados no portal oficial do IFSC — por isso não estimamos nota de corte. Use a demanda oficial acima e compare com edições anteriores deste câmpus/curso."}
+                    </>
+                  ) : edicaoSemLista ? (
                     <>
                       Sem a lista oficial de pontuação máxima e mínima (ou
                       uma classificação com notas), não há corte para

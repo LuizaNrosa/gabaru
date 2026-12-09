@@ -194,6 +194,10 @@ export default function NotaDeCorteIfsc() {
                     <td className="p-4">
                       {estado ? (
                         <strong className="text-gold-text">{estado} ✓</strong>
+                      ) : e.aguardandoResultadoEm ? (
+                        <span className="text-n5">
+                          aguardando 1ª chamada ({e.aguardandoResultadoEm})
+                        </span>
                       ) : (
                         <span className="text-n4">
                           lista não publicada — só demanda

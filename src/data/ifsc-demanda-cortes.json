@@ -1,11 +1,11 @@
 {
   "meta": {
-    "geradoEm": "2026-11-03",
+    "geradoEm": "2026-12-09",
     "origem": "Base Gabaru de demanda e cortes do IFSC (Exame de Classificação, cursos técnicos integrados), compilada de documentos oficiais do IFSC (relações candidato/vaga, listas de pontuação máxima e mínima por curso, Classificação Geral do Certame 2026.1, editais) arquivados em ~/workspace/gabaru-dados-ifsc/ (ver RELATORIO.md e fonteUrl por registo).",
     "nota": "O IFSC não publica 'nota de corte' nominal. Coexistem dois métodos rotulados: (1) agregado oficial publicado — mínimo/máximo da lista oficial de pontuação por curso (final, todas as chamadas); (2) corte derivado — só 2026.1, 1ª chamada por modalidade, calculado dos agregados da Classificação Geral oficial. A nota é o número de acertos (sem pesos). Cursos com candidatos/vaga ≤ 1 foram dispensados de prova (regra do edital). Edições sem lista oficial de pontuações (2019.2, 2020.1, 2022.1, 2022.2, 2023.1, 2023.2) têm demanda e nenhuma referência de corte — lacuna da fonte pública, nunca estimativa.",
-    "totalEdicoes": 17,
+    "totalEdicoes": 18,
     "edicoesComCortes": 11,
-    "totalCursos": 406,
+    "totalCursos": 412,
     "cursosComCorte": 284,
     "cursosDispensados": 12,
     "totalLinhasCortes": 975,
@@ -13,6 +13,110 @@
     "linhasDerivadas": 233
   },
   "edicoes": [
+    {
+      "edicao": "2027.1",
+      "editais": [
+        "05/DEING/2027/1"
+      ],
+      "questoes": 28,
+      "vagasTotais": 1949,
+      "inscritosTotais": null,
+      "candidatosPorVagaEdicao": null,
+      "aguardandoResultadoEm": "2026-12-17",
+      "observacao": "Amostra representativa da relação candidato/vaga oficial (53 ofertas e 1.949 vagas totais no edital). Exame realizado em 29/11/2026; aprovados em 1ª chamada previstos para 17/12/2026.",
+      "cursos": [
+        {
+          "campus": "Florianópolis - Centro",
+          "curso": "Técnico Integrado em Mecatrônica",
+          "turno": "vespertino",
+          "edital": "05/DEING/2027/1",
+          "demanda": {
+            "vagas": 30,
+            "inscritos": 354,
+            "candidatosPorVaga": 11.8,
+            "candidatosPorVagaPublicado": 11.8,
+            "provaDispensada": null,
+            "fonteUrl": "https://www.ifsc.edu.br/documents/d/ingresso/edital-05-relacao-candidato-vaga-2027_1_integrado"
+          },
+          "referencias": []
+        },
+        {
+          "campus": "Florianópolis - Centro",
+          "curso": "Técnico Integrado em Química",
+          "turno": "matutino",
+          "edital": "05/DEING/2027/1",
+          "demanda": {
+            "vagas": 32,
+            "inscritos": 349,
+            "candidatosPorVaga": 10.91,
+            "candidatosPorVagaPublicado": 10.91,
+            "provaDispensada": null,
+            "fonteUrl": "https://www.ifsc.edu.br/documents/d/ingresso/edital-05-relacao-candidato-vaga-2027_1_integrado"
+          },
+          "referencias": []
+        },
+        {
+          "campus": "Florianópolis - Centro",
+          "curso": "Técnico Integrado em Saneamento",
+          "turno": "matutino",
+          "edital": "05/DEING/2027/1",
+          "demanda": {
+            "vagas": 32,
+            "inscritos": 300,
+            "candidatosPorVaga": 9.38,
+            "candidatosPorVagaPublicado": 9.38,
+            "provaDispensada": null,
+            "fonteUrl": "https://www.ifsc.edu.br/documents/d/ingresso/edital-05-relacao-candidato-vaga-2027_1_integrado"
+          },
+          "referencias": []
+        },
+        {
+          "campus": "Criciúma",
+          "curso": "Técnico Integrado em Mecatrônica",
+          "turno": "integral",
+          "edital": "05/DEING/2027/1",
+          "demanda": {
+            "vagas": 40,
+            "inscritos": 248,
+            "candidatosPorVaga": 6.2,
+            "candidatosPorVagaPublicado": 6.2,
+            "provaDispensada": null,
+            "fonteUrl": "https://www.ifsc.edu.br/documents/d/ingresso/edital-05-relacao-candidato-vaga-2027_1_integrado"
+          },
+          "referencias": []
+        },
+        {
+          "campus": "Chapecó",
+          "curso": "Técnico Integrado em Desenvolvimento de Sistemas",
+          "turno": "vespertino",
+          "edital": "05/DEING/2027/1",
+          "demanda": {
+            "vagas": 35,
+            "inscritos": 213,
+            "candidatosPorVaga": 6.09,
+            "candidatosPorVagaPublicado": 6.09,
+            "provaDispensada": null,
+            "fonteUrl": "https://www.ifsc.edu.br/documents/d/ingresso/edital-05-relacao-candidato-vaga-2027_1_integrado"
+          },
+          "referencias": []
+        },
+        {
+          "campus": "Lages",
+          "curso": "Técnico Integrado em Agricultura",
+          "turno": "vespertino",
+          "edital": "05/DEING/2027/1",
+          "demanda": {
+            "vagas": 40,
+            "inscritos": 24,
+            "candidatosPorVaga": 0.6,
+            "candidatosPorVagaPublicado": 0.6,
+            "provaDispensada": null,
+            "fonteUrl": "https://www.ifsc.edu.br/documents/d/ingresso/edital-05-relacao-candidato-vaga-2027_1_integrado"
+          },
+          "referencias": []
+        }
+      ]
+    },
     {
       "edicao": "2026.2",
       "editais": [

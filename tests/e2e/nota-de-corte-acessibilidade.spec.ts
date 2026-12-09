@@ -1,0 +1,65 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test } from "@playwright/test";
+
+test("a consulta tem nome acessível e oferece a página da instituição", async ({ page }) => {
+  await page.goto("/nota-de-corte");
+
+  const consulta = page.getByRole("region", { name: "Consulta por instituição" });
+  await expect(consulta).toBeVisible();
+  const tipo = consulta.getByRole("combobox", { name: "Tipo de prova" });
+  const instituicao = consulta.getByRole("combobox", { name: "Instituição ou processo" });
+  await expect(instituicao).toBeDisabled();
+
+  await tipo.focus();
+  await tipo.press("End");
+  await expect(tipo).toHaveValue("vestibular");
+  await expect(instituicao).toBeEnabled();
+  await instituicao.selectOption("unicamp");
+  await expect(consulta.getByRole("link", { name: /Abrir página de nota de corte · Unicamp/ }))
+    .toHaveAttribute("href", "/nota-de-corte/unicamp");
+
+  const resultado = await new AxeBuilder({ page })
+    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
+    .analyze();
+  expect(resultado.violations.map(({ id, nodes }) => ({ id, alvos: nodes.map((node) => node.target) })))
+    .toEqual([]);
+});
+
+test("o menu móvel referencia a navegação apenas quando ela está montada", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  await page.goto("/nota-de-corte");
+
+  const toggle = page.getByRole("button", { name: "Abrir menu" });
+  const nav = page.getByRole("navigation", { name: "Navegação móvel" });
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(toggle).not.toHaveAttribute("aria-controls", /.+/);
+  await expect(nav).toHaveCount(0);
+
+  await toggle.press("Enter");
+  const close = page.getByRole("button", { name: "Fechar menu" });
+  await expect(close).toHaveAttribute("aria-controls", "gb-mobile-nav");
+  await expect(close).toHaveAttribute("aria-expanded", "true");
+  await expect(nav).toHaveAttribute("id", "gb-mobile-nav");
+});
+
+test("a navegação rápida mantém fundo opaco e links acessíveis no celular", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  await page.goto("/nota-de-corte");
+
+  const nav = page.getByRole("navigation", { name: "Navegação rápida" });
+  await expect(nav.getByRole("link")).toHaveCount(4);
+
+  const style = await nav.evaluate((element) => {
+    const computed = getComputedStyle(element);
+    const canvas = document.createElement("canvas");
+    const context = canvas.getContext("2d")!;
+    context.fillStyle = computed.backgroundColor;
+    context.fillRect(0, 0, 1, 1);
+    return { alpha: context.getImageData(0, 0, 1, 1).data[3], blur: computed.backdropFilter };
+  });
+
+  expect(style).toEqual({ alpha: 255, blur: "none" });
+  const scan = await new AxeBuilder({ page }).include('nav[aria-label="Navegação rápida"]').withRules(["color-contrast"]).analyze();
+  expect(scan.violations).toHaveLength(0);
+  expect(scan.incomplete).toHaveLength(0);
+});

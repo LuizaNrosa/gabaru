@@ -6,11 +6,13 @@ import { useAuth } from "@/context/auth-context";
 import type { BillingPlan, CheckoutResult } from "@/lib/billing/types";
 
 const labels: Record<BillingPlan, string> = {
-  "pix-30": "Pix: 30 dias",
+  "pix-30": "Pix: 1 mês (10% OFF)",
+  "pix-180": "Pix: 6 meses (10% OFF)",
+  "pix-365": "Pix: 12 meses (10% OFF)",
+  "cartao-mensal": "Cartão: 1 mês (5% OFF)",
+  "cartao-semestral": "Cartão: 6 meses (5% OFF)",
+  "cartao-anual": "Cartão: 12 meses (5% OFF)",
   "pix-90": "Pix: 90 dias",
-  "pix-365": "Pix: 365 dias",
-  "cartao-mensal": "Cartão: mensal",
-  "cartao-anual": "Cartão: anual",
 };
 
 export function BillingCheckout({ prices }: { prices: Partial<Record<BillingPlan, number>> }) {
@@ -82,6 +84,7 @@ export function BillingCheckout({ prices }: { prices: Partial<Record<BillingPlan
         <select value={plan} disabled={pending} onChange={event => changePlan(event.target.value as BillingPlan)}>
           {Object.entries(labels).map(([value, label]) => {
             const price = prices[value as BillingPlan];
+            if (value === "pix-90" && !price) return null;
             return (
               <option value={value} key={value} disabled={!price}>
                 {label}{price ? ` — ${(price / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}` : " — indisponível"}

@@ -19,3 +19,16 @@ test('robots mantém o índice único e protege áreas restritas para os novos a
  assert.doesNotMatch(robots,/^Host:/im);
  assert.deepEqual(robots.match(/^Sitemap:.*$/gm),['Sitemap: https://gabaru.com.br/sitemap.xml']);
 });
+
+test('sitemap de livros inclui a amostra pública de Ciências uma única vez', async () => {
+ const { readFile } = await import('node:fs/promises');
+ const { families } = JSON.parse(await readFile('src/data/seo-publico.json', 'utf8'));
+ const path = '/amostras/ciencias/amostra.html';
+ assert.equal(Object.values(families).flat().filter(({ loc }) => loc === path).length, 1);
+ const sample = families.livros.find(({ loc }) => loc === path);
+ assert.ok(sample);
+ const html = await readFile('public' + path, 'utf8');
+ assert.ok(html.includes('<link rel="canonical" href="https://gabaru.com.br' + path + '">'));
+ const xml = await (await getServerSideSitemap([{ ...sample, loc: 'https://gabaru.com.br' + path }])).text();
+ assert.ok(xml.includes('<loc>https://gabaru.com.br' + path + '</loc>'));
+});

@@ -5,6 +5,50 @@
   "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
   "esperadas": 50,
   "aceitas": {
+    "etec-2026-1-q001": {
+      "id": "etec-2026-1-q001",
+      "numero": 1,
+      "enunciado": "A convivência com os animais mudou os seres humanos. Talvez o exemplo mais popular seja o consumo de leite: antes da domesticação animal, as pessoas naturalmente desenvolviam intolerância a lactose à medida que cresciam e não precisavam mais do leite materno. Quando os seres humanos começaram a criar gado, começaram a beber mais leite, havendo uma adaptação do sistema digestivo para o consumo do leite durante toda a vida. A domesticação é parte da conexão humana com os animais, que percorre toda a história e conecta grandes saltos evolutivos, como o desenvolvimento de ferramentas e até da linguagem. <https://tinyurl.com/wm2m58xm> Acesso em: 10.04.2025. Adaptado. Segundo o texto, a domesticação de animais",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ocorreu recentemente, no período medieval, e foi possível devido à invenção da linguagem e das ferramentas de pedra."
+        },
+        {
+          "letra": "B",
+          "texto": "causou danos à saúde humana, que não estava preparada para o consumo de leite na vida adulta, diminuindo a expectativa média de vida do homem contemporâneo."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentou os níveis naturais de intolerância a lactose no homem pré-histórico devido às diferenças entre o leite materno e o leite de vaca."
+        },
+        {
+          "letra": "D",
+          "texto": "contribuiu para o desenvolvimento de aspectos culturais que favoreceram a evolução humana, como a criação de ferramentas e da linguagem."
+        },
+        {
+          "letra": "E",
+          "texto": "provocou saltos evolutivos que atrasaram o desenvolvimento da linguagem e da tecnologia."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          2
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2026-1-q002": {
       "id": "etec-2026-1-q002",
       "numero": 2,
@@ -46,6 +90,245 @@
         "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
         "paginas": [
           2
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q003": {
+      "id": "etec-2026-1-q003",
+      "numero": 3,
+      "enunciado": "Com base nos dados sobre as raças, assinale a alternativa que apresenta o gráfico de setor que melhor representa a distribuição de cães-guia.",
+      "textoBase": {
+        "texto": "Leia o texto para responder às questões 02 e 03.\n\nCães-guia são treinados para facilitar a locomoção e conduzir a pessoa cega ou com baixa visão em \nsegurança. Estima-se que, atualmente, 207 cães-guia estão em atividade no Brasil. Em uma perspectiva \nde distribuição quanto às raças, predominam Labradores (153) e Golden Retriever (16). \n\n<https://tinyurl.com/4ts3d877> Acesso em: 05.04.2025. Adaptado.",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026"
+      },
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Gráfico A — Labradores 77%, Outras raças 16%, Golden Retriever 8%"
+        },
+        {
+          "letra": "B",
+          "texto": "Gráfico B — Labradores 77%, Golden Retriever 16%, Outras raças 8%"
+        },
+        {
+          "letra": "C",
+          "texto": "Gráfico C — Labradores 33%, Golden Retriever 33%, Outras raças 33%"
+        },
+        {
+          "letra": "D",
+          "texto": "Gráfico D — Labradores 74%, Outras raças 18%, Golden Retriever 8%"
+        },
+        {
+          "letra": "E",
+          "texto": "Gráfico E — Labradores 74%, Golden Retriever 18%, Outras raças 8%"
+        }
+      ],
+      "correta": "D",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2026/2026-1/q-003-p03.png",
+          "width": 590,
+          "height": 1240,
+          "pagina": 3,
+          "bbox": [
+            145.0,
+            90.0,
+            440.0,
+            710.0
+          ],
+          "alt": "Cinco gráficos de setores (A a E) representando as porcentagens de cães-guia por raça (Labradores, Golden Retriever e Outras raças), destacando no gráfico D: Labradores 74%, Outras raças 18% e Golden Retriever 8%.",
+          "caption": "Gráficos de setores da Questão 3 — caderno ETEC 2026/1, página 3."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          3
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q004": {
+      "id": "etec-2026-1-q004",
+      "numero": 4,
+      "enunciado": "Meu cão me revigora toda. Sem falar que dorme às vezes aos meus pés enchendo o quarto da cálida vida úmida. O meu cão me ensina a viver. Ele só fica “sendo”. “Ser” é a sua atividade. LISPECTOR, Clarice. Um sopro de vida. Org. Olga Borelli. Rio de Janeiro: Rocco, 1999, p. 43. Na passagem apresentada, o cão é usado como modelo a ser seguido por",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "realizar com simplicidade ações complexas, como acalentar as dores alheias e submeter-se constantemente às vontades dos outros."
+        },
+        {
+          "letra": "B",
+          "texto": "sentir-se acolhido ao ser inferiorizado diante de seus superiores hierárquicos, evidenciando a aceitação de sua posição social."
+        },
+        {
+          "letra": "C",
+          "texto": "manter uma atitude de inquietação constante diante da existência, levando-o a revigorar a sociedade em que se encontra."
+        },
+        {
+          "letra": "D",
+          "texto": "regozijar-se diante da possibilidade de tornar um outro indivíduo tenso pela simples companhia que pode oferecer."
+        },
+        {
+          "letra": "E",
+          "texto": "viver com plenitude sua existência, sem se deixar levar por infrutíferas angústias durante esse processo."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          4
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q005": {
+      "id": "etec-2026-1-q005",
+      "numero": 5,
+      "enunciado": "Uma das primeiras domesticações de gatos aconteceu no antigo Egito. Os gatos, felinos menores, viviam entre os humanos, sendo essenciais para a sociedade egípcia na proteção contra pragas de casas e de celeiros. Já os felinos maiores, principalmente leões e leopardos, eram admirados por suas qualidades, sendo, muitas vezes, símbolos da realeza e de alguns deuses do panteão egípcio. Por meio da observação, os egípcios vieram a admirar os felinos pela sua natureza complexa e dual. Para eles, esses animais combinavam graça, fertilidade e cuidado suave com agressão, rapidez e perigo. Os deuses relacionados a essas qualidades eram frequentemente representados com características felinas. <https://tinyurl.com/mr3ty7fj> Acesso em: 10.04.2025. Adaptado. A partir da leitura do texto, é correto concluir que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os egípcios observavam nos felinos algumas características que consideravam admiráveis, como graça, fertilidade, cuidado e rapidez, e as projetavam em seus deuses."
+        },
+        {
+          "letra": "B",
+          "texto": "os felinos eram importantes para a sociedade egípcia apenas por suas funções práticas, como o controle de pragas em casas e em celeiros."
+        },
+        {
+          "letra": "C",
+          "texto": "a admiração dos egípcios se restringia aos felinos menores, que viviam entre os humanos e eram considerados símbolos de realeza."
+        },
+        {
+          "letra": "D",
+          "texto": "a observação atenta levou os egípcios a considerar os felinos uma espécie contraditória cujas características de personalidade deveriam ser evitadas."
+        },
+        {
+          "letra": "E",
+          "texto": "as divindades egípcias representavam ideais nobres e estavam relacionadas à crença de que os seres humanos são superiores aos animais."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          4
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q006": {
+      "id": "etec-2026-1-q006",
+      "numero": 6,
+      "enunciado": "A convivência com pets pode ajudar no desenvolvimento afetivo e psicológico, aumentando a produção de endorfina no organismo, minimizando os efeitos da depressão, da dor e da ansiedade. Pesquisas revelam que 80% das pessoas se sentem menos solitárias ao conviver com um animal de estimação e que o ato de fazer carinho em um animal é capaz de diminuir a frequência cardíaca e a pressão sanguínea de uma pessoa. Entre os efeitos positivos de intervenções assistidas realizadas com animais e destinadas a crianças, estão melhora na convivência social, na capacidade de concentração e nas habilidades de comunicação. <https://tinyurl.com/bdf7kr62> Acesso em: 05.04.2025. Adaptado. De acordo com o texto, a convivência entre crianças e animais acarreta",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumento da produção de endorfina no organismo, tornando dispensável qualquer tipo de acompanhamento emocional."
+        },
+        {
+          "letra": "B",
+          "texto": "dependência emocional tão intensa que a criança rejeita completamente o convívio social, isolando-se do mundo."
+        },
+        {
+          "letra": "C",
+          "texto": "redução da necessidade de tomar medicamentos, de fazer exercícios físicos e de se preocupar com alimentação saudável."
+        },
+        {
+          "letra": "D",
+          "texto": "desfavorecimento do desenvolvimento da capacidade de organização, uma vez que ajuda a criança a criar uma rotina."
+        },
+        {
+          "letra": "E",
+          "texto": "melhora habilidades de convivência social e de comunicação, contribuindo para o desenvolvimento afetivo e psicológico."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          5
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q007": {
+      "id": "etec-2026-1-q007",
+      "numero": 7,
+      "enunciado": "A cachorrinha Laika, lançada no satélite russo Sputnik 2, em 1957, não retornou. Entre 1948 e 1961, União Soviética (URSS) e Estados Unidos (EUA) enviaram 65 animais ao espaço, sendo 48 cães, 15 macacos e 2 coelhos. Vinte e sete deles morreram em acidentes devido a circunstâncias imprevistas durante a empreitada. O envio de animais não humanos ao espaço começou a cessar com o lançamento de pessoas. Yuri Gagarin, que ficou uma hora e meia no espaço em 1961, brincou uma vez dizendo que foi, ao mesmo tempo, a “primeira pessoa e o último cachorro no espaço”. <https://tinyurl.com/3c27jds9>. Acesso em: 10.04.2025. Adaptado. O processo histórico referido no texto é característico do período conhecido como",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Primeira Revolução Industrial."
+        },
+        {
+          "letra": "B",
+          "texto": "Segunda Guerra Mundial."
+        },
+        {
+          "letra": "C",
+          "texto": "Reconstrução Europeia."
+        },
+        {
+          "letra": "D",
+          "texto": "Grandes Navegações."
+        },
+        {
+          "letra": "E",
+          "texto": "Guerra Fria."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          5
         ],
         "colunas": 1,
         "gabaritoConferido": true,
@@ -337,6 +620,65 @@
       },
       "motivos": []
     },
+    "etec-2026-1-q014": {
+      "id": "etec-2026-1-q014",
+      "numero": 14,
+      "enunciado": "Leia a tirinha. <https://tinyurl.com/muvuuzb> Acesso em: 24.05.2025. Criado por Maurício de Sousa na década de 1960, Horácio é um adorável filhote de Tiranossauro Rex. Embora o personagem faça um grande sucesso desde sua criação, há um erro científico na tirinha, uma vez que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "filhotes de répteis carnívoros, como o Tiranossauro Rex, não se desenvolviam em ovos, mas no útero das fêmeas, como ocorre com os mamíferos."
+        },
+        {
+          "letra": "B",
+          "texto": "os dinossauros, embora convivessem harmonicamente com os seres humanos, não eram capazes de manter relações de afeto com as pessoas."
+        },
+        {
+          "letra": "C",
+          "texto": "o Tiranossauro Rex, assim como as aves, tinha o hábito instintivo de enterrar inteiramente seus ovos para protegê-los dos predadores."
+        },
+        {
+          "letra": "D",
+          "texto": "os dinossauros foram extintos há milhões de anos, muito antes da aparição dos primeiros hominídeos na Terra."
+        },
+        {
+          "letra": "E",
+          "texto": "as evidências paleontológicas indicam que as fêmeas de Tiranossauros Rex não se afastavam de seus ovos, já que eram animais domésticos."
+        }
+      ],
+      "correta": "D",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2026/2026-1/q-014-p08.png",
+          "width": 1026,
+          "height": 382,
+          "pagina": 8,
+          "bbox": [
+            35.0,
+            315.0,
+            548.0,
+            506.0
+          ],
+          "alt": "Tirinha do Piteco, de Maurício de Sousa, em que o personagem encontra um ovo de dinossauro rachando e vê nascer um filhote que o acompanha com corações.",
+          "caption": "Tirinha do Piteco (Maurício de Sousa) — caderno ETEC 2026/1, página 8."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          8
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2026-1-q015": {
       "id": "etec-2026-1-q015",
       "numero": 15,
@@ -426,6 +768,197 @@
         "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
         "paginas": [
           9
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q017": {
+      "id": "etec-2026-1-q017",
+      "numero": 17,
+      "enunciado": "Alfred Wegener foi um climatologista alemão que desenvolveu a teoria da Deriva Continental, apresentada numa palestra proferida em 1912. Em 1915, publicou o seu livro A origem dos Continentes e dos Oceanos, em que a ideia fundamental consistia no fato de que os continentes estiveram todos unidos no passado, constituindo um continente único, o supercontinente Pangeia, rodeado pelo oceano Pantalassa. Posteriormente, o continente Pangeia sofreu fragmentações sucessivas, o que originou diferentes continentes que se deslocaram até às posições atuais. Este conjunto de ideias ficou conhecido como a teoria da Deriva Continental. <https://tinyurl.com/mvvcbjn7> Acesso em: 29.03.2025. Adaptado. Um dos argumentos de Wegener que fundamenta sua teoria é de base paleontológica e se respalda na existência de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "água doce presente em todos os continentes."
+        },
+        {
+          "letra": "B",
+          "texto": "formações geomorfológicas similares em continentes diferentes."
+        },
+        {
+          "letra": "C",
+          "texto": "fósseis idênticos encontrados em continentes hoje afastados."
+        },
+        {
+          "letra": "D",
+          "texto": "destroços de navios localizados ao longo das costas oceânicas."
+        },
+        {
+          "letra": "E",
+          "texto": "justaposição entre as linhas de costa da Ásia e da América do Sul."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          9
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q018": {
+      "id": "etec-2026-1-q018",
+      "numero": 18,
+      "enunciado": "A Terra pode ser considerada um grande ímã, em que o polo Norte magnético está próximo ao polo Sul geográfico e, por sua vez, o polo Sul magnético está próximo ao polo Norte geográfico. Diversos animais, como as aves, possuem uma característica denominada magnetorrecepção, que é a capacidade de perceber o campo geomagnético. Isso permite ao animal orientar-se durante o voo em relação à sua localização (altitude, direção e sentido de deslocamento). Essa percepção do campo geomagnético pode ocorrer por diferentes mecanismos, como glândulas, células e/ou proteínas. Suponha que uma ave com essa capacidade migre diretamente do Canadá até o Brasil. Nessas condições, é correto afirmar que a ave",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se desloca de uma posição próxima ao polo Sul magnético no sentido do polo Sul geográfico."
+        },
+        {
+          "letra": "B",
+          "texto": "se desloca em trajetória retilínea traçada pelas linhas de campo geográfico."
+        },
+        {
+          "letra": "C",
+          "texto": "se desloca em uma trajetória paralela às linhas latitudinais."
+        },
+        {
+          "letra": "D",
+          "texto": "usa glândulas, células ou proteínas como bússolas elétricas."
+        },
+        {
+          "letra": "E",
+          "texto": "usam o sistema de geoposicionamento denominado GPS."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          10
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q019": {
+      "id": "etec-2026-1-q019",
+      "numero": 19,
+      "enunciado": "As aves conhecidas como pisco-de-peito-ruivo, ao migrarem, sempre conseguem retornar ao exato ponto de onde partiram, pois conseguem perceber o campo magnético da Terra que, próximo a sua superfície, tem densidade média de fluxo magnético estimada de 50 µT — cerca de um centésimo da força de um ímã de geladeira. <https://tinyurl.com/y43dyu6j> Acesso em: 05.04.2025. Adaptado. Sabendo que 1 µT = 1 × 10⁻⁶ T, assinale a alternativa que apresenta corretamente, em notação científica, a densidade média de fluxo magnético de um imã de geladeira, em T.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5,0 × 10⁻⁹"
+        },
+        {
+          "letra": "B",
+          "texto": "0,5 × 10⁻⁶"
+        },
+        {
+          "letra": "C",
+          "texto": "5,0 × 10⁻⁶"
+        },
+        {
+          "letra": "D",
+          "texto": "0,5 × 10⁻³"
+        },
+        {
+          "letra": "E",
+          "texto": "5,0 × 10⁻³"
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          10
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q020": {
+      "id": "etec-2026-1-q020",
+      "numero": 20,
+      "enunciado": "O domínio morfoclimático do Cerrado abriga diversas espécies da fauna. Somente de aves, são estimadas quase 900 espécies. Porém, apenas cerca de 40 espécies são endêmicas, ou seja, ocorrem apenas em seu domínio. Isso se deve ao fato de o Cerrado abrigar diversas aves migratórias. O beija-flor-preto é uma ave característica da Mata Atlântica, mas que migra para o interior do país, visitando as flores do Cerrado. <https://tinyurl.com/m5p2ryrw> Acesso em: 06.04.2025. Adaptado. Com base no mapa, se, por ventura, um beija-flor-preto migrar de uma área de Mata Atlântica, localizada no estado de Sergipe, para uma área de Cerrado, localizada no estado de Goiás, ele voará no sentido",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Noroeste."
+        },
+        {
+          "letra": "B",
+          "texto": "Nordeste."
+        },
+        {
+          "letra": "C",
+          "texto": "Sudoeste."
+        },
+        {
+          "letra": "D",
+          "texto": "Sudeste."
+        },
+        {
+          "letra": "E",
+          "texto": "Leste. Leia o trecho da canção Passaredo, de Chico Buarque de Hollanda e Francis Hime, para responder às questões de 21 a 24. 1 Ei, quero-quero Oi, tico-tico Anum, pardal, chapim Xô, cotovia Xô, ave-fria 6 Xô, pescador-martim Some, rolinha Anda, andorinha Te esconde, bem-te-vi Voa, bicudo 11 Voa, sanhaço Vai, juriti Bico calado Muito cuidado Que o homem vem aí 16 O homem vem aí O homem vem aí. <https://tinyurl.com/3ucpw292> Acesso em: 10.04.2025. Adaptado."
+        }
+      ],
+      "correta": "C",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2026/2026-1/q-020-p11.png",
+          "width": 850,
+          "height": 752,
+          "pagina": 11,
+          "bbox": [
+            80.0,
+            212.0,
+            505.0,
+            588.0
+          ],
+          "alt": "Mapa político do Brasil com as siglas dos estados, destacando Sergipe (SE) no Nordeste e Goiás (GO) no Centro-Oeste, com escala gráfica de 0 a 1000 km e seta indicando o Norte.",
+          "caption": "Mapa político do Brasil da Questão 20 — caderno ETEC 2026/1, página 11."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          11
         ],
         "colunas": 1,
         "gabaritoConferido": true,
@@ -713,6 +1246,50 @@
       },
       "motivos": []
     },
+    "etec-2026-1-q027": {
+      "id": "etec-2026-1-q027",
+      "numero": 27,
+      "enunciado": "Em algumas espécies de aves, o design das penas permite alterar a trajetória da luz devido à presença de conjuntos de nanoestruturas semelhantes a cristais. Esse fenômeno é chamado iridescência ou coloração estrutural e está ligado a estruturas denominadas melanossomos. <https://tinyurl.com/3wc2mwes> Acesso em: 05.04.2025. Adaptado. Considere que as penas de um tipo de ave possui melanossomos cilíndricos cujo diâmetro mede 300 nm e altura 500 nm. Assinale a alternativa que apresenta a expressão matemática que deve ser multiplicada pelo número irracional π para calcular o volume desse melanossomo, em nm³.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "150² × 500"
+        },
+        {
+          "letra": "B",
+          "texto": "250² × 300"
+        },
+        {
+          "letra": "C",
+          "texto": "300² × 500"
+        },
+        {
+          "letra": "D",
+          "texto": "500² × 300"
+        },
+        {
+          "letra": "E",
+          "texto": "600² × 500"
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          14
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2026-1-q028": {
       "id": "etec-2026-1-q028",
       "numero": 28,
@@ -794,6 +1371,65 @@
         "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
         "paginas": [
           14
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q030": {
+      "id": "etec-2026-1-q030",
+      "numero": 30,
+      "enunciado": "O pH é uma escala de acidez para identificar o caráter ácido ou básico de uma solução. Esse caráter também pode ser identificado com o auxílio de um indicador ácido-base, que muda de cor em função da acidez da solução em análise. A figura representa a escala de pH e a coloração de um determinado indicador ácido-base. O suco gástrico, presente no estômago de humanos e de muitos animais, é uma solução que auxilia na digestão dos alimentos e apresenta pH = 2. Podemos afirmar corretamente que, em presença de suco gástrico, o indicador apresentará cor",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "azul, pois se trata de uma solução de caráter básico."
+        },
+        {
+          "letra": "B",
+          "texto": "azul, pois se trata de uma solução de caráter ácido."
+        },
+        {
+          "letra": "C",
+          "texto": "verde, pois se trata de uma solução neutra."
+        },
+        {
+          "letra": "D",
+          "texto": "vermelha, pois se trata de uma solução de caráter ácido."
+        },
+        {
+          "letra": "E",
+          "texto": "vermelha, pois se trata de uma solução de caráter básico."
+        }
+      ],
+      "correta": "D",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2026/2026-1/q-030-p15.png",
+          "width": 540,
+          "height": 185,
+          "pagina": 15,
+          "bbox": [
+            155.0,
+            107.5,
+            425.0,
+            200.0
+          ],
+          "alt": "Escala de pH numerada de 0 a 14 indicando pH ácido (0 a 6, cor vermelha), neutro (7, cor verde) e pH básico (8 a 14, cor azul).",
+          "caption": "Escala de pH e coloração do indicador ácido-base — caderno ETEC 2026/1, página 15."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          15
         ],
         "colunas": 1,
         "gabaritoConferido": true,
@@ -986,6 +1622,50 @@
         "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
         "paginas": [
           16
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q035": {
+      "id": "etec-2026-1-q035",
+      "numero": 35,
+      "enunciado": "A hemoglobina é uma proteína presente no sangue de animais vertebrados. Ela contém ferro, que é responsável pelo transporte de oxigênio e é representado por: ⁵⁶₂₆Fe . Sobre esse elemento, é correto afirmar que apresenta",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "número de massa 56."
+        },
+        {
+          "letra": "B",
+          "texto": "número atômico 30."
+        },
+        {
+          "letra": "C",
+          "texto": "30 prótons."
+        },
+        {
+          "letra": "D",
+          "texto": "56 elétrons."
+        },
+        {
+          "letra": "E",
+          "texto": "26 nêutrons."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          17
         ],
         "colunas": 1,
         "gabaritoConferido": true,
@@ -1221,6 +1901,182 @@
       },
       "motivos": []
     },
+    "etec-2026-1-q041": {
+      "id": "etec-2026-1-q041",
+      "numero": 41,
+      "enunciado": "Durante a Idade Média, os mapas eram frequentemente adornados com representações de monstros marinhos. Essas criaturas refletiam tanto o medo quanto a fascinação pelo desconhecido. Além disso, eram utilizadas para ilustrar os perigos do mar e das terras inexploradas. Com o avanço da ciência e da exploração marítima, as representações de monstros marinhos nos mapas começaram a desaparecer. Estudos mais precisos e relatos confiáveis substituíram as lendas e as superstições. Além disso, a biologia marinha ajudou a desmistificar muitas dessas criaturas. Mapas posteriores focaram-se mais em precisão e detalhes geográficos. <https://tinyurl.com/2jaebfwu> Acesso em: 10.04.2025. Adaptado. A partir da leitura do texto, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os mapas da Idade Média retratavam as características monstruosas dos animais marinhos, demonstrando uma visão científica precisa em relação a esses seres e alertando para os perigos que representavam."
+        },
+        {
+          "letra": "B",
+          "texto": "a visão medieval sobre os animais marinhos era determinada por medo e superstição, e foi substituída pelo olhar científico na medida em que avançaram as expedições marítimas e os conhecimentos sobre biologia marinha."
+        },
+        {
+          "letra": "C",
+          "texto": "a fascinação pelo desconhecido evitou que os europeus da Idade Média se dedicassem ao estudo sistemático dos animais marinhos e impediu que essas criaturas fossem estudadas até a contemporaneidade."
+        },
+        {
+          "letra": "D",
+          "texto": "a cartografia medieval se baseou em relatos confiáveis para produzir mapas precisos em que as representações de monstros marinhos desmistificavam essas criaturas."
+        },
+        {
+          "letra": "E",
+          "texto": "o objetivo da cartografia é alertar os navegantes para os perigos do desconhecido, evitando os deslocamentos por mar, habitat ocupado por monstros marinhos."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          19
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q042": {
+      "id": "etec-2026-1-q042",
+      "numero": 42,
+      "enunciado": "Uma das formas de participar ativamente da sociedade como cidadão responsável é impedir a propagação de desinformação causada por fake news. Certa vez, uma jovem recebeu, por uma de suas mídias sociais, uma mensagem, reproduzida exatamente como foi divulgada, que afirmava: Fenômeno do equinócio nos atingirá nos próximos 5 dias e trará calor ao Brasil. Vamos ficar atentos! O fenômeno do Equinócio nos afetará nos próximos 5 dias. Permaneça com os animais dentro de casa, especialmente a partir das 11h. Às 16h, todos os dias, a temperatura irá flutuar e pode atingir 40 graus Celsius. Isso pode causar desidratação e insolação facilmente. Este fenômeno é devido ao fato de que o Sol está diretamente acima do equador. Para reconhecer a mensagem como fake news, a jovem recorreu aos conhecimentos de Ciências da Natureza vistos na escola. Assinale a alternativa que identifica corretamente o conceito científico que evidencia o erro da fake news.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O equinócio provoca ondas de calor intenso em países localizados ao Sul da linha do Equador, sendo necessário se abrigar para evitar queimaduras solares."
+        },
+        {
+          "letra": "B",
+          "texto": "O fato de o Sol estar sobre o Equador faz com que a radiação solar se concentre em todo o Brasil, justificando a previsão de 40 °C às 16 h."
+        },
+        {
+          "letra": "C",
+          "texto": "O equinócio está relacionado à inclinação do eixo da Terra e se caracteriza pelo fato de o dia e a noite terem o mesmo período com duração de 12 horas, portanto, não é responsável direto por ondas de calor."
+        },
+        {
+          "letra": "D",
+          "texto": "As temperaturas de 40 °C são previsíveis durante o equinócio porque ocorre aumento da atividade solar sobre o hemisfério sul nessa época."
+        },
+        {
+          "letra": "E",
+          "texto": "A recomendação de ficar em casa durante o equinócio é cientificamente válida, pois a energia solar atinge níveis perigosos entre 11 h e 17 h nesses dias."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          19
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q043": {
+      "id": "etec-2026-1-q043",
+      "numero": 43,
+      "enunciado": "Para garantir o equilíbrio entre o número de animais e o alimento disponível, os pecuaristas podem utilizar um indicador chamado taxa de lotação que auxilia na análise do número de unidades animais (UA) que uma área, em hectares (ha), pode sustentar com o alimento disponível. Sabe-se que 1 UA equivale a 450 kg de massa animal. Essa medida é utilizada, pois os animais podem apresentar massas e consumos diferentes, sobretudo devido às diversas fases da vida que os animais no pasto têm. Para determinar a quantidade de UAs que uma propriedade possui, deve-se dividir a massa total dos animais que irão ocupar a área por 450 kg. Além disso, a fórmula para calcular o total de UA em uma área é dada por: TOTAL DE UA = (ÁREA) × (TAXA DE LOTAÇÃO) Fonte dos dados: <https://tinyurl.com/9x4rwau2> Acesso em: 05.04.2025. Suponha que, em uma fazenda, sejam criados 900 animais com massa média de 250 kg, em uma área de 100 ha. Com base nas informações apresentadas, determine a taxa de lotação dessa área em UA/ha.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,5"
+        },
+        {
+          "letra": "B",
+          "texto": "5,0"
+        },
+        {
+          "letra": "C",
+          "texto": "7,5"
+        },
+        {
+          "letra": "D",
+          "texto": "12,5"
+        },
+        {
+          "letra": "E",
+          "texto": "18,0"
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          20
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q044": {
+      "id": "etec-2026-1-q044",
+      "numero": 44,
+      "enunciado": "O Brasil é o maior exportador de carne bovina do mundo, responsável por quase um quinto do total das exportações globais desse produto. Com mais de 230 milhões de cabeças de gado, o Brasil possui o segundo maior rebanho bovino do mundo cuja criação é, em grande parte, feita no pasto. Juntos, os nove estados que formam a Amazônia brasileira possuem quase 40% do rebanho nacional de bovinos. Inúmeros estudos sobre a dinâmica do desmatamento documentam que grande parte das áreas de floresta desmatadas na Amazônia é transformada em pastagem. <https://tinyurl.com/2znvdsnb> Acesso em: 30.03.2025. Adaptado. A partir do texto, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Brasil ainda precisa importar grande parte da carne consumida pelo mercado interno, mesmo possuindo o maior rebanho bovino de corte do mundo, pois o alto valor do dólar inibe as exportações desse produto."
+        },
+        {
+          "letra": "B",
+          "texto": "a expansão da fronteira agrícola para o cultivo de feijão, de trigo e de arroz, cereais utilizados como fonte de alimentação para o gado de corte, é a maior responsável pelo desmatamento verificado na Amazônia brasileira."
+        },
+        {
+          "letra": "C",
+          "texto": "a criação de gado é uma das principais causas do desmatamento no Brasil, principalmente na Amazônia, contribuindo para as mudanças climáticas, pois as florestas são importantes no sequestro de carbono."
+        },
+        {
+          "letra": "D",
+          "texto": "o Brasil ainda não conseguiu estancar o processo de desmatamento causado pela criação de gado de corte, principalmente na Amazônia brasileira, embora seja responsável por 50% das exportações mundiais de carne bovina."
+        },
+        {
+          "letra": "E",
+          "texto": "o estado do Amazonas, dentre as unidades da Federação localizadas na Amazônia Legal, concentra pouco mais de 40% do rebanho nacional de bovinos, tornando esse estado, em termos percentuais, o campeão brasileiro em áreas florestais desmatadas."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          20
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2026-1-q045": {
       "id": "etec-2026-1-q045",
       "numero": 45,
@@ -1258,6 +2114,139 @@
         "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
         "paginas": [
           21
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q046": {
+      "id": "etec-2026-1-q046",
+      "numero": 46,
+      "enunciado": "A origem dos zoológicos, como os conhecemos hoje, está diretamente ligada ao Imperialismo dos séculos XVIII e XIX, quando grandes impérios levavam animais exóticos de suas colônias para exibição na Europa, simbolizando não apenas a dominação de territórios, mas também o controle sobre a natureza. Milhões de pessoas visitavam zoológicos para ver criaturas exóticas que despertavam curiosidade e entretenimento. Essa exibição era tanto uma forma de lazer, quanto uma expressão de poder, em que a fauna de terras distantes estava à mercê dos colonizadores. Posteriormente, muitos zoológicos foram criados com intenções conservacionistas, especialmente no que tange à preservação de espécies nativas, ressaltando o papel que essas instituições têm desempenhado em termos de conservação e educação. <https://tinyurl.com/39ebfr2u> Acesso em: 10.04.2025. Adaptado. O processo histórico referido no texto, que explica o contexto de surgimento dos zoológicos modernos, é caracterizado por",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma revolução cultural ocorrida nos países da Europa, que levou os governos a adotar políticas educacionais rígidas e universalizantes, com o objetivo de preparar a juventude para as transformações que ocorreriam no século XX."
+        },
+        {
+          "letra": "B",
+          "texto": "uma política de entretenimento, também conhecida como “política de pão e circo”, voltada ao aprimoramento do repertório cultural dos colonos, para que superassem os males que os afligiam."
+        },
+        {
+          "letra": "C",
+          "texto": "uma política de expansão territorial, econômica, política e cultural de países europeus sobre outros continentes, também conhecida como neocolonialismo."
+        },
+        {
+          "letra": "D",
+          "texto": "uma forma de governo absolutista, em que todo o poder se concentrava nas mãos do rei e que desconsiderava as necessidades materiais imediatas de seus súditos."
+        },
+        {
+          "letra": "E",
+          "texto": "uma forma de governo democrática, que pressupunha a divisão do poder em Executivo, Legislativo e Judiciário e dava grande ênfase ao desenvolvimento científico e cultural da população europeia."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          21
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q047": {
+      "id": "etec-2026-1-q047",
+      "numero": 47,
+      "enunciado": "O único santuário de elefantes da América Latina fica no Brasil, no município de Chapada dos Guimarães, no Mato Grosso. É mantido pela Associação Santuário de Elefantes Brasil (SEB), uma organização da sociedade civil, sem fins lucrativos, que resgata elefantes cativos em situação de risco, sejam eles mantidos em circos, zoológicos ou propriedades privadas, oferecendo-lhes o espaço, as condições e os cuidados necessários para que possam se recuperar física e emocionalmente dos anos passados em cativeiro. Em razão da criação do Santuário, as áreas, que antes eram utilizadas para pastagem, estão em plena regeneração e recomposição. Esse processo acaba atraindo outros animais que estavam sumindo do local em razão da degradação ambiental. <https://tinyurl.com/9a5v7e32> Acesso em: 06.04.2025. Adaptado. Para os seres humanos, a existência do santuário é importante, pois ajuda a",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reconectar as pessoas com a atividade circense, que não existe mais no território nacional em função de uma lei federal que impede a utilização de animais em seus espetáculos."
+        },
+        {
+          "letra": "B",
+          "texto": "inspirar novas ações voltadas para incrementar o aumento do número de elefantes para suprir a ausência desses animais nos zoológicos privados brasileiros."
+        },
+        {
+          "letra": "C",
+          "texto": "compreender que os elefantes são dignos de respeito, mesmo sendo responsáveis pelo desmatamento de amplos espaços naturais do Santuário."
+        },
+        {
+          "letra": "D",
+          "texto": "promover a empatia e o respeito pelos elefantes, incentivando as pessoas a se preocuparem com o bem-estar desses e de outros animais."
+        },
+        {
+          "letra": "E",
+          "texto": "motivar as pessoas a se engajarem em ações que permitam a utilização de elefantes em eventos públicos e privados."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          22
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2026-1-q048": {
+      "id": "etec-2026-1-q048",
+      "numero": 48,
+      "enunciado": "O Projeto Tartarugas Marinhas (TAMAR), que se dedica à proteção das tartarugas marinhas no Brasil, nasceu em 1980. Desde o início, os pesquisadores do projeto perceberam que, para proteger as tartarugas, era preciso envolver e cuidar das pessoas. Pescadores, que antes da chegada do Projeto consumiam tartarugas marinhas e ovos como recurso alimentar ou os vendiam, foram convidados a trabalhar formalmente na proteção, pois sabiam como encontrar a desova da tartaruga sem estragar os ovos ou qual a melhor época para vê-las na praia, dentre outras informações fundamentais para as atividades de conservação. As atividades de proteção e manejo trazidas pelo TAMAR buscam dialogar com as práticas e o conhecimento tradicionais. Espaços eficientes de aprendizagem e capacitação foram abertos naturalmente, subvertendo uma realidade anterior marcada pela falta de informação sobre as tartarugas marinhas. O compromisso em manter a própria comunidade engajada na ação educadora mais ampla envolve gerações de famílias e o meio ambiente para além das tartarugas, incluindo questões de cidadania e a preocupação constante com a qualidade ambiental do lugar onde vivem. A relação de trabalho estabelecida, as mudanças culturais gerais, a capacitação e os resultados positivos para a conservação colaboraram e continuam a colaborar com as mudanças de comportamento em relação à proteção necessária às tartarugas e ao seu habitat. <https://tinyurl.com/msdbmp3z> Acesso em: 30/04/2025. A partir da leitura do texto, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a necessidade de preservação ambiental inviabiliza a manutenção das culturas e os modos de vida das comunidades pescadoras."
+        },
+        {
+          "letra": "B",
+          "texto": "o projeto TAMAR capacita os membros das comunidades tradicionais para a pesca, o comércio e o consumo das tartarugas como recurso alimentar."
+        },
+        {
+          "letra": "C",
+          "texto": "é necessário convidar os pescadores a se retirarem de seus territórios, impedindo o contato entre humanos e animais para proteger as tartarugas marinhas do Brasil."
+        },
+        {
+          "letra": "D",
+          "texto": "o trabalho do TAMAR é bem-sucedido porque engaja as comunidades em ações de cidadania, respeitando as práticas e os conhecimentos locais."
+        },
+        {
+          "letra": "E",
+          "texto": "a capacitação e os resultados positivos para a conservação foram ineficazes na promoção das mudanças de comportamento necessárias à proteção das tartarugas e de seu habitat."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+        "gabaritoSha256": "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2026",
+        "paginas": [
+          22,
+          23
         ],
         "colunas": 1,
         "gabaritoConferido": true,

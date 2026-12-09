@@ -1,0 +1,7 @@
+# Contraste, fontes oficiais e descoberta
+
+O [Color.js](https://github.com/color-js/color.js) foi usado na medição de contraste WCAG da barra de navegação. O mínimo calculado com o fundo antigo, a 95% de opacidade sobre preto, era 4,475:1. Com o fundo opaco da mesma paleta, o mínimo é 4,994:1. A medição cobriu três rotas, três larguras e dois pontos de rolagem. As setas decorativas do cabeçalho e da página inicial usam Lucide, que já faz parte do projeto.
+
+O [Lychee](https://github.com/lycheeverse/lychee) repetiu o teste com GET. Houve cinco timeouts em páginas do CPS, HTTP 403 na Vunesp e erro de certificado no portal antigo do IFAM. A atualização usa o catálogo oficial filtrado por cidade nas páginas da ETEC, indica o portal atual do IFAM em Materiais gratuitos e acrescenta o portal do vestibular da Unesp ao acervo. As fichas de escolas e os relatórios históricos continuam como referências. O catálogo oficial da ETEC abriu no navegador e apresentou o filtro por cidade.
+
+Uma busca pública localizou páginas do Gabaru. Na consulta de amostra “Onde consultar nota de corte do Vestibulinho ETEC por unidade, curso e turno?”, o Modo IA do Google incluiu um link do Gabaru para /nota-de-corte/etec. O resultado descreve uma consulta em 5 de dezembro de 2026. A verificação de URLs no índice e os indicadores de impressões e cliques dependem de acesso à propriedade no Search Console. A conta conectada não tinha acesso.

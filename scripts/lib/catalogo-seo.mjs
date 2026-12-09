@@ -26,6 +26,8 @@ export function buildPublicCatalog({catalog,books=[],previous,sourceDate,pageFin
  add('livros','/livros',bookMetadata,0.7,'weekly');
  // Página de venda da Apostila de Matemática ETEC (os capítulos exigem conta e ficam fora do índice).
  add('livros','/apostilas/matematica-etec',JSON.parse(readFileSync('content/apostilas/matematica-etec/indice.json','utf8')),0.9,'weekly');
+ const amostraCiencias = '/amostras/ciencias/amostra.html';
+ add('livros', amostraCiencias, readFileSync('public' + amostraCiencias, 'utf8'), 0.7);
  add('livros','/guia-etec',guideChapters,0.9,'weekly');
  for(const chapter of guideChapters)add('livros','/guia-etec/'+chapter.slug,chapter,0.8);
  return {version:1,origin:ORIGIN,books:bookMetadata,families};

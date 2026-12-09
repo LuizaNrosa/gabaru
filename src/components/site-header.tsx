@@ -1,17 +1,18 @@
 "use client";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Wordmark } from "@/components/logo";
 import { EM_CONSTRUCAO } from "@/lib/construcao";
 const links = [
+  ["Vestibulinho ETEC", "/etec"],
   ["Vestibulinhos", "/pre-vestibulinho"],
   ["Nota de corte", "/nota-de-corte"],
-  ["ENEM e vestibulares", "/pre-vestibular"],
-  ["Banco de questões", "/questoes"],
+  ["ENEM", "/pre-vestibular"],
+  ["Questões", "/questoes"],
   ["Livros", "/livros"],
   ["Videoaulas", "/videoaulas"],
-  ["Sobre", "/sobre"],
 ] as const;
 
 /** A seção está ativa quando a rota atual é ela mesma ou um filho. */
@@ -34,7 +35,7 @@ export function SiteHeader() {
         <div className="gb-announcement">
           Estamos construindo o Gabaru.{" "}
           <Link href="/provas">
-            Encontre sua prova e comece a treinar <span aria-hidden="true">→</span>
+            Encontre sua prova e comece a treinar <ArrowRight className="inline size-3" aria-hidden="true" />
           </Link>
         </div>
       )}
@@ -58,14 +59,14 @@ export function SiteHeader() {
           ))}
         </nav>
         <Link href="/login" className="gb-login">
-          Entrar <span aria-hidden="true">→</span>
+          Entrar <ArrowRight className="inline size-4" aria-hidden="true" />
         </Link>
         <button
           type="button"
           className="gb-menu-toggle"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
           aria-expanded={open}
-          aria-controls="gb-mobile-nav"
+          aria-controls={open ? "gb-mobile-nav" : undefined}
           onClick={() => setOpen(!open)}
         >
           {open ? "Fechar −" : "Menu +"}

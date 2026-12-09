@@ -1,5 +1,5 @@
 // © 2026 Luiza Nascimento Rosa. Todos os direitos reservados.
-export type BillingPlan='pix-30'|'pix-90'|'pix-365'|'cartao-mensal'|'cartao-anual';
+export type BillingPlan='pix-30'|'pix-90'|'pix-180'|'pix-365'|'cartao-mensal'|'cartao-semestral'|'cartao-anual';
 export type PlanConfig={id:BillingPlan;method:'pix'|'card';amountCents:number;days:number;months?:number};
 /** Produto avulso (compra única, sem prazo). O preço vive só no servidor: src/lib/loja/produtos.ts. */
 export type ProdutoId='apostila-matematica-etec';

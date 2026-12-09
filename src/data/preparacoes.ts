@@ -1,7 +1,7 @@
 export const preparacoes = {
   etec: {
     titulo: "ETEC",
-    detalhe: "Estudo voltado ao Vestibulinho das Escolas Técnicas Estaduais.",
+    detalhe: "Estudo voltado ao Vestibulinho ETEC: apostila das 10 provas resolvidas, apostila teórica e 50 vídeos.",
     acervo: "/provas/etec",
     linkAcervo: "Resolver provas da ETEC",
   },

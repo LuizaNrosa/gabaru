@@ -60,7 +60,7 @@ export default function CustoCursinhoEtecPage() {
           Consulta às páginas dos preparatórios em <time dateTime={checkedAt}>4 de dezembro de 2026</time>.
           As condições podem mudar. Confirme o valor final, a duração do acesso e as regras de cancelamento na fonte.
         </p>
-        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" role="region" aria-labelledby="custos-titulo" tabIndex={0}>
+        <div className="mt-6 overflow-x-auto rounded-lg border border-n2" role="region" aria-label="Tabela comparativa de custos" tabIndex={0}>
           <table className="w-full min-w-[640px] border-collapse text-left text-sm">
             <caption className="sr-only">Amostra de cursos para o Vestibulinho ETEC com preço, condições e fonte</caption>
             <thead className="bg-n1">
@@ -85,6 +85,7 @@ export default function CustoCursinhoEtecPage() {
         <h2 id="estudar-titulo" className="gb-section-title">Como começar de graça</h2>
         <p className="mt-3 max-w-2xl text-n5">Resolva uma prova anterior, confira o gabarito e anote os temas em que errou. Se você precisa de horários fixos, aulas ao vivo ou acompanhamento, considere esses serviços ao comparar os cursinhos.</p>
         <div className="gb-actions">
+          <Link href="/etec#planos-etec" className="gb-text-link">Ver planos Gabaru ETEC (1, 6 e 12 meses)</Link>
           <Link href="/provas/etec" className="gb-button">Consultar provas da ETEC</Link>
           <Link href="/nota-de-corte/etec" className="gb-text-link">Consultar notas de corte</Link>
         </div>

@@ -36,12 +36,12 @@ const opcoes: Record<Tipo, Opcao[]> = {
     { id: "ifba", nome: "IFBA", treino: "/provas/ifba" },
   ],
   enem: [
-    { id: "enem-sisu", nome: "ENEM / Sisu", ferramenta: "/nota-de-corte/sisu", treino: "/provas/enem", detalhe: "Consulta disponível para a UFC na chamada regular de 2026; demais universidades em coleta." },
+    { id: "enem-sisu", nome: "ENEM / Sisu", ferramenta: "/nota-de-corte/sisu", treino: "/provas/enem", detalhe: "136 universidades em 26 estados no Sisu 2026, com pesos, notas mínimas e simulador." },
   ],
   vestibular: [
-    { id: "fuvest", nome: "FUVEST", ferramenta: "/nota-de-corte/fuvest", treino: "/provas/fuvest", detalhe: "Corte para a segunda fase por carreira e modalidade." },
-    { id: "unicamp", nome: "Unicamp", ferramenta: "/nota-de-corte/unicamp", treino: "/provas/unicamp", detalhe: "Convocação à segunda fase por curso e modalidade." },
-    { id: "unesp", nome: "Unesp", ferramenta: "/nota-de-corte/unesp", treino: "/provas/unesp", detalhe: "Corte para a segunda fase de 2026 por curso, cidade e modalidade." },
+    { id: "fuvest", nome: "FUVEST", ferramenta: "/nota-de-corte/fuvest", treino: "/provas/fuvest", detalhe: "Corte oficial 2027 e 2026 para a segunda fase por carreira e modalidade." },
+    { id: "unicamp", nome: "Unicamp", ferramenta: "/nota-de-corte/unicamp", treino: "/provas/unicamp", detalhe: "Convocação oficial 2027 à segunda fase por curso, grupo e PAAIS." },
+    { id: "unesp", nome: "Unesp", ferramenta: "/nota-de-corte/unesp", treino: "/provas/unesp", detalhe: "Corte oficial de 2027 e 2026 para a segunda fase por curso, turno, cidade e sistema." },
     { id: "uerj", nome: "UERJ", treino: "/provas/uerj" },
     { id: "uel", nome: "UEL", treino: "/provas/uel" },
   ],

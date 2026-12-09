@@ -5,10 +5,130 @@
   "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
   "esperadas": 50,
   "aceitas": {
+    "etec-2024-1-q001": {
+      "id": "etec-2024-1-q001",
+      "numero": 1,
+      "enunciado": "Leia o texto e o mapa para responder à questão.\n\nVocê sabe qual a diferença entre Amazônia Internacional, Bacia Amazônica, Bioma Amazônia, Região Norte do Brasil e Amazônia Legal?\nA Amazônia Internacional inclui todos os países que compartilham o Bioma Amazônia, inclusive o Brasil.\nA Bacia Amazônica é a maior bacia hidrográfica do mundo. Seu principal rio, o Amazonas, corta a região para desaguar no Oceano Atlântico, lançando ao mar milhões de litros d’água a cada segundo.\nO Bioma Amazônia é um dos ecossistemas mais importantes e diversificados do mundo. Ele é conhecido por sua floresta tropical densa, por seus rios extensos e seus animais. Entre suas características, inclui-se uma grande variedade de espécies de plantas e animais, muitas das quais não são encontradas em nenhum outro lugar do mundo. A Floresta Amazônica abriga mais de 40 000 espécies de plantas, cerca de 2 000 espécies de aves, 300 espécies de mamíferos e 2 500 espécies de peixes. Além disso, possui um clima quente e úmido, e a precipitação é abundante. Outro traço distintivo importante deste Bioma é a abundância de rios, sendo o Rio Amazonas o mais conhecido e o maior em volume de água do mundo. Ele é responsável por cerca de um quinto de toda a água doce do planeta.\nA Região Norte do Brasil é uma das cinco grandes regiões brasileiras definidas pelo Instituto Brasileiro de Geografia e Estatística (IBGE) e é composta por sete estados.\nA Amazônia Legal corresponde à área de atuação da Superintendência de Desenvolvimento da Amazônia (Sudam), estabelecida por lei, e tem, como um de seus objetivos, conservar o patrimônio natural, que inclui elementos ecológicos, históricos, geológicos e socioculturais. Essa área engloba a totalidade de oito estados (Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia, Roraima e Tocantins) e parte do Estado do Maranhão. A Amazônia Legal se estende além do Bioma Amazônia, englobando também parte do cerrado e do pantanal.\n\nCom base no texto e com o auxílio do mapa, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a Amazônia Internacional é administrada pelo Instituto Brasileiro de Geografia e Estatística (IBGE)."
+        },
+        {
+          "letra": "B",
+          "texto": "os estados da Região Norte do Brasil estão totalmente inseridos na Amazônia Legal."
+        },
+        {
+          "letra": "C",
+          "texto": "o estado do Maranhão, por pertencer à Região Norte, faz parte da Amazônia Legal."
+        },
+        {
+          "letra": "D",
+          "texto": "a bacia hidrográfica do Amazonas engloba todos os rios da América do Sul."
+        },
+        {
+          "letra": "E",
+          "texto": "o Bioma Amazônia se estende da Venezuela até o sul da Argentina."
+        }
+      ],
+      "correta": "B",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2024/2024-1/q-001-p02.png",
+          "width": 1225,
+          "height": 835,
+          "pagina": 2,
+          "bbox": [
+            44,
+            372,
+            534,
+            706
+          ],
+          "alt": "Mapa da América do Sul destacando a Amazônia Internacional em cinza e a Região Norte do Brasil (AC, AM, RR, RO, AP, PA e TO) contornada em preto espesso.",
+          "caption": "Mapa de delimitação da Região Norte e da Amazônia Internacional — caderno ETEC 2024/1, página 2."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          2,
+          3
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q002": {
+      "id": "etec-2024-1-q002",
+      "numero": 2,
+      "enunciado": "Leia o texto e o mapa para responder à questão.\n\nVocê sabe qual a diferença entre Amazônia Internacional, Bacia Amazônica, Bioma Amazônia, Região Norte do Brasil e Amazônia Legal?\nA Amazônia Internacional inclui todos os países que compartilham o Bioma Amazônia, inclusive o Brasil.\nA Bacia Amazônica é a maior bacia hidrográfica do mundo. Seu principal rio, o Amazonas, corta a região para desaguar no Oceano Atlântico, lançando ao mar milhões de litros d’água a cada segundo.\nO Bioma Amazônia é um dos ecossistemas mais importantes e diversificados do mundo. Ele é conhecido por sua floresta tropical densa, por seus rios extensos e seus animais. Entre suas características, inclui-se uma grande variedade de espécies de plantas e animais, muitas das quais não são encontradas em nenhum outro lugar do mundo. A Floresta Amazônica abriga mais de 40 000 espécies de plantas, cerca de 2 000 espécies de aves, 300 espécies de mamíferos e 2 500 espécies de peixes. Além disso, possui um clima quente e úmido, e a precipitação é abundante. Outro traço distintivo importante deste Bioma é a abundância de rios, sendo o Rio Amazonas o mais conhecido e o maior em volume de água do mundo. Ele é responsável por cerca de um quinto de toda a água doce do planeta.\nA Região Norte do Brasil é uma das cinco grandes regiões brasileiras definidas pelo Instituto Brasileiro de Geografia e Estatística (IBGE) e é composta por sete estados.\nA Amazônia Legal corresponde à área de atuação da Superintendência de Desenvolvimento da Amazônia (Sudam), estabelecida por lei, e tem, como um de seus objetivos, conservar o patrimônio natural, que inclui elementos ecológicos, históricos, geológicos e socioculturais. Essa área engloba a totalidade de oito estados (Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia, Roraima e Tocantins) e parte do Estado do Maranhão. A Amazônia Legal se estende além do Bioma Amazônia, englobando também parte do cerrado e do pantanal.\n\nA Amazônia Legal",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abrange todos os estados da Região Centro-Oeste do Brasil."
+        },
+        {
+          "letra": "B",
+          "texto": "localiza-se totalmente no hemisfério sul da Terra."
+        },
+        {
+          "letra": "C",
+          "texto": "engloba a maior parte do Bioma Amazônia."
+        },
+        {
+          "letra": "D",
+          "texto": "inclui todas as reservas indígenas existentes no Brasil."
+        },
+        {
+          "letra": "E",
+          "texto": "avança sobre o polígono das secas, no Nordeste brasileiro."
+        }
+      ],
+      "correta": "C",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2024/2024-1/q-001-p02.png",
+          "width": 1225,
+          "height": 835,
+          "pagina": 2,
+          "bbox": [
+            44,
+            372,
+            534,
+            706
+          ],
+          "alt": "Mapa da América do Sul destacando a Amazônia Internacional em cinza e a Região Norte do Brasil (AC, AM, RR, RO, AP, PA e TO) contornada em preto espesso.",
+          "caption": "Mapa de delimitação da Região Norte e da Amazônia Internacional — caderno ETEC 2024/1, página 2."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          2,
+          3
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2024-1-q003": {
       "id": "etec-2024-1-q003",
       "numero": 3,
-      "enunciado": "Apesar de ser um maciço florestal contínuo, a Floresta Amazônica, por sua grande extensão, é composta  por estratos, cada um com características que os diferenciam uns dos outros. Ela está subdivida em",
+      "enunciado": "Apesar de ser um maciço florestal contínuo, a Floresta Amazônica, por sua grande extensão, é composta por estratos, cada um com características que os diferenciam uns dos outros. Ela está subdivida em",
       "tabelas": [],
       "alternativas": [
         {
@@ -52,16 +172,16 @@
     "etec-2024-1-q004": {
       "id": "etec-2024-1-q004",
       "numero": 4,
-      "enunciado": "Considerando o tipo de vegetação, é correto afirmar que o Bioma Amazônia se caracteriza, principalmente,  por apresentar",
+      "enunciado": "Considerando o tipo de vegetação, é correto afirmar que o Bioma Amazônia se caracteriza, principalmente, por apresentar",
       "tabelas": [],
       "alternativas": [
         {
           "letra": "A",
-          "texto": "gramíneas e plantas arbustivas; árvores de pequeno e médio porte, com folhas transformadas em espinhos para diminuir a transpiração e caules suculentos que armazenam água."
+          "texto": "gramíneas e plantas arbustivas; árvores de pequeno e médio porte, com folhas transformadas em espinhos para diminuir a transpiração e caules suculentos que armazenam água."
         },
         {
           "letra": "B",
-          "texto": "plantas, que se desenvolvem em solos lamacentos e salgados, com troncos finos, cujas raízes se adaptam à fixação e se elevam à superfície para permitir a respiração."
+          "texto": "plantas, que se desenvolvem em solos lamacentos e salgados, com troncos finos, cujas raízes se adaptam à fixação e se elevam à superfície para permitir a respiração."
         },
         {
           "letra": "C",
@@ -69,11 +189,11 @@
         },
         {
           "letra": "D",
-          "texto": "árvores de médio e grande porte, com folhas largas e perenes; vários   tipos de flores e frutos; além de diversos tipos de arbustos, trepadeiras, cipós e planta epífitas."
+          "texto": "árvores de médio e grande porte, com folhas largas e perenes; vários tipos de flores e frutos; além de diversos tipos de arbustos, trepadeiras, cipós e planta epífitas."
         },
         {
           "letra": "E",
-          "texto": "gramíneas; plantas herbáceas; leguminosas; algumas árvores de pequeno porte; além da presença de matas ciliares e algumas árvores decíduas. 3     \t VESTIBULINHO 1o semestre | 2024     •"
+          "texto": "gramíneas; plantas herbáceas; leguminosas; algumas árvores de pequeno porte; além da presença de matas ciliares e algumas árvores decíduas."
         }
       ],
       "correta": "D",
@@ -93,10 +213,144 @@
       },
       "motivos": []
     },
+    "etec-2024-1-q005": {
+      "id": "etec-2024-1-q005",
+      "numero": 5,
+      "enunciado": "Leia a letra da Canção pra Amazônia, composta por Nando Reis e Carlos Rennó.\n\n1 Maior floresta tropical da Terra\n2 a toda hora sofre um duro golpe.\n3 Contra trator, corrente, motosserra,\n4 a bela flora clama em vão: “Me poupe!”\n5 Porém tem uma gente surda e cega\n6 para a beleza e o valor da mata,\n7 embora o mundo grite que já chega,\n8 pois é a vida que o desmate mata.\n9 Mais vasta ainda todavia é a devastação e o trauma:\n10 focos de fogo nos sufocam fauna, flora e até a alma.\n11 Amazônia!\n12 Razão de tanta insânia e tanta insônia!\n13 Objeto de omissão e ação errônea!\n14 É sem igual, sem plano B nem clone a\n15 Amazônia!\n[...]\n16 Dos povos da floresta sob pressão,\n17 o indígena, seu grande guardião,\n18 em comunhão com ela há milênios,\n19 nos últimos e trágicos decênios,\n20 vem vendo a mata sendo ameaçada\n21 e cada terra deles atacada\n22 por levas de peões de poderosos\n23 com planos de riqueza horrorosos.\n24 É invasão!, destruição!, ódio a quem são seus empecilhos!\n25 Eles não pensam no amanhã nem do planeta nem dos próprios filhos!\n(<https://tinyurl.com/wk2zp473> Acesso em: 16.08.2023. Adaptado.)\n\nSegundo a letra da canção,",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a falta de mobilização dos povos originários para proteger os biomas mencionados resulta do curto período de convivência com a floresta."
+        },
+        {
+          "letra": "B",
+          "texto": "a destruição da Floresta Amazônica gera prejuízos à vida animal e à vegetal, amenizando os impactos na vida e na cultura daqueles que a habitam."
+        },
+        {
+          "letra": "C",
+          "texto": "os povos originários aliaram-se recentemente aos guardiões da floresta, quando houve um recrudescimento trágico do desmatamento."
+        },
+        {
+          "letra": "D",
+          "texto": "a Amazônia é alvo de exploração pelo caráter único de suas riquezas, ação facilitada pela ausência de medidas efetivas de proteção."
+        },
+        {
+          "letra": "E",
+          "texto": "os ataques à Floresta Amazônica, além de esporádicos, acarretam consequências reversíveis e restritas à fauna local."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          4
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q006": {
+      "id": "etec-2024-1-q006",
+      "numero": 6,
+      "enunciado": "Leia a letra da Canção pra Amazônia, composta por Nando Reis e Carlos Rennó.\n\n1 Maior floresta tropical da Terra\n2 a toda hora sofre um duro golpe.\n3 Contra trator, corrente, motosserra,\n4 a bela flora clama em vão: “Me poupe!”\n5 Porém tem uma gente surda e cega\n6 para a beleza e o valor da mata,\n7 embora o mundo grite que já chega,\n8 pois é a vida que o desmate mata.\n9 Mais vasta ainda todavia é a devastação e o trauma:\n10 focos de fogo nos sufocam fauna, flora e até a alma.\n11 Amazônia!\n12 Razão de tanta insânia e tanta insônia!\n13 Objeto de omissão e ação errônea!\n14 É sem igual, sem plano B nem clone a\n15 Amazônia!\n[...]\n16 Dos povos da floresta sob pressão,\n17 o indígena, seu grande guardião,\n18 em comunhão com ela há milênios,\n19 nos últimos e trágicos decênios,\n20 vem vendo a mata sendo ameaçada\n21 e cada terra deles atacada\n22 por levas de peões de poderosos\n23 com planos de riqueza horrorosos.\n24 É invasão!, destruição!, ódio a quem são seus empecilhos!\n25 Eles não pensam no amanhã nem do planeta nem dos próprios filhos!\n(<https://tinyurl.com/wk2zp473> Acesso em: 16.08.2023. Adaptado.)\n\nSobre os recursos gramaticais utilizados na construção do texto, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os termos “porém” (v. 5), “pois” (v. 8) e “todavia” (v. 9) têm o mesmo sentido."
+        },
+        {
+          "letra": "B",
+          "texto": "os pronomes “seus” (v. 24) e “eles” (v. 25) se referem à mesma ideia, mencionada anteriormente no texto."
+        },
+        {
+          "letra": "C",
+          "texto": "os dois-pontos, utilizados nos versos 4 e 9, introduzem uma justificativa para os fatos apresentados."
+        },
+        {
+          "letra": "D",
+          "texto": "o vocábulo “que”, nos versos 7 e 8, retoma “mundo” e “vida” respectivamente."
+        },
+        {
+          "letra": "E",
+          "texto": "os pronomes “seu” (v. 17) e “deles” (v. 21) antecipam uma informação posteriormente apresentada no texto."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          4,
+          5
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q007": {
+      "id": "etec-2024-1-q007",
+      "numero": 7,
+      "enunciado": "Leia a letra da Canção pra Amazônia, composta por Nando Reis e Carlos Rennó.\n\n1 Maior floresta tropical da Terra\n2 a toda hora sofre um duro golpe.\n3 Contra trator, corrente, motosserra,\n4 a bela flora clama em vão: “Me poupe!”\n5 Porém tem uma gente surda e cega\n6 para a beleza e o valor da mata,\n7 embora o mundo grite que já chega,\n8 pois é a vida que o desmate mata.\n9 Mais vasta ainda todavia é a devastação e o trauma:\n10 focos de fogo nos sufocam fauna, flora e até a alma.\n11 Amazônia!\n12 Razão de tanta insânia e tanta insônia!\n13 Objeto de omissão e ação errônea!\n14 É sem igual, sem plano B nem clone a\n15 Amazônia!\n[...]\n16 Dos povos da floresta sob pressão,\n17 o indígena, seu grande guardião,\n18 em comunhão com ela há milênios,\n19 nos últimos e trágicos decênios,\n20 vem vendo a mata sendo ameaçada\n21 e cada terra deles atacada\n22 por levas de peões de poderosos\n23 com planos de riqueza horrorosos.\n24 É invasão!, destruição!, ódio a quem são seus empecilhos!\n25 Eles não pensam no amanhã nem do planeta nem dos próprios filhos!\n(<https://tinyurl.com/wk2zp473> Acesso em: 16.08.2023. Adaptado.)\n\nNa letra dessa canção, ocorre",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "metáfora no trecho “contra trator, corrente, motosserra”, verso 03, pois os objetos listados simbolizam a superação da floresta contra as ameaças externas."
+        },
+        {
+          "letra": "B",
+          "texto": "antítese entre “beleza” e “valor”, verso 6, pois são termos de sentido oposto."
+        },
+        {
+          "letra": "C",
+          "texto": "paronomásia no excerto “tanta insânia e tanta insônia”, verso 12, pois se aproximam termos com sons semelhantes e sentidos diferentes."
+        },
+        {
+          "letra": "D",
+          "texto": "paradoxo em “nos últimos e trágicos decênios”, verso 19, pois o conceito de “trágico” anula a ideia de novidade, expressa pelo termo “últimos”."
+        },
+        {
+          "letra": "E",
+          "texto": "personificação na passagem “eles não pensam”, verso 25, pois se atribui a capacidade de pensar a seres inanimados."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          4,
+          5
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2024-1-q008": {
       "id": "etec-2024-1-q008",
       "numero": 8,
-      "enunciado": "Nos rios que cortam a Floresta Amazônica, são encontradas várias espécies de vertebrados, como, por  exemplo, o pirarucu, o poraquê (peixe elétrico), a arraia (ou raia), o tucunaré, o peixe-boi e o boto-cor-de-rosa.  Este último é conhecido por ser personagem de uma lenda do folclore brasileiro. Com relação a todos os animais citados, é correto afirmar que",
+      "enunciado": "Nos rios que cortam a Floresta Amazônica, são encontradas várias espécies de vertebrados, como, por exemplo, o pirarucu, o poraquê (peixe elétrico), a arraia (ou raia), o tucunaré, o peixe-boi e o boto-cor-de-rosa. Este último é conhecido por ser personagem de uma lenda do folclore brasileiro. Com relação a todos os animais citados, é correto afirmar que",
       "tabelas": [],
       "alternativas": [
         {
@@ -109,7 +363,7 @@
         },
         {
           "letra": "C",
-          "texto": "dependem de oxigênio, que é usado na oxidação de moléculas orgânicas, como a glicose, a fim de obter energia."
+          "texto": "dependem de oxigênio, que é usado na oxidação de moléculas orgânicas, como a glicose, a fim de obter energia."
         },
         {
           "letra": "D",
@@ -117,7 +371,7 @@
         },
         {
           "letra": "E",
-          "texto": "possuem bexiga natatória, que é um órgão responsável pela manutenção do equilíbrio hidrostático. 5     \t VESTIBULINHO 1o semestre | 2024     •"
+          "texto": "possuem bexiga natatória, que é um órgão responsável pela manutenção do equilíbrio hidrostático."
         }
       ],
       "correta": "C",
@@ -137,10 +391,421 @@
       },
       "motivos": []
     },
+    "etec-2024-1-q009": {
+      "id": "etec-2024-1-q009",
+      "numero": 9,
+      "enunciado": "Leia o texto.\n\nCom cerca de 670 milhões de hectares (de acordo com World Wildlife Fund - Brasil, WWF-Brasil), a maior floresta tropical do mundo é a Amazônica que se estende por vários países. Contudo, a maior parte dessa floresta, cerca de 60 %, está em território brasileiro.\nDevido a essa dimensão, a Floresta Amazônica brasileira poderia movimentar um mercado com potencial para financiar a proteção de toda a sua área: o mercado de crédito de carbono. Ele funciona da seguinte forma: os países que reduzem ou deixam de emitir gases do efeito estufa geram créditos negociáveis, os quais podem ser adquiridos, como forma de compensação, por empresas ou outros países emissores desses gases em excesso.\nUma tonelada de dióxido de carbono que deixa de ser emitido equivale a 1 crédito de carbono, enquanto a mesma quantidade de metano equivale a 21 créditos. Estima-se que 1 hectare de floresta gere 30 créditos de carbono e que a humanidade emite 40 bilhões de toneladas de dióxido de carbono por ano.\nNa prática, esses créditos podem ser uma ferramenta para facilitar o financiamento de projetos socioambientais. De acordo com pesquisas, esse mercado cresceu 250 % em 5 anos.\n\nDe acordo com o texto, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a floresta Amazônica brasileira tem 670 milhões de hectares."
+        },
+        {
+          "letra": "B",
+          "texto": "a maior floresta tropical do mundo está localizada totalmente em território brasileiro."
+        },
+        {
+          "letra": "C",
+          "texto": "o Brasil pode comprar créditos de carbono para custear a Floresta Amazônica."
+        },
+        {
+          "letra": "D",
+          "texto": "países que emitem gases do efeito estufa em excesso podem adquirir créditos de carbono como forma de compensação."
+        },
+        {
+          "letra": "E",
+          "texto": "cada tonelada de gases do efeito estufa não emitida, como dióxido de carbono e metano, equivale a 1 crédito de carbono."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q010": {
+      "id": "etec-2024-1-q010",
+      "numero": 10,
+      "enunciado": "Leia o texto.\n\nCom cerca de 670 milhões de hectares (de acordo com World Wildlife Fund - Brasil, WWF-Brasil), a maior floresta tropical do mundo é a Amazônica que se estende por vários países. Contudo, a maior parte dessa floresta, cerca de 60 %, está em território brasileiro.\nDevido a essa dimensão, a Floresta Amazônica brasileira poderia movimentar um mercado com potencial para financiar a proteção de toda a sua área: o mercado de crédito de carbono. Ele funciona da seguinte forma: os países que reduzem ou deixam de emitir gases do efeito estufa geram créditos negociáveis, os quais podem ser adquiridos, como forma de compensação, por empresas ou outros países emissores desses gases em excesso.\nUma tonelada de dióxido de carbono que deixa de ser emitido equivale a 1 crédito de carbono, enquanto a mesma quantidade de metano equivale a 21 créditos. Estima-se que 1 hectare de floresta gere 30 créditos de carbono e que a humanidade emite 40 bilhões de toneladas de dióxido de carbono por ano.\nNa prática, esses créditos podem ser uma ferramenta para facilitar o financiamento de projetos socioambientais. De acordo com pesquisas, esse mercado cresceu 250 % em 5 anos.\n\nConsidere os números destacados em negrito no texto (“40 bilhões” e “250 %”) e assinale a alternativa que apresenta, em notação científica, o seu produto.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,0 × 10¹⁴"
+        },
+        {
+          "letra": "B",
+          "texto": "1,0 × 10¹³"
+        },
+        {
+          "letra": "C",
+          "texto": "1,0 × 10¹²"
+        },
+        {
+          "letra": "D",
+          "texto": "1,0 × 10¹¹"
+        },
+        {
+          "letra": "E",
+          "texto": "1,0 × 10¹⁰"
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q011": {
+      "id": "etec-2024-1-q011",
+      "numero": 11,
+      "enunciado": "Leia o texto.\n\nCom cerca de 670 milhões de hectares (de acordo com World Wildlife Fund - Brasil, WWF-Brasil), a maior floresta tropical do mundo é a Amazônica que se estende por vários países. Contudo, a maior parte dessa floresta, cerca de 60 %, está em território brasileiro.\nDevido a essa dimensão, a Floresta Amazônica brasileira poderia movimentar um mercado com potencial para financiar a proteção de toda a sua área: o mercado de crédito de carbono. Ele funciona da seguinte forma: os países que reduzem ou deixam de emitir gases do efeito estufa geram créditos negociáveis, os quais podem ser adquiridos, como forma de compensação, por empresas ou outros países emissores desses gases em excesso.\nUma tonelada de dióxido de carbono que deixa de ser emitido equivale a 1 crédito de carbono, enquanto a mesma quantidade de metano equivale a 21 créditos. Estima-se que 1 hectare de floresta gere 30 créditos de carbono e que a humanidade emite 40 bilhões de toneladas de dióxido de carbono por ano.\nNa prática, esses créditos podem ser uma ferramenta para facilitar o financiamento de projetos socioambientais. De acordo com pesquisas, esse mercado cresceu 250 % em 5 anos.\n\nDe acordo com o texto, a quantidade de créditos de carbono gerada pela parte brasileira da Floresta Amazônica seria, aproximadamente, de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "402 milhões."
+        },
+        {
+          "letra": "B",
+          "texto": "402 bilhões."
+        },
+        {
+          "letra": "C",
+          "texto": "670 milhões."
+        },
+        {
+          "letra": "D",
+          "texto": "12 060 bilhões."
+        },
+        {
+          "letra": "E",
+          "texto": "12 060 milhões."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          6
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q012": {
+      "id": "etec-2024-1-q012",
+      "numero": 12,
+      "enunciado": "O mapa representa diferentes movimentos de ocupação de parte da América do Sul, cujo território foi disputado por Espanha e Portugal nos dois primeiros séculos da colonização europeia.\n\nDe acordo com a representação, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as missões jesuíticas não só demarcavam os limites entre as possessões espanhola e portuguesa, mas também garantiam a posse da Amazônia para a Espanha."
+        },
+        {
+          "letra": "B",
+          "texto": "a ocupação da América Portuguesa ocorreu na costa atlântica, em detrimento da região da Amazônia, que permaneceu despovoada até o final do século XVII."
+        },
+        {
+          "letra": "C",
+          "texto": "a integração da Amazônia ao território da colônia portuguesa está relacionada à presença de missões jesuíticas e de expedições para escravização de indígenas."
+        },
+        {
+          "letra": "D",
+          "texto": "as expedições de apresamento se estabeleceram na Amazônia Espanhola, e, de lá, partiram para o leste a fim de escravizar os indígenas que viviam na colônia portuguesa."
+        },
+        {
+          "letra": "E",
+          "texto": "a presença de missões jesuíticas portuguesas na Amazônia indica que essa região pertencia a Portugal, de acordo com os tratados internacionais vigentes no período colonial."
+        }
+      ],
+      "correta": "C",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2024/2024-1/q-012-p07.png",
+          "width": 1085,
+          "height": 1115,
+          "pagina": 7,
+          "bbox": [
+            70,
+            102,
+            504,
+            548
+          ],
+          "alt": "Mapa histórico intitulado Expedições Bandeirantes (1550-1720), mostrando a Linha de Tordesilhas, missões portuguesas (+), missões espanholas (estrelas) e rotas de expedições de apresamento de indígenas.",
+          "caption": "Mapa Expedições Bandeirantes (1550-1720) — caderno ETEC 2024/1, página 7."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          7
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q013": {
+      "id": "etec-2024-1-q013",
+      "numero": 13,
+      "enunciado": "Leia o texto.\n\nCurupira, Saci e Matinta Pereira, entre outras, são lendas folclóricas da Região Amazônica. Elas são ensinamentos e histórias repassados de geração a geração, de boca em boca, para transmitir valores, como respeitar a floresta e os seres que nela habitam.\nSobre o Curupira, indígenas relatam, por exemplo, que: “Ele é o guardião da floresta. Quando tem caçador mal-intencionado, ele começa a perseguir. O som que você ouve parece de tapas nas árvores, parece que ele vem com tudo pela floresta e você sente aquela força, aquela energia vindo, chegando perto”.\n(<https://tinyurl.com/yc82rne4> Acesso em: 05.08.2023. Adaptado.)\n\nSuponha que um caçador mal-intencionado seja perseguido pelo Curupira. Ele parte de um ponto P na floresta, caminha 6 km a leste e 16 km para sul, quando percebe que está em uma clareira. Para sair da floresta, ele então caminha 10 km para leste e 4 km para o norte, chegando ao acampamento A. Logo, é correto afirmar que a distância (em linha reta), em quilômetros, entre o ponto P e o acampamento A, é igual a",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18."
+        },
+        {
+          "letra": "B",
+          "texto": "20."
+        },
+        {
+          "letra": "C",
+          "texto": "26."
+        },
+        {
+          "letra": "D",
+          "texto": "28."
+        },
+        {
+          "letra": "E",
+          "texto": "32."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          8
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q014": {
+      "id": "etec-2024-1-q014",
+      "numero": 14,
+      "enunciado": "Leia o texto.\n\nCurupira, Saci e Matinta Pereira, entre outras, são lendas folclóricas da Região Amazônica. Elas são ensinamentos e histórias repassados de geração a geração, de boca em boca, para transmitir valores, como respeitar a floresta e os seres que nela habitam.\nSobre o Curupira, indígenas relatam, por exemplo, que: “Ele é o guardião da floresta. Quando tem caçador mal-intencionado, ele começa a perseguir. O som que você ouve parece de tapas nas árvores, parece que ele vem com tudo pela floresta e você sente aquela força, aquela energia vindo, chegando perto”.\n(<https://tinyurl.com/yc82rne4> Acesso em: 05.08.2023. Adaptado.)\n\nCom base no texto, o gênero textual abordado cumpre a função social de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "colocar em destaque a revolução promovida pela tecnologia digital, já que essa mudança padroniza e limita a forma de aprender do estudante."
+        },
+        {
+          "letra": "B",
+          "texto": "debater sobre os movimentos migratórios, cada vez maiores no nosso país, os quais prejudicam o surgimento de culturas novas na sociedade."
+        },
+        {
+          "letra": "C",
+          "texto": "discutir as mudanças no núcleo familiar devido à dedicação exclusiva dos responsáveis a atividades profissionais, prejudicando a comunicação com as gerações mais jovens."
+        },
+        {
+          "letra": "D",
+          "texto": "valorizar as identidades construídas ao longo do tempo, ao perceber que muitas pessoas passaram pelo mundo, deixando ensinamentos e experiências."
+        },
+        {
+          "letra": "E",
+          "texto": "visualizar as mudanças laborais, uma vez que está cada vez mais fácil conseguir um trabalho formal na área de caça, pesca e apreensão de animais em áreas protegidas."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          8
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q015": {
+      "id": "etec-2024-1-q015",
+      "numero": 15,
+      "enunciado": "Leia o texto.\n\nCurupira, Saci e Matinta Pereira, entre outras, são lendas folclóricas da Região Amazônica. Elas são ensinamentos e histórias repassados de geração a geração, de boca em boca, para transmitir valores, como respeitar a floresta e os seres que nela habitam.\nSobre o Curupira, indígenas relatam, por exemplo, que: “Ele é o guardião da floresta. Quando tem caçador mal-intencionado, ele começa a perseguir. O som que você ouve parece de tapas nas árvores, parece que ele vem com tudo pela floresta e você sente aquela força, aquela energia vindo, chegando perto”.\n(<https://tinyurl.com/yc82rne4> Acesso em: 05.08.2023. Adaptado.)\n\nDe acordo com o texto, os ensinamentos e as histórias dos povos da Região Amazônica são transmitidos por meio de fontes",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "escritas."
+        },
+        {
+          "letra": "B",
+          "texto": "iconográficas."
+        },
+        {
+          "letra": "C",
+          "texto": "materiais."
+        },
+        {
+          "letra": "D",
+          "texto": "orais."
+        },
+        {
+          "letra": "E",
+          "texto": "arqueológicas."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          8
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q016": {
+      "id": "etec-2024-1-q016",
+      "numero": 16,
+      "enunciado": "Leia o texto.\n\nUma das lendas folclóricas brasileiras narra a história de Naiá, uma jovem que amava a Lua (chamada de Jaci pelos tupis-guaranis) e sonhava que a deusa pudesse transformá-la em uma estrela. Até que, em uma noite, Naiá viu a imagem da deusa na superfície de um lago e, pensando que a Lua descera para se banhar, mergulhou ao seu encontro e se afogou. Jaci, comovida pelo sacrifício de Naiá, transformou-a na “Estrela das Águas”, planta aquática conhecida por suas grandes folhas flutuantes e de formato circular, chamada posteriormente de vitória-régia.\nÉ por isso que as flores brancas e perfumadas da vitória-régia só se abrem à noite, como uma forma de homenagear Jaci.\n\nA formação da imagem da Lua, vista por Naiá, é justificada pelo fenômeno óptico da",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "refração da luz, proveniente da Lua, no fundo do lago."
+        },
+        {
+          "letra": "B",
+          "texto": "ilusão de óptica criada pelo movimento das águas do lago."
+        },
+        {
+          "letra": "C",
+          "texto": "reflexão dos raios de luz, provenientes da Lua, pela superfície do lago."
+        },
+        {
+          "letra": "D",
+          "texto": "absorção dos raios de luz, provenientes da Lua, pela superfície do lago."
+        },
+        {
+          "letra": "E",
+          "texto": "projeção holográfica dos raios de luz, provenientes da Lua, na superfície do lago."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          9
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q017": {
+      "id": "etec-2024-1-q017",
+      "numero": 17,
+      "enunciado": "Leia o texto.\n\nUma das lendas folclóricas brasileiras narra a história de Naiá, uma jovem que amava a Lua (chamada de Jaci pelos tupis-guaranis) e sonhava que a deusa pudesse transformá-la em uma estrela. Até que, em uma noite, Naiá viu a imagem da deusa na superfície de um lago e, pensando que a Lua descera para se banhar, mergulhou ao seu encontro e se afogou. Jaci, comovida pelo sacrifício de Naiá, transformou-a na “Estrela das Águas”, planta aquática conhecida por suas grandes folhas flutuantes e de formato circular, chamada posteriormente de vitória-régia.\nÉ por isso que as flores brancas e perfumadas da vitória-régia só se abrem à noite, como uma forma de homenagear Jaci.\n\nA capacidade de flutuação das folhas da vitória-régia é resultado de diversas adaptações evolutivas para sobreviver em ambientes aquáticos: a forma circular contribui para que haja uma distribuição uniforme do peso e, principalmente, suas folhas têm uma série de compartimentos cheios de ar nos tecidos vegetais, o que as ajuda a manter sua flutuação. Essas adaptações podem ser comparadas ao uso de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pés de pato por mergulhadores."
+        },
+        {
+          "letra": "B",
+          "texto": "sinalizadores em barcos de passeio."
+        },
+        {
+          "letra": "C",
+          "texto": "toucas de natação por competidores olímpicos."
+        },
+        {
+          "letra": "D",
+          "texto": "coletes salva-vidas infláveis por pessoas que não sabem nadar."
+        },
+        {
+          "letra": "E",
+          "texto": "roupas de neoprene por surfistas durante as competições no mar."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          9
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2024-1-q018": {
       "id": "etec-2024-1-q018",
       "numero": 18,
-      "enunciado": "No final do século XIX, eclodiu uma rebelião no Acre, que se prolongou por alguns anos e, ante a ameaça  de uma intervenção direta do governo brasileiro, foi firmado o Tratado de Petrópolis entre os governos  da Bolívia e do Brasil, em 1903. Foi por isso que a Bolívia cedeu o território do Acre ao Brasil em troca  de dois milhões de libras esterlinas; e o governo brasileiro se comprometeu a construir a estrada de ferro  Madeira – Mamoré. Sobre esse estado da federação, é correto afirmar que nele se encontra o ponto",
+      "enunciado": "No final do século XIX, eclodiu uma rebelião no Acre, que se prolongou por alguns anos e, ante a ameaça de uma intervenção direta do governo brasileiro, foi firmado o Tratado de Petrópolis entre os governos da Bolívia e do Brasil, em 1903. Foi por isso que a Bolívia cedeu o território do Acre ao Brasil em troca de dois milhões de libras esterlinas; e o governo brasileiro se comprometeu a construir a estrada de ferro Madeira – Mamoré. Sobre esse estado da federação, é correto afirmar que nele se encontra o ponto",
       "tabelas": [],
       "alternativas": [
         {
@@ -161,7 +826,7 @@
         },
         {
           "letra": "E",
-          "texto": "mais meridional do território brasileiro, o Arroio Chuí. 9     \t VESTIBULINHO 1o semestre | 2024     •"
+          "texto": "mais meridional do território brasileiro, o Arroio Chuí."
         }
       ],
       "correta": "B",
@@ -181,10 +846,599 @@
       },
       "motivos": []
     },
+    "etec-2024-1-q019": {
+      "id": "etec-2024-1-q019",
+      "numero": 19,
+      "enunciado": "Leia o texto.\n\nHoje, os brancos acham que deveríamos imitá-los em tudo. Mas não é o que queremos. A meu ver, só poderemos nos tornar brancos no dia em que eles mesmos se transformarem em Yanomami. Sei também que se formos viver em suas cidades, seremos infelizes. Então, eles acabarão com a floresta e nunca mais deixarão nenhum lugar onde possamos viver longe deles. Não poderemos mais caçar, nem plantar nada. Nossos filhos vão passar fome.\n[...]\nEu não aprendi a pensar as coisas da floresta fixando os olhos em peles de papel. Vi-as de verdade. Não sou um ancião e ainda sei pouco. Entretanto, para que minhas palavras sejam ouvidas longe da floresta, fiz com que fossem desenhadas na língua dos brancos. Talvez assim eles afinal as entendam, e, depois deles, seus filhos, e, mais tarde ainda, os filhos de seus filhos.\n[...]\nÉ em virtude da lei de Omama* que não maltratamos a floresta, como fazem os brancos. Sabemos bem que, sem árvores, nada mais crescerá em sua terra endurecida e ardente. Comeremos o quê, então? Quem irá nos alimentar se não tivermos mais roças nem caça? Devemos defender nossa floresta para podermos comer mandioca e bananas quando temos a barriga vazia. Devemos também proteger seus rios, para podermos beber e pescar. Caso contrário, vão nos restar apenas córregos de água lamacenta cobertos de peixes mortos.\n(Kopenawa, Davi; Albert, Bruce. A queda do céu. Companhia das Letras. Edição do Kindle, pp. 89-90; 536-538; 1041. Adaptado. *divindade criadora do mundo segundo a mitologia Yanomami.)\n\nSegundo o texto,",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os anciões indígenas decidiram expor seus conhecimentos por meio de ideogramas devido à limitação cultural dos não indígenas."
+        },
+        {
+          "letra": "B",
+          "texto": "o povo Yanomami garante bem-estar social duradouro para as próximas gerações ao seguir os padrões de vida dos brancos."
+        },
+        {
+          "letra": "C",
+          "texto": "a exploração da caça e da pesca realizada pelos Yanomami é fruto do contato com o saber trazido pelos brancos colonizadores."
+        },
+        {
+          "letra": "D",
+          "texto": "a forma de divulgação da cultura dos povos originários para o restante da sociedade deve restringir-se à oralidade."
+        },
+        {
+          "letra": "E",
+          "texto": "o equilíbrio na relação entre natureza e homem é base e garantia da manutenção da cultura Yanomami."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          10
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q020": {
+      "id": "etec-2024-1-q020",
+      "numero": 20,
+      "enunciado": "Leia o texto.\n\nHoje, os brancos acham que deveríamos imitá-los em tudo. Mas não é o que queremos. A meu ver, só poderemos nos tornar brancos no dia em que eles mesmos se transformarem em Yanomami. Sei também que se formos viver em suas cidades, seremos infelizes. Então, eles acabarão com a floresta e nunca mais deixarão nenhum lugar onde possamos viver longe deles. Não poderemos mais caçar, nem plantar nada. Nossos filhos vão passar fome.\n[...]\nEu não aprendi a pensar as coisas da floresta fixando os olhos em peles de papel. Vi-as de verdade. Não sou um ancião e ainda sei pouco. Entretanto, para que minhas palavras sejam ouvidas longe da floresta, fiz com que fossem desenhadas na língua dos brancos. Talvez assim eles afinal as entendam, e, depois deles, seus filhos, e, mais tarde ainda, os filhos de seus filhos.\n[...]\nÉ em virtude da lei de Omama* que não maltratamos a floresta, como fazem os brancos. Sabemos bem que, sem árvores, nada mais crescerá em sua terra endurecida e ardente. Comeremos o quê, então? Quem irá nos alimentar se não tivermos mais roças nem caça? Devemos defender nossa floresta para podermos comer mandioca e bananas quando temos a barriga vazia. Devemos também proteger seus rios, para podermos beber e pescar. Caso contrário, vão nos restar apenas córregos de água lamacenta cobertos de peixes mortos.\n(Kopenawa, Davi; Albert, Bruce. A queda do céu. Companhia das Letras. Edição do Kindle, pp. 89-90; 536-538; 1041. Adaptado. *divindade criadora do mundo segundo a mitologia Yanomami.)\n\nTrecho sublinhado no texto: “Sei também que se formos viver em suas cidades, seremos infelizes. Então, eles acabarão com a floresta e nunca mais deixarão nenhum lugar onde possamos viver longe deles.”\n\nAssinale a alternativa que apresenta uma reescrita correta e coerente do trecho sublinhado no texto.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Acredito que, caso vivamos em cidades, seríamos infelizes, já que haveria o fim da floresta e, então, não deixarão lugar onde poderemos viver distante deles."
+        },
+        {
+          "letra": "B",
+          "texto": "Como fomos viver em cidades, somos infelizes, pois os brancos acabam com a floresta e não deixaram lugar onde pudéssemos viver distante deles."
+        },
+        {
+          "letra": "C",
+          "texto": "E reconheço que, caso fôssemos viver em suas cidades, seríamos infelizes; eles acabariam, pois, com a floresta e não deixariam lugar onde pudéssemos viver distante deles."
+        },
+        {
+          "letra": "D",
+          "texto": "Ainda que fôssemos viver nas cidades dos brancos, não seremos felizes, pois eles acabaram com a floresta e não deixariam lugar onde poderíamos viver distante deles."
+        },
+        {
+          "letra": "E",
+          "texto": "Afirmo até que, ao irmos viver nas cidades, seremos infelizes, posto que eles acabam com a floresta e não deixam lugar onde pudemos viver distante deles."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          10
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q021": {
+      "id": "etec-2024-1-q021",
+      "numero": 21,
+      "enunciado": "Leia o texto.\n\nHoje, os brancos acham que deveríamos imitá-los em tudo. Mas não é o que queremos. A meu ver, só poderemos nos tornar brancos no dia em que eles mesmos se transformarem em Yanomami. Sei também que se formos viver em suas cidades, seremos infelizes. Então, eles acabarão com a floresta e nunca mais deixarão nenhum lugar onde possamos viver longe deles. Não poderemos mais caçar, nem plantar nada. Nossos filhos vão passar fome.\n[...]\nEu não aprendi a pensar as coisas da floresta fixando os olhos em peles de papel. Vi-as de verdade. Não sou um ancião e ainda sei pouco. Entretanto, para que minhas palavras sejam ouvidas longe da floresta, fiz com que fossem desenhadas na língua dos brancos. Talvez assim eles afinal as entendam, e, depois deles, seus filhos, e, mais tarde ainda, os filhos de seus filhos.\n[...]\nÉ em virtude da lei de Omama* que não maltratamos a floresta, como fazem os brancos. Sabemos bem que, sem árvores, nada mais crescerá em sua terra endurecida e ardente. Comeremos o quê, então? Quem irá nos alimentar se não tivermos mais roças nem caça? Devemos defender nossa floresta para podermos comer mandioca e bananas quando temos a barriga vazia. Devemos também proteger seus rios, para podermos beber e pescar. Caso contrário, vão nos restar apenas córregos de água lamacenta cobertos de peixes mortos.\n(Kopenawa, Davi; Albert, Bruce. A queda do céu. Companhia das Letras. Edição do Kindle, pp. 89-90; 536-538; 1041. Adaptado. *divindade criadora do mundo segundo a mitologia Yanomami.)\n\nA leitura é representada, no texto, pela metáfora",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“viver longe deles”."
+        },
+        {
+          "letra": "B",
+          "texto": "“nos tornar brancos”."
+        },
+        {
+          "letra": "C",
+          "texto": "“pensar coisas da floresta”."
+        },
+        {
+          "letra": "D",
+          "texto": "“fixar os olhos em peles de papel”."
+        },
+        {
+          "letra": "E",
+          "texto": "“desenhar na língua dos brancos”."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          10,
+          11
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q022": {
+      "id": "etec-2024-1-q022",
+      "numero": 22,
+      "enunciado": "Chico Mendes nasceu no seringal Porto Rico, próximo à fronteira do Acre com a Bolívia, em Xapuri, estado do Acre. Filho de seringueiro, passou infância e juventude ao lado do pai, trabalhando na extração de látex.\nDiferentemente dos outros seringueiros, Chico aprendeu a ler e a escrever com 16 anos. Esse fato teve uma grande influência na sua vida. Em 1975, fez parte da diretoria do Sindicato de Trabalhadores Rurais de Brasileia, o primeiro criado no Acre. Nessa época, a substituição da borracha pela pecuária levou à especulação fundiária e ao desmatamento de grandes extensões de terras, dificultando a permanência dos seringueiros na floresta.\nA convivência de Chico com a floresta e o conhecimento que adquiriu sobre como obter da natureza os meios de vida instigaram sua curiosidade e deram origem a uma teoria que seria, mais tarde, comprovada: a de que os benefícios derivados da manutenção da floresta são maiores do que o valor que se obtém com a sua derrubada.\nAo mesmo tempo em que conquistava o respeito internacional, era ameaçado no Xapuri. Em 22 de dezembro de 1988, em uma emboscada nos fundos de sua casa, ele foi assassinado a mando de um grileiro de terras com história de violência em vários lugares do Brasil.\n(<https://tinyurl.com/mud36pju> Acesso em: 18.08.2023. Adaptado.)\n\nSegundo o texto,",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os habitantes da Amazônia estabelecem relações harmônicas entre si e com a floresta e, por isso, não experienciam os principais problemas enfrentados pelas populações urbanas."
+        },
+        {
+          "letra": "B",
+          "texto": "Chico Mendes se dedicou a refletir sobre a sua relação com a floresta, desconsiderando causas sociais, como a questão fundiária."
+        },
+        {
+          "letra": "C",
+          "texto": "o fato de ter sido alfabetizado tardiamente afetou a compreensão de Chico Mendes, que não soube se posicionar sobre as questões sociais e ambientais de seu entorno."
+        },
+        {
+          "letra": "D",
+          "texto": "as vivências e práticas na floresta proporcionaram a Chico Mendes uma série de saberes os quais o levaram a formular uma teoria ambiental, que, mais tarde, foi comprovada por outras pessoas."
+        },
+        {
+          "letra": "E",
+          "texto": "Chico Mendes passou toda a sua vida isolado na floresta, sem estabelecer contatos com outras partes do Brasil e do mundo e, por isso, não foi bem sucedido em sua luta."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          11
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q023": {
+      "id": "etec-2024-1-q023",
+      "numero": 23,
+      "enunciado": "Segundo os pesquisadores do Instituto de Pesquisa Econômica Aplicada (Ipea), existem evidências de que alterações ambientais e distúrbios ecológicos, originados de causas naturais ou gerados por atividades humanas, em regiões da Floresta Amazônica, exercem uma influência marcante na emergência e na proliferação de certas doenças.\nEntre 2004 e 2012, constatou-se que, com o avanço do desmatamento, houve um acréscimo de 23 % nos casos de malária para cada 1 % de floresta derrubada por ano.\n(<https://tinyurl.com/fwbjnhu7> Acesso em: 11.08.2023. Adaptado.)\n\nEntre os diversos mecanismos sugeridos para explicar como a derrubada da Floresta Amazônica contribuiria para o aumento da incidência da doença citada na pesquisa, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a destruição completa do ambiente natural de reprodução dos insetos transmissores, decorrente do efeito estufa e da diminuição da camada de ozônio, favoreceria a proliferação das bactérias que causam essa doença, levando ao aumento do número de casos."
+        },
+        {
+          "letra": "B",
+          "texto": "o aumento da migração humana para fazendas, assentamentos e garimpos nas áreas desmatadas, junto com a adaptação dos insetos transmissores aos novos habitats, contribuiria para o aumento da transmissão dos parasitas causadores dessa doença."
+        },
+        {
+          "letra": "C",
+          "texto": "o desmatamento teria ocasionado a diminuição das superfícies aquáticas e o aparecimento de várias espécies de caramujos, hospedeiros das larvas dos insetos transmissores dessa doença."
+        },
+        {
+          "letra": "D",
+          "texto": "os insetos transmissores, conhecidos popularmente como barbeiros, e outras várias espécies diferentes, após o desmatamento, teriam ficado altamente eficientes para a transmissão dessa doença."
+        },
+        {
+          "letra": "E",
+          "texto": "as condições ambientais nas regiões desmatadas da floresta, tais como temperaturas muito baixas e baixos índices pluviométricos, junto com a ausência dos insetos transmissores, teriam aumentado a incidência dessa doença."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          12
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q024": {
+      "id": "etec-2024-1-q024",
+      "numero": 24,
+      "enunciado": "Denúncias são importantes formas de detecção das infrações ambientais.\nUm exemplo é a Linha Verde, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), disponibilizada para todo o Brasil. Por meio dela, o cidadão pode informar possíveis infrações ambientais através de uma Central de Atendimento.\nSuponha que a tabela apresentada registre o número de denúncias recebidas por um atendente sobre o desmatamento na Floresta Amazônica.\n\nUma expressão algébrica que relaciona o número de denúncias (N) em função do dia do mês (D) é",
+      "tabelas": [
+        {
+          "pagina": 12,
+          "linhas": [
+            [
+              "Dia do mês (D)",
+              "Número de denúncias (N)"
+            ],
+            [
+              "2",
+              "7"
+            ],
+            [
+              "3",
+              "9"
+            ],
+            [
+              "4",
+              "11"
+            ],
+            [
+              "5",
+              "13"
+            ],
+            [
+              "6",
+              "15"
+            ]
+          ]
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "N = 2D + 3."
+        },
+        {
+          "letra": "B",
+          "texto": "N = D + 3."
+        },
+        {
+          "letra": "C",
+          "texto": "N = 3D + 1."
+        },
+        {
+          "letra": "D",
+          "texto": "N = D + 2."
+        },
+        {
+          "letra": "E",
+          "texto": "N = 2D + 1."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          12
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q025": {
+      "id": "etec-2024-1-q025",
+      "numero": 25,
+      "enunciado": "Leia o texto.\n\nA hidrelétrica de Balbina, no município de Presidente Figueiredo, é considerada um dos maiores desastres socioambientais da Amazônia, com impactos que vão além do reservatório e da barragem.\nO reservatório inundou uma área de quase 3 000 km², afogando florestas de igapó e de terra firme. Apenas os planaltos de terra firme, em altitudes mais elevadas, permaneceram, formando uma paisagem fragmentada de mais de 3 500 ilhas isoladas em um “cemitério de milhões de árvores mortas”, conhecido como “paliteiros”, que produzem, ao longo dos anos, um grande volume de gases de efeito estufa, como o metano.\nA capacidade instalada prevista era de 250 MW, porém a usina de Balbina fornece cerca de 80 MW de potência, ou seja, nunca gerou energia suficiente para atender a cidade de Manaus.\n(<https://tinyurl.com/ym4r3an5> Acesso em: 16.08.23. Adaptado.)\n\nA usina de Belo Monte, no estado do Pará, é uma das maiores hidrelétricas do mundo. Possui capacidade instalada de aproximadamente 11 200 MW e fornece cerca de 4 500 MW de potência. Além disso, alaga uma região de cerca de 500 km².\nCom base apenas nos dados fornecidos para as usinas de Balbina e de Belo Monte, localizadas na região Amazônica, é possível avaliar a crítica, presente no texto, à instalação da hidrelétrica de Balbina como",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "incoerente, dado que 3 000 km² de área alagada não causam um impacto ambiental significativo para ser considerado um desastre."
+        },
+        {
+          "letra": "B",
+          "texto": "coerente, já que são fornecidos apenas dados relativos à área alagada, que não são suficientes para analisar o impacto ambiental da usina de Balbina."
+        },
+        {
+          "letra": "C",
+          "texto": "incoerente, uma vez que a usina de Belo Monte alaga uma região maior e tem potencial energético menor do que a usina de Balbina."
+        },
+        {
+          "letra": "D",
+          "texto": "coerente, visto que a usina de Balbina alaga uma área maior e tem potencial energético menor do que a usina de Belo Monte."
+        },
+        {
+          "letra": "E",
+          "texto": "incoerente, na medida em que o potencial energético de ambas as usinas é similar."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          13
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q026": {
+      "id": "etec-2024-1-q026",
+      "numero": 26,
+      "enunciado": "Leia o texto.\n\nA hidrelétrica de Balbina, no município de Presidente Figueiredo, é considerada um dos maiores desastres socioambientais da Amazônia, com impactos que vão além do reservatório e da barragem.\nO reservatório inundou uma área de quase 3 000 km², afogando florestas de igapó e de terra firme. Apenas os planaltos de terra firme, em altitudes mais elevadas, permaneceram, formando uma paisagem fragmentada de mais de 3 500 ilhas isoladas em um “cemitério de milhões de árvores mortas”, conhecido como “paliteiros”, que produzem, ao longo dos anos, um grande volume de gases de efeito estufa, como o metano.\nA capacidade instalada prevista era de 250 MW, porém a usina de Balbina fornece cerca de 80 MW de potência, ou seja, nunca gerou energia suficiente para atender a cidade de Manaus.\n(<https://tinyurl.com/ym4r3an5> Acesso em: 16.08.23. Adaptado.)\n\nDe acordo com o texto, os “paliteiros” mencionados se formaram",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "devido à instalação de indústrias madeireiras na Zona Franca de Manaus."
+        },
+        {
+          "letra": "B",
+          "texto": "pela ação dos garimpeiros ilegais que poluíam as águas do rio Amazonas."
+        },
+        {
+          "letra": "C",
+          "texto": "em consequência do aquecimento global, que impacta a flora e a fauna amazônicas."
+        },
+        {
+          "letra": "D",
+          "texto": "pela ação de madeireiros que atuavam no município de Presidente Figueiredo."
+        },
+        {
+          "letra": "E",
+          "texto": "em consequência da inundação do reservatório da usina hidrelétrica de Balbina."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          13
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q027": {
+      "id": "etec-2024-1-q027",
+      "numero": 27,
+      "enunciado": "Leia o texto.\n\nA hidrelétrica de Balbina, no município de Presidente Figueiredo, é considerada um dos maiores desastres socioambientais da Amazônia, com impactos que vão além do reservatório e da barragem.\nO reservatório inundou uma área de quase 3 000 km², afogando florestas de igapó e de terra firme. Apenas os planaltos de terra firme, em altitudes mais elevadas, permaneceram, formando uma paisagem fragmentada de mais de 3 500 ilhas isoladas em um “cemitério de milhões de árvores mortas”, conhecido como “paliteiros”, que produzem, ao longo dos anos, um grande volume de gases de efeito estufa, como o metano.\nA capacidade instalada prevista era de 250 MW, porém a usina de Balbina fornece cerca de 80 MW de potência, ou seja, nunca gerou energia suficiente para atender a cidade de Manaus.\n(<https://tinyurl.com/ym4r3an5> Acesso em: 16.08.23. Adaptado.)\n\nO Fator de Capacidade (η), em uma usina hidrelétrica, expressa a razão entre a capacidade real de transformação de seu potencial energético (ΔP_U) e a capacidade instalada (ΔP_T), ou seja, η = ΔP_U / ΔP_T. Dessa forma, o fator η de capacidade da usina hidrelétrica de Balbina é de, aproximadamente,",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,08."
+        },
+        {
+          "letra": "B",
+          "texto": "0,32."
+        },
+        {
+          "letra": "C",
+          "texto": "0,40."
+        },
+        {
+          "letra": "D",
+          "texto": "2,50."
+        },
+        {
+          "letra": "E",
+          "texto": "3,13."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          13
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q028": {
+      "id": "etec-2024-1-q028",
+      "numero": 28,
+      "enunciado": "Considere o gráfico baseado nos dados do Instituto do Homem e Meio Ambiente da Amazônia (Imazon).\n\nÉ possível concluir corretamente que, em exatamente três quintos dos anos apresentados no gráfico, o desmatamento registrado ano a ano foi",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maior que 5 000 km²."
+        },
+        {
+          "letra": "B",
+          "texto": "maior que 6 000 km²."
+        },
+        {
+          "letra": "C",
+          "texto": "igual a 4 000 km²."
+        },
+        {
+          "letra": "D",
+          "texto": "menor que 2 000 km²."
+        },
+        {
+          "letra": "E",
+          "texto": "menor que 3 000 km²."
+        }
+      ],
+      "correta": "E",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2024/2024-1/q-028-p14.png",
+          "width": 1285,
+          "height": 655,
+          "pagina": 14,
+          "bbox": [
+            38,
+            86,
+            552,
+            348
+          ],
+          "alt": "Gráfico de barras do Imazon com o desmatamento anual na Amazônia em km² de 2008 a 2022: 2046, 1602, 1905, 1257, 1145, 1008, 2461, 2594, 3402, 2106, 4358, 5036, 6408, 8939 e 9069.",
+          "caption": "Gráfico Desmatamento na Amazônia (Imazon, 2008–2022) — caderno ETEC 2024/1, página 14."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          14
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q029": {
+      "id": "etec-2024-1-q029",
+      "numero": 29,
+      "enunciado": "Considere o gráfico baseado nos dados do Instituto do Homem e Meio Ambiente da Amazônia (Imazon).\n\nA amplitude total, em um conjunto de dados, é a diferença entre o maior e o menor valor observado nesse conjunto. Analise o conjunto de dados apresentados no gráfico e assinale a alternativa que apresenta a sua amplitude total.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 069"
+        },
+        {
+          "letra": "B",
+          "texto": "8 061"
+        },
+        {
+          "letra": "C",
+          "texto": "7 023"
+        },
+        {
+          "letra": "D",
+          "texto": "3 555"
+        },
+        {
+          "letra": "E",
+          "texto": "2 283"
+        }
+      ],
+      "correta": "B",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2024/2024-1/q-028-p14.png",
+          "width": 1285,
+          "height": 655,
+          "pagina": 14,
+          "bbox": [
+            38,
+            86,
+            552,
+            348
+          ],
+          "alt": "Gráfico de barras do Imazon com o desmatamento anual na Amazônia em km² de 2008 a 2022: 2046, 1602, 1905, 1257, 1145, 1008, 2461, 2594, 3402, 2106, 4358, 5036, 6408, 8939 e 9069.",
+          "caption": "Gráfico Desmatamento na Amazônia (Imazon, 2008–2022) — caderno ETEC 2024/1, página 14."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          14
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q030": {
+      "id": "etec-2024-1-q030",
+      "numero": 30,
+      "enunciado": "A intensa atividade de desflorestamento altera a composição química da atmosfera amazônica devido às emissões de gases e de partículas. Essas emissões são decorrentes das queimadas e têm implicações importantes em nível local, regional e global. As queimadas são uma significativa fonte global de vários gases, como dióxido de carbono (CO₂) e metano (CH₄).\n(<https://tinyurl.com/yc65n76t> Acesso em: 16.08.2023. Adaptado.)\n\nOs compostos mencionados são gases",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "que protegem a Terra da radiação infravermelha."
+        },
+        {
+          "letra": "B",
+          "texto": "que protegem a Terra da radiação ultravioleta."
+        },
+        {
+          "letra": "C",
+          "texto": "do efeito estufa, os quais amenizam a temperatura global."
+        },
+        {
+          "letra": "D",
+          "texto": "do efeito estufa, os quais destroem a camada de ozônio."
+        },
+        {
+          "letra": "E",
+          "texto": "do efeito estufa, os quais potencializam o aquecimento global."
+        }
+      ],
+      "correta": "E",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          15
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2024-1-q031": {
       "id": "etec-2024-1-q031",
       "numero": 31,
-      "enunciado": "Por estarem localizadas próximas à linha do Equador, as regiões de clima equatorial recebem luz solar  direta durante todo o ano, o que contribui para elevada umidade do ar e temperaturas altas e relativamente  estáveis. Nas florestas ocorre a evapotranspiração, processo que combina a liberação de água na  atmosfera, por meio da transpiração das folhas, com a evaporação da água existente no ambiente. A evapotranspiração desempenha um papel fundamental como regulador no clima porque, conforme a  água evapora, ela",
+      "enunciado": "Por estarem localizadas próximas à linha do Equador, as regiões de clima equatorial recebem luz solar direta durante todo o ano, o que contribui para elevada umidade do ar e temperaturas altas e relativamente estáveis. Nas florestas ocorre a evapotranspiração, processo que combina a liberação de água na atmosfera, por meio da transpiração das folhas, com a evaporação da água existente no ambiente.\nA evapotranspiração desempenha um papel fundamental como regulador no clima porque, conforme a água evapora, ela",
       "tabelas": [],
       "alternativas": [
         {
@@ -225,15 +1479,59 @@
       },
       "motivos": []
     },
-    "etec-2024-1-q033": {
-      "id": "etec-2024-1-q033",
-      "numero": 33,
-      "enunciado": "Segundo o IBGE, no Brasil, mais de 80 % da população vive em áreas urbanas. Isso, entretanto, não  impede a sociedade de se mobilizar e de realizar ações que possam auxiliar na preservação das florestas  e das espécies ameaçadas de extinção.  Embora ninguém consiga promover grandes mudanças sozinho, algumas atitudes  podem fazer a diferença  na preservação do meio ambiente e da biodiversidade, como",
+    "etec-2024-1-q032": {
+      "id": "etec-2024-1-q032",
+      "numero": 32,
+      "enunciado": "Rios voadores. É assim que são popularmente conhecidos os fluxos aéreos de vapor d’água que se originam de áreas tropicais do oceano Atlântico e são retroalimentados, após o processo de chuva e de evapotranspiração na Floresta Amazônica.\nEsses rios de água vaporizada atravessam a atmosfera sobre a Amazônia até encontrar com a Cordilheira dos Andes, deslocando-se, então, para o sul. Essa movimentação leva chuvas a Mato Grosso, Mato Grosso do Sul, Minas Gerais, São Paulo, Paraná e Santa Catarina, regulando as chuvas não só nesses estados, mas também em partes de países vizinhos, como a Bolívia, o Paraguai, o Uruguai e a Argentina. Esse processo é essencial para a produção agrícola e para a vida nesses lugares.\n(<https://tinyurl.com/ms92cddk> Acesso em: 02.09.2023. Adaptado.)\n\nCom base no texto, é correto afirmar que os rios voadores",
       "tabelas": [],
       "alternativas": [
         {
           "letra": "A",
-          "texto": "evitar comprar de pequenos produtores de hortifrúti que, por produzirem em menor escala, aumentam  as áreas desmatadas e, consequentemente, o impacto ambiental."
+          "texto": "despejam milhões de metros cúbicos de água por segundo no oceano Índico."
+        },
+        {
+          "letra": "B",
+          "texto": "tornam-se afluentes do rio Amazonas e deságuam nas bacias hidrográficas do sul do Brasil."
+        },
+        {
+          "letra": "C",
+          "texto": "são um dos responsáveis pelas chuvas em alguns estados brasileiros e em alguns países fronteiriços ao Brasil."
+        },
+        {
+          "letra": "D",
+          "texto": "derivam de árvores da Mata Tropical Atlântica, encravadas no alto da Cordilheira dos Andes e no Chaco paraguaio."
+        },
+        {
+          "letra": "E",
+          "texto": "nascem no oceano Atlântico e percorrem todo o litoral ocidental brasileiro até atingir as áreas situadas no centro-sul do Brasil."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          15
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q033": {
+      "id": "etec-2024-1-q033",
+      "numero": 33,
+      "enunciado": "Segundo o IBGE, no Brasil, mais de 80 % da população vive em áreas urbanas. Isso, entretanto, não impede a sociedade de se mobilizar e de realizar ações que possam auxiliar na preservação das florestas e das espécies ameaçadas de extinção.\nEmbora ninguém consiga promover grandes mudanças sozinho, algumas atitudes podem fazer a diferença na preservação do meio ambiente e da biodiversidade, como",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "evitar comprar de pequenos produtores de hortifrúti que, por produzirem em menor escala, aumentam as áreas desmatadas e, consequentemente, o impacto ambiental."
         },
         {
           "letra": "B",
@@ -241,7 +1539,7 @@
         },
         {
           "letra": "C",
-          "texto": "aumentar o consumo de itens descartáveis, como guardanapos, papéis, pratos e canudos, evitando a reciclagem de produtos usados."
+          "texto": "aumentar o consumo de itens descartáveis, como guardanapos, papéis, pratos e canudos, evitando a reciclagem de produtos usados."
         },
         {
           "letra": "D",
@@ -269,10 +1567,99 @@
       },
       "motivos": []
     },
+    "etec-2024-1-q034": {
+      "id": "etec-2024-1-q034",
+      "numero": 34,
+      "enunciado": "Além proteger áreas florestais, outra forma de conter o desmatamento – e, consequentemente, as mudanças climáticas – é desenvolver atividades econômicas sustentáveis nas florestas, de modo a fortalecer as comunidades locais e aproveitar os recursos disponíveis nas regiões. Com esse objetivo, o WWF-Brasil criou o Programa de Apoio ao Desenvolvimento Sustentável (PADS). Os projetos do PADS ajudam famílias a viver da coleta de castanha-do-brasil, da produção de óleo de copaíba, do artesanato, do ecoturismo e de outros produtos florestais, sem ter que derrubar árvores para retirar madeira ou para abrir pastagens. Dessa maneira, assegura-se a conservação da floresta e da biodiversidade.\nAlém disso, lidar com o desenvolvimento sustentável na floresta é desenvolver e incentivar capacidade adaptativa às futuras mudanças do clima, que se dão gradualmente na medida em que o planeta aquece.\n(<https://tinyurl.com/258zsnff> Acesso em: 17.08.2023. Adaptado.)\n\nAssinale a alternativa que apresenta um projeto cujo objetivo é semelhante ao apresentado no texto.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "GASTROMOTIVA: utiliza o alimento como ferramenta de transformação social por meio da educação, da inclusão e do combate ao desperdício."
+        },
+        {
+          "letra": "B",
+          "texto": "CONSERV: remunera produtores locais que preservam vinte mil hectares de floresta e de cerrado."
+        },
+        {
+          "letra": "C",
+          "texto": "AMPARA: protege animais que foram abandonados e foram vítimas de maus-tratos."
+        },
+        {
+          "letra": "D",
+          "texto": "MÃE CANGURU: ajuda mães solo em situação de vulnerabilidade social."
+        },
+        {
+          "letra": "E",
+          "texto": "MORAR PRIMEIRO: dá moradia social para a população de rua."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          16
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q035": {
+      "id": "etec-2024-1-q035",
+      "numero": 35,
+      "enunciado": "Para vencer o desafio da sustentabilidade na Amazônia, um dos principais focos de atuação da Embrapa Amazônia Oriental é o desenvolvimento de pesquisas e tecnologias relacionadas aos Sistemas Agroflorestais (SAFs), nos quais agricultura e floresta se encontram, aliando a produção de alimentos à conservação dos recursos naturais.\n“Os benefícios econômicos, ambientais e sociais dos SAFs são inúmeros”, afirma o pesquisador Osvaldo Kato, citando exemplos: diversificação da produção agrícola e florestal na propriedade; recomposição da paisagem; reflorestamento; recuperação de áreas degradadas; aumento da capacidade produtiva do solo; segurança alimentar e aumento de renda para o produtor; conservação ambiental; biodiversidade da flora e da fauna; redução do desmatamento, das queimadas e dos impactos nas mudanças climáticas globais.\n(<https://tinyurl.com/3cnnew7s> Acesso em: 12.08.2023. Adaptado.)\n\nA implantação dos SAFs é uma intervenção que visa a",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "facilitar a implantação de projetos agropecuários que reduzam o tamanho da floresta e aumentem a extensão dos pastos."
+        },
+        {
+          "letra": "B",
+          "texto": "atender ao interesse de madeireiros que buscam aumentar sua renda com a venda de madeira ilegal para o exterior."
+        },
+        {
+          "letra": "C",
+          "texto": "minimizar a devastação da Floresta Amazônica, aliando o aumento de renda à redução de danos ambientais."
+        },
+        {
+          "letra": "D",
+          "texto": "colaborar com a ampliação das malhas rodoviária e ferroviária da Amazônia para facilitar o escoamento de produtos da floresta."
+        },
+        {
+          "letra": "E",
+          "texto": "apoiar o grande proprietário para que este possa ter facilidades na regularização fundiária e agregar terras indígenas ao seu patrimônio."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          16,
+          17
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2024-1-q036": {
       "id": "etec-2024-1-q036",
       "numero": 36,
-      "enunciado": "No período colonial, eram chamados de “drogas do sertão” os produtos nativos ou aclimatados que  tinham origem na região Norte, onde se localizam atualmente os estados do Amazonas, do Pará e do  Maranhão. Eram especiarias, castanhas, frutas, ervas, sementes, tintas e animais originários da Amazônia,   como o peixe-boi e as tartarugas. O início da exploração desses produtos",
+      "enunciado": "No período colonial, eram chamados de “drogas do sertão” os produtos nativos ou aclimatados que tinham origem na região Norte, onde se localizam atualmente os estados do Amazonas, do Pará e do Maranhão. Eram especiarias, castanhas, frutas, ervas, sementes, tintas e animais originários da Amazônia, como o peixe-boi e as tartarugas.\nO início da exploração desses produtos",
       "tabelas": [],
       "alternativas": [
         {
@@ -313,10 +1700,322 @@
       },
       "motivos": []
     },
+    "etec-2024-1-q037": {
+      "id": "etec-2024-1-q037",
+      "numero": 37,
+      "enunciado": "A Química tem grande relação com a floresta amazônica, pois cada planta é como uma fábrica de produtos químicos.\nUma área dentro da Química procura desvendar o mistério das estruturas presentes nesses produtos; enquanto outra área, a Química Orgânica e de Síntese, busca produzi-las sinteticamente em seus laboratórios.\nA partir disso, químicos e biólogos desenvolvem estudos em conjunto, nos quais os primeiros trabalham no isolamento e na determinação estrutural; e os últimos, no levantamento de suas atividades biológicas.\n(<https://tinyurl.com/37rxppdp> Acesso em: 09.08.2024. Adaptado.)\n\nDe acordo com o texto, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as plantas são uma única fábrica de produtos químicos."
+        },
+        {
+          "letra": "B",
+          "texto": "os químicos avaliam as atividades biológicas de substâncias naturalmente presentes nas plantas."
+        },
+        {
+          "letra": "C",
+          "texto": "as moléculas estudadas apresentam uma estrutura igual em qualquer planta estudada."
+        },
+        {
+          "letra": "D",
+          "texto": "alguns químicos procuram isolar e determinar a estrutura das moléculas; e outros procuram produzi-las em laboratório."
+        },
+        {
+          "letra": "E",
+          "texto": "os biólogos participam do isolamento, da determinação das estruturas moleculares e da análise das atividades biológicas dessas estruturas."
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          17
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q038": {
+      "id": "etec-2024-1-q038",
+      "numero": 38,
+      "enunciado": "Em 1839, Charles Goodyear desenvolveu o processo da vulcanização, que estabiliza a borracha, impedindo o seu derretimento no calor e a ocorrência de rachaduras no frio. Tal invenção provocou inovações que lideraram uma demanda massiva por borracha natural. Acontecimentos como a invenção do pneu de borracha com ar por Dunlop, em 1888; a novidade das bicicletas na Europa (especialmente na França), na metade do século XIX; e o desenvolvimento da indústria automobilística, no início do século XX, explicam a explosiva demanda mundial por borracha.\n(<https://tinyurl.com/udtnz6j9> Acesso em: 18.08.2023. Adaptado.)\n\nSobre o contexto histórico a que o texto se refere, é correto afirmar que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a insuficiência de mão de obra na Amazônia coincidiu com uma seca severa no Nordeste brasileiro, entre 1877 e 1879, e produziu uma grande migração de agricultores pobres do sertão em direção à Amazônia, atraídos pela dinâmica econômica do Ciclo da Borracha."
+        },
+        {
+          "letra": "B",
+          "texto": "o aumento da procura internacional por borracha provocou o declínio da atividade extrativista do látex na Amazônia, que não resistiu à concorrência dos produtores de borracha sintética do Sudeste brasileiro."
+        },
+        {
+          "letra": "C",
+          "texto": "a política de fortalecimento da indústria nacional, implementada por Getúlio Vargas, permitiu a instalação das primeiras empresas produtoras de bicicletas em território nacional e incentivou a demanda pela borracha produzida na Amazônia."
+        },
+        {
+          "letra": "D",
+          "texto": "o ápice do Ciclo da Borracha na Amazônia coincidiu com a introdução de capitais estrangeiros no Brasil, no governo de Juscelino Kubitschek, para estimular o setor de transporte, principalmente para a instalação da indústria automobilística na região metropolitana de São Paulo."
+        },
+        {
+          "letra": "E",
+          "texto": "a alta demanda de látex da Amazônia, no período chamado de Ciclo da Borracha, deve-se à dinâmica da indústria nacional de pneus que, além de produzir para o mercado interno, também exportava seus produtos para Estados Unidos, França, Argentina e México."
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          18
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q039": {
+      "id": "etec-2024-1-q039",
+      "numero": 39,
+      "enunciado": "Leia o texto.\n\nA castanheira-do-brasil ou castanheira-do-pará (Bertholletia excelsa), árvore nativa da Amazônia, chega a atingir cerca de 50 metros de altura, com diâmetro, na base, superior a 4 metros ou mais. Seus frutos secos, lenhosos e esféricos são chamados ouriços, os quais podem ter massa de até 1,5 kg, podem atingir entre 10 a 15 centímetros de diâmetro e contêm muitas sementes em seu interior.\nQuando maduros, os frutos contendo as sementes despencam das árvores. Essas sementes, conhecidas como castanhas-do-brasil, estão envoltas, cada uma, em uma casca dura, parecida com madeira, que protege as amêndoas internas.\nEssas amêndoas são ricas em ômega 3, fibras, proteínas, carboidratos, vitaminas e minerais. Seu consumo regular, em pequenas quantidades, é saudável, porque auxilia, por exemplo, no fortalecimento do sistema imunológico e na minimização dos problemas de depressão, fadiga e estresse.\nNa natureza, o principal dispersor dessas sementes é a cutia, já que é um dos poucos animais que consegue roer o ouriço e a casca da castanha, para comer a amêndoa da castanheira.\nComo são muitas castanhas num mesmo ouriço, a cutia enterra algumas para comer depois, e, geralmente, não volta para pegá-las. Assim, a floresta terá sementes plantadas em seu solo, as quais serão, futuramente, novas castanheiras.\n(Fonte dos dados: <https://tinyurl.com/5hapxbxa> Acesso em: 11.08.2023.)\n\nA relação ecológica entre a cutia e a castanheira-do-brasil, tal como descrita no texto, é denominada",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comensalismo."
+        },
+        {
+          "letra": "B",
+          "texto": "predatismo."
+        },
+        {
+          "letra": "C",
+          "texto": "mutualismo."
+        },
+        {
+          "letra": "D",
+          "texto": "parasitismo."
+        },
+        {
+          "letra": "E",
+          "texto": "competição."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          18,
+          19
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q040": {
+      "id": "etec-2024-1-q040",
+      "numero": 40,
+      "enunciado": "Leia o texto.\n\nA castanheira-do-brasil ou castanheira-do-pará (Bertholletia excelsa), árvore nativa da Amazônia, chega a atingir cerca de 50 metros de altura, com diâmetro, na base, superior a 4 metros ou mais. Seus frutos secos, lenhosos e esféricos são chamados ouriços, os quais podem ter massa de até 1,5 kg, podem atingir entre 10 a 15 centímetros de diâmetro e contêm muitas sementes em seu interior.\nQuando maduros, os frutos contendo as sementes despencam das árvores. Essas sementes, conhecidas como castanhas-do-brasil, estão envoltas, cada uma, em uma casca dura, parecida com madeira, que protege as amêndoas internas.\nEssas amêndoas são ricas em ômega 3, fibras, proteínas, carboidratos, vitaminas e minerais. Seu consumo regular, em pequenas quantidades, é saudável, porque auxilia, por exemplo, no fortalecimento do sistema imunológico e na minimização dos problemas de depressão, fadiga e estresse.\nNa natureza, o principal dispersor dessas sementes é a cutia, já que é um dos poucos animais que consegue roer o ouriço e a casca da castanha, para comer a amêndoa da castanheira.\nComo são muitas castanhas num mesmo ouriço, a cutia enterra algumas para comer depois, e, geralmente, não volta para pegá-las. Assim, a floresta terá sementes plantadas em seu solo, as quais serão, futuramente, novas castanheiras.\n(Fonte dos dados: <https://tinyurl.com/5hapxbxa> Acesso em: 11.08.2023.)\n\nPara estimar o volume do tronco de uma árvore, pode-se utilizar a relação V = (H · π · r²) ÷ 3, na qual V indica o volume do tronco, H a altura da árvore e r é o raio da base da árvore. Utilizando as medidas fornecidas no texto e a relação matemática dada, é correto estimar o volume mínimo do tronco de uma castanheira, em m³, em cerca de",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100π÷3."
+        },
+        {
+          "letra": "B",
+          "texto": "200π÷3."
+        },
+        {
+          "letra": "C",
+          "texto": "400π÷3."
+        },
+        {
+          "letra": "D",
+          "texto": "500π÷3."
+        },
+        {
+          "letra": "E",
+          "texto": "800π÷3."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          18,
+          19
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q041": {
+      "id": "etec-2024-1-q041",
+      "numero": 41,
+      "enunciado": "Leia o texto.\n\nA castanheira-do-brasil ou castanheira-do-pará (Bertholletia excelsa), árvore nativa da Amazônia, chega a atingir cerca de 50 metros de altura, com diâmetro, na base, superior a 4 metros ou mais. Seus frutos secos, lenhosos e esféricos são chamados ouriços, os quais podem ter massa de até 1,5 kg, podem atingir entre 10 a 15 centímetros de diâmetro e contêm muitas sementes em seu interior.\nQuando maduros, os frutos contendo as sementes despencam das árvores. Essas sementes, conhecidas como castanhas-do-brasil, estão envoltas, cada uma, em uma casca dura, parecida com madeira, que protege as amêndoas internas.\nEssas amêndoas são ricas em ômega 3, fibras, proteínas, carboidratos, vitaminas e minerais. Seu consumo regular, em pequenas quantidades, é saudável, porque auxilia, por exemplo, no fortalecimento do sistema imunológico e na minimização dos problemas de depressão, fadiga e estresse.\nNa natureza, o principal dispersor dessas sementes é a cutia, já que é um dos poucos animais que consegue roer o ouriço e a casca da castanha, para comer a amêndoa da castanheira.\nComo são muitas castanhas num mesmo ouriço, a cutia enterra algumas para comer depois, e, geralmente, não volta para pegá-las. Assim, a floresta terá sementes plantadas em seu solo, as quais serão, futuramente, novas castanheiras.\n(Fonte dos dados: <https://tinyurl.com/5hapxbxa> Acesso em: 11.08.2023.)\n\nCom base no texto, é correto afirmar que as castanheiras possuem",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "frutos esféricos, muito duros e secos, que se abrem espontaneamente no alto das árvores, liberando as amêndoas do interior das sementes."
+        },
+        {
+          "letra": "B",
+          "texto": "estruturas reprodutivas, denominadas ouriços, com cascas suculentas e ricas em substâncias nutritivas necessárias à germinação das sementes."
+        },
+        {
+          "letra": "C",
+          "texto": "amêndoas ricas em proteínas, em carboidratos e em outras substâncias que ajudam a manter uma dieta saudável e a fortalecer a imunidade do organismo."
+        },
+        {
+          "letra": "D",
+          "texto": "sementes com substâncias tóxicas responsáveis por causar inúmeros problemas à saúde humana, como depressão, fadiga e estresse."
+        },
+        {
+          "letra": "E",
+          "texto": "sementes conhecidas como ouriços, que caem das árvores e servem de alimento para as cutias, as quais comem sua casca nutritiva."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          18,
+          19
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q042": {
+      "id": "etec-2024-1-q042",
+      "numero": 42,
+      "enunciado": "Suponha que um fruto caia de uma castanheira-do-brasil, a partir do repouso, de uma altura de 45 metros do chão, em uma queda livre de qualquer força dissipativa, e assuma que a aceleração gravitacional é igual a 10 m/s².\nPode-se determinar a sua velocidade ao atingir o chão por meio da equação v = √(2 · g · H), em que a velocidade (v) depende da altura de queda (H) e da aceleração gravitacional (g).\nAssinale a alternativa que apresenta a velocidade, em m/s, com que o fruto de uma castanheira-do-brasil atingiria o chão.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30"
+        },
+        {
+          "letra": "B",
+          "texto": "25"
+        },
+        {
+          "letra": "C",
+          "texto": "10"
+        },
+        {
+          "letra": "D",
+          "texto": "9"
+        },
+        {
+          "letra": "E",
+          "texto": "3"
+        }
+      ],
+      "correta": "A",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          18,
+          19
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q043": {
+      "id": "etec-2024-1-q043",
+      "numero": 43,
+      "enunciado": "Além da Amazônia Verde, o Brasil tem uma área oceânica que totaliza 4,5 milhões de km², denominada de Amazônia Azul. Rica em biodiversidade marinha, a Amazônia Azul se estende de norte a sul, ao longo da costa brasileira.\nNa Amazônia Azul, existem depósitos minerais, como petróleo e calcário. O principal componente do calcário é o carbonato de cálcio, um sal formado por átomos de carbono, oxigênio e cálcio.\n(<https://tinyurl.com/3254w5tu> Acesso em: 16.06.2024. Adaptado.)\n\nAssinale a alternativa que apresenta a fórmula do principal componente do sal mencionado no texto.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "CaO"
+        },
+        {
+          "letra": "B",
+          "texto": "Na₂O"
+        },
+        {
+          "letra": "C",
+          "texto": "CaC₂"
+        },
+        {
+          "letra": "D",
+          "texto": "CaCO₃"
+        },
+        {
+          "letra": "E",
+          "texto": "NaC₂"
+        }
+      ],
+      "correta": "D",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          20
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2024-1-q044": {
       "id": "etec-2024-1-q044",
       "numero": 44,
-      "enunciado": "Quando o petróleo é extraído, ele é separado em diferentes frações por meio de um processo denominado  destilação fracionada. Dessas frações, obtêm-se combustíveis como gás natural, gás liquefeito de petróleo,  gasolina e diesel. Esses combustíveis são de origem",
+      "enunciado": "Quando o petróleo é extraído, ele é separado em diferentes frações por meio de um processo denominado destilação fracionada. Dessas frações, obtêm-se combustíveis como gás natural, gás liquefeito de petróleo, gasolina e diesel. Esses combustíveis são de origem",
       "tabelas": [],
       "alternativas": [
         {
@@ -357,10 +2056,114 @@
       },
       "motivos": []
     },
+    "etec-2024-1-q045": {
+      "id": "etec-2024-1-q045",
+      "numero": 45,
+      "enunciado": "Analise a tirinha.\n(<https://tinyurl.com/muampeuw> Acesso em: 16.08.2023. Original colorido.)\n\nA tirinha utiliza a ironia para evidenciar que apenas o esforço, em determinadas situações, não traz resultados favoráveis ao indivíduo, levando-o à decepção vivenciada por outros. Para evitar esse desfecho, sem negligenciar os projetos de vida, deve-se",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ignorar experiências anteriores cujos resultados foram bem-sucedidos."
+        },
+        {
+          "letra": "B",
+          "texto": "permanecer dentro do que é conhecido, evitando entrar em contato com a inovação."
+        },
+        {
+          "letra": "C",
+          "texto": "imaginar cenários otimistas e sonhar com a realização de seus projetos por outros indivíduos."
+        },
+        {
+          "letra": "D",
+          "texto": "elaborar planos de ação, considerando os possíveis obstáculos à concretização de objetivos."
+        },
+        {
+          "letra": "E",
+          "texto": "confiar nos instintos e aceitar, indiscriminadamente, qualquer opinião dada por indivíduos da mesma área de atuação."
+        }
+      ],
+      "correta": "D",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2024/2024-1/q-045-p20.png",
+          "width": 1270,
+          "height": 415,
+          "pagina": 20,
+          "bbox": [
+            36,
+            520,
+            544,
+            686
+          ],
+          "alt": "Tirinha de Galvão Bertazzi mostrando um personagem que salta de um penhasco em direção a um navio chamado VIDA dizendo que tentar já faz dele alguém especial, mas no último quadro aparece afundando no fundo do mar entre dezenas de outros personagens.",
+          "caption": "Tirinha de Galvão Bertazzi — caderno ETEC 2024/1, página 20."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          20,
+          21
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q046": {
+      "id": "etec-2024-1-q046",
+      "numero": 46,
+      "enunciado": "As coloridas rãs da família Dendrobatidae, naturais da Amazônia, são consideradas os animais mais tóxicos ou venenosos da Terra. Possuem um veneno potente em sua pele o qual deriva da sua alimentação, pois essas rãs comem formigas, ácaros ou besouros que, por sua vez, alimentam-se de fungos venenosos.\nUma espécie em particular da família Dendrobatidae são as rãs-flecha-dourada (Phyllobates terribilis), as quais produzem uma potente neurotoxina, considerada cerca de 8 mil vezes mais letal do que o veneno de uma jararaca. Essas rãs provocam envenenamento do tipo passivo por compressão, ou seja, eliminam o veneno quando são pressionadas pelo predador.\nSegundo o biólogo David Nelsen, os animais denominados venenosos têm glândulas de veneno, mas não possuem um aparelho inoculador (dentes ou ferrões), por isso provocam envenenamento passivo por compressão (rãs), por contato (taturana), ou por ingestão (peixe baiacu).\nPor outro lado, animais peçonhentos produzem ou modificam algum veneno e possuem alguma estrutura para injetá-lo em sua presa ou predador, como, por exemplo, algumas espécies de serpentes (cascavel e jararaca), de escorpiões, de aranhas, de himenópteros (abelhas, formigas e vespas), de quilópodes (lacraias), entre outros.\n(<https://tinyurl.com/674sfpr8> Acesso em: 10.08.2023. Adaptado.)\n\nDe acordo com o texto, assinale a alternativa correta.",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Qualquer animal que usa toxinas para se defender ou para subjugar uma presa possui, além de glândulas de veneno, estruturas especializadas, como dentes e ferrões."
+        },
+        {
+          "letra": "B",
+          "texto": "Os animais venenosos, como o peixe baiacu, são incapazes de injetar toxina, mas podem causar o envenenamento ao serem ingeridos por seus predadores."
+        },
+        {
+          "letra": "C",
+          "texto": "Algumas serpentes, como a cascavel e a jararaca, não são animais peçonhentos, pois produzem ou modificam algum veneno e não possuem estruturas inoculadoras."
+        },
+        {
+          "letra": "D",
+          "texto": "As rãs da família Dendrobatidae são venenosas, porque produzem potentes toxinas que são inoculadas nos predadores por meio de ferrões ao serem pressionadas."
+        },
+        {
+          "letra": "E",
+          "texto": "As aranhas e os escorpiões são animais peçonhentos, porque, quando pressionados ou atacados, eliminam, passivamente por contato, substâncias tóxicas sobre suas presas."
+        }
+      ],
+      "correta": "B",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          21
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
     "etec-2024-1-q047": {
       "id": "etec-2024-1-q047",
       "numero": 47,
-      "enunciado": "A Cabanagem, uma das chamadas Revoltas Regenciais, ocorreu em meados do século XIX, na província  do Grão-Pará. De modo geral, essa revolta se caracterizou",
+      "enunciado": "A Cabanagem, uma das chamadas Revoltas Regenciais, ocorreu em meados do século XIX, na província do Grão-Pará. De modo geral, essa revolta se caracterizou",
       "tabelas": [],
       "alternativas": [
         {
@@ -400,6 +2203,154 @@
         "extracaoValidada": true
       },
       "motivos": []
+    },
+    "etec-2024-1-q048": {
+      "id": "etec-2024-1-q048",
+      "numero": 48,
+      "enunciado": "Há milênios, os seres humanos utilizam os corpos celestes como ferramenta para marcação da passagem do tempo. Embora sob o mesmo céu, povos diferentes o experienciaram de formas variadas e, para identificar os movimentos celestes, criaram regiões que eram, basicamente, desenhos formados pela união de estrelas, como em um jogo de ligar os pontos. Dessa forma, as mesmas estrelas compuseram diversas constelações ao longo da História e estiveram associadas a diferentes significados e simbologias.\nNo Egito Antigo, a constelação de Escorpião marcava o período das secas na região do Nilo, por conta da posição que essa constelação ocupava no céu nesse período. Já para os Tukanos, grupos indígenas localizados na região do noroeste amazônico, as estrelas que compõem Escorpião fazem parte da maior constelação da cultura Tukano, a constelação da Jararaca, cuja posição ocupada no céu está relacionada ao início do ciclo anual para esses povos. Nessa época do ano, acontecem chuvas intensas, o nível dos rios se eleva e ocorrem as primeiras reproduções dos peixes.\n\nPodemos partir do exemplo citado para inferir corretamente que a interpretação dos fenômenos da natureza",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não tem aplicações práticas no cotidiano dos povos que a realizam."
+        },
+        {
+          "letra": "B",
+          "texto": "está associada a grupos sociais biologicamente mais desenvolvidos do que os demais."
+        },
+        {
+          "letra": "C",
+          "texto": "está intrinsecamente relacionada à vivência e à cultura dos povos que a estruturam."
+        },
+        {
+          "letra": "D",
+          "texto": "não tem relação com o cotidiano vivenciado pelos povos que a desenvolvem."
+        },
+        {
+          "letra": "E",
+          "texto": "é realizada sem fundamentos teóricos ou observações da realidade."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          22
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q049": {
+      "id": "etec-2024-1-q049",
+      "numero": 49,
+      "enunciado": "Leia o excerto.\n\n“Na visão predominante daqueles dias, desenvolver significava avançar sobre a floresta. A mentalidade era de uma verdadeira batalha entre civilização e natureza. A cerimônia de inauguração do primeiro trecho, com 1 253 quilômetros, ocorreu em um ponto a cinco quilômetros de Altamira, com a presença do então presidente da República, Emílio Garrastazu Médici.”\n(<https://tinyurl.com/2dfjld27> Acesso em: 18.08.2023.)\n\nO trecho faz referência à",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Rodovia dos Tamoios, instalada sobre a antiga trilha aberta pelos indígenas tamoios do litoral norte paulista e do Rio de Janeiro."
+        },
+        {
+          "letra": "B",
+          "texto": "Estrada Real, conjunto de caminhos organizados para facilitar o trânsito de metais e pedras preciosas em direção aos portos do Rio de Janeiro."
+        },
+        {
+          "letra": "C",
+          "texto": "Rodovia Transamazônica, planejada nos anos da ditadura civil-militar com o objetivo de integrar a região Norte ao restante do país."
+        },
+        {
+          "letra": "D",
+          "texto": "Estrada Velha de Santos, usada por carros de boi para o transporte de mercadorias entre o porto de Santos e a cidade de São Paulo."
+        },
+        {
+          "letra": "E",
+          "texto": "Rodovia BR–116, a maior estrada totalmente pavimentada do Brasil, que percorre 10 estados e se encerra no Rio Grande do Sul, já na fronteira com o Uruguai."
+        }
+      ],
+      "correta": "C",
+      "imagens": [],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          23
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
+    },
+    "etec-2024-1-q050": {
+      "id": "etec-2024-1-q050",
+      "numero": 50,
+      "enunciado": "Analise a charge.\n(<https://tinyurl.com/mr3z8nwh> Acesso em: 16.08.2023. Original colorido.)\n\nA respeito dessa charge, pode-se concluir corretamente que",
+      "tabelas": [],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o conhecimento da Carta Magna, promulgada em 1988, é fundamental na luta pelos direitos de povos originários."
+        },
+        {
+          "letra": "B",
+          "texto": "o gesto e os adereços da personagem expressam a submissão dos povos da América Latina ao processo de aculturação."
+        },
+        {
+          "letra": "C",
+          "texto": "os povos originários usam permanentemente a violência como ferramenta para modificar a organização sociopolítica imposta pelos não indígenas."
+        },
+        {
+          "letra": "D",
+          "texto": "a luta armada pela defesa dos direitos dos povos originários da Amazônia é garantida pela Carta de Direitos Humanos."
+        },
+        {
+          "letra": "E",
+          "texto": "os braços abertos da personagem representam o acolhimento da cultura do colonizador."
+        }
+      ],
+      "correta": "A",
+      "imagens": [
+        {
+          "src": "/questoes/etec/2024/2024-1/q-050-p23.png",
+          "width": 690,
+          "height": 625,
+          "pagina": 23,
+          "bbox": [
+            140,
+            304,
+            416,
+            554
+          ],
+          "alt": "Charge em preto e branco retratando um indígena com cocar segurando um arco cuja flecha apoia-se em um exemplar da Constituição.",
+          "caption": "Charge sobre luta indígena com a Constituição — caderno ETEC 2024/1, página 23."
+        }
+      ],
+      "proveniencia": {
+        "parser": "PyMuPDF",
+        "versao": "2.1",
+        "pdfSha256": "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+        "gabaritoSha256": "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+        "fonte": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+        "paginas": [
+          23
+        ],
+        "colunas": 1,
+        "gabaritoConferido": true,
+        "extracaoValidada": true
+      },
+      "motivos": []
     }
-  }
+  },
+  "rejeitadas": {}
 }

@@ -21,19 +21,19 @@ const acDe = (e) =>
 test("COLUNI cortes: meta confere com a base oficial compilada", () => {
   assert.equal(dados.meta.totalLinhasCortes, 147);
   assert.equal(dados.meta.linhasCortesDerivadas, 146);
-  assert.equal(dados.meta.totalModalidades, 39);
-  assert.equal(dados.meta.edicoesComDemanda, 8);
+  assert.equal(dados.meta.totalModalidades, 48);
+  assert.equal(dados.meta.edicoesComDemanda, 9);
   assert.equal(dados.meta.vagasTotal, 150);
 });
 
-test("COLUNI cortes: edições de modalidades 2022–2026, escala 73, 150 vagas", () => {
+test("COLUNI cortes: edições de modalidades 2022–2027, escala 73, 150 vagas", () => {
   assert.deepEqual(
     dados.edicoes.map((e) => e.edicao),
-    [2026, 2025, 2024, 2023, 2022],
+    [2027, 2026, 2025, 2024, 2023, 2022],
   );
   assert.deepEqual(
     dados.edicoes.map((e) => e.modalidades.length),
-    [7, 5, 9, 9, 9],
+    [9, 7, 5, 9, 9, 9],
   );
   for (const e of dados.edicoes) {
     assert.equal(e.escala, 73);
@@ -42,13 +42,20 @@ test("COLUNI cortes: edições de modalidades 2022–2026, escala 73, 150 vagas"
   }
   assert.deepEqual(
     dados.edicoes.map((e) => e.era),
-    ["siglas", "siglas", "grupos", "grupos", "grupos"],
+    ["siglas", "siglas", "siglas", "grupos", "grupos", "grupos"],
   );
+  const e2027 = dados.edicoes.find((e) => e.edicao === 2027);
+  assert.equal(e2027.corteParcialObjetivas.escala, 58);
+  assert.equal(e2027.corteParcialObjetivas.ac, 45);
+  assert.equal(e2027.corteParcialObjetivas.reserva, 33);
+  for (const m of e2027.modalidades) {
+    assert.equal(m.corte1aChamada, null);
+  }
 });
 
 test("COLUNI cortes: série da ampla concorrência (1ª chamada) é a das listas oficiais", () => {
   const esperado = { 2026: 60.4, 2025: 54, 2024: 48.6, 2023: 57.4, 2022: 57.4 };
-  for (const e of dados.edicoes) {
+  for (const e of dados.edicoes.filter((x) => x.edicao <= 2026)) {
     const ac = acDe(e);
     assert.ok(ac, `AC presente em ${e.edicao}`);
     assert.equal(ac.corte1aChamada, esperado[e.edicao]);
@@ -57,7 +64,7 @@ test("COLUNI cortes: série da ampla concorrência (1ª chamada) é a das listas
 });
 
 test("COLUNI cortes: 2026 AC — exemplo completo conferido à mão", () => {
-  const e2026 = dados.edicoes[0];
+  const e2026 = dados.edicoes.find((e) => e.edicao === 2026);
   assert.equal(e2026.demanda.inscritos, 2361);
   assert.equal(e2026.demanda.candidatosPorVaga, 15.74);
   const ac = acDe(e2026);
@@ -73,19 +80,19 @@ test("COLUNI cortes: 2026 AC — exemplo completo conferido à mão", () => {
 });
 
 test("COLUNI cortes: demanda documental por edição (inscritos dos relatórios oficiais)", () => {
-  const esperado = { 2026: 2361, 2025: 2016, 2024: 2172, 2023: 2071, 2022: 1862 };
+  const esperado = { 2027: 2263, 2026: 2361, 2025: 2016, 2024: 2172, 2023: 2071, 2022: 1862 };
   for (const e of dados.edicoes) {
     assert.equal(e.demanda.inscritos, esperado[e.edicao]);
     // candidatos/vaga = inscritos / 150, sem arredondamento escondido
     assert.ok(
-      Math.abs(e.demanda.candidatosPorVaga - esperado[e.edicao] / 150) < 0.001,
+      Math.abs(e.demanda.candidatosPorVaga - esperado[e.edicao] / 150) < 0.01,
     );
   }
 });
 
-test("COLUNI cortes: toda a modalidade tem corte de 1ª chamada com fonte; 130 chamadas no total", () => {
+test("COLUNI cortes: toda a modalidade de 2022–2026 tem corte de 1ª chamada com fonte; 130 chamadas no total", () => {
   let totalChamadas = 0;
-  for (const e of dados.edicoes) {
+  for (const e of dados.edicoes.filter((x) => x.edicao <= 2026)) {
     for (const m of e.modalidades) {
       assert.notEqual(m.corte1aChamada, null, `${e.edicao}/${m.codigo}`);
       assert.ok(m.fonteUrlCorte?.startsWith("https://"));

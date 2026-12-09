@@ -143,7 +143,7 @@ export default function NotaDeCorteColuni() {
       <section aria-labelledby="ncc-serie">
         <p className="gb-eyebrow">A SÉRIE RECENTE</p>
         <h2 id="ncc-serie" className="gb-section-title mt-3">
-          Ampla concorrência, 2022–2026
+          Ampla concorrência, 2022–2027
         </h2>
         <p className="mt-3 max-w-2xl text-n5">
           Demanda oficial e corte derivado de 1ª chamada da ampla
@@ -190,6 +190,10 @@ export default function NotaDeCorteColuni() {
                         <strong className="text-gold-text">
                           {fmt(ac.corte1aChamada)} ✓
                         </strong>
+                      ) : e.corteParcialObjetivas ? (
+                        <span className="text-n5">
+                          {e.corteParcialObjetivas.ac}/{e.corteParcialObjetivas.escala} (parcial objetivas)
+                        </span>
                       ) : (
                         <span className="text-n4">Em coleta</span>
                       )}

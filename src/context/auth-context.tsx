@@ -9,16 +9,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import {
-  createUserWithEmailAndPassword,
-  GoogleAuthProvider,
-  onAuthStateChanged,
-  signInWithPopup,
-  signInWithEmailAndPassword,
-  signOut as fbSignOut,
-  updateProfile,
-  type User,
-} from "firebase/auth";
+import type { User } from "firebase/auth";
 import { getClientAuth, isFirebaseConfigured } from "@/lib/firebase/client";
 
 type AuthContextValue = {
@@ -81,42 +72,63 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!isFirebaseConfigured) {
       return;
     }
-    try {
-      const unsub = onAuthStateChanged(
-        getClientAuth(),
-        (u) => {
-          setUser(u);
-          setLoading(false);
-        },
-        () => setLoading(false),
-      );
-      return unsub;
-    } catch {
-      queueMicrotask(() => setLoading(false));
-    }
+    // O SDK de Auth é pesado (~100 KB + iframe do Google). Em páginas
+    // públicas ele não é crítico: inicializamos em idle para não competir
+    // com a hidratação — o LCP e o TBT melhoram e o login continua igual.
+    let unsub: (() => void) | undefined;
+    let cancelled = false;
+    const start = () => {
+      Promise.all([import("firebase/auth"), getClientAuth()])
+        .then(([{ onAuthStateChanged }, auth]) => {
+          if (cancelled) return;
+          unsub = onAuthStateChanged(
+            auth,
+            (u) => {
+              setUser(u);
+              setLoading(false);
+            },
+            () => setLoading(false),
+          );
+        })
+        .catch(() => queueMicrotask(() => setLoading(false)));
+    };
+    const ric =
+      typeof requestIdleCallback === "function"
+        ? requestIdleCallback(start, { timeout: 1500 })
+        : window.setTimeout(start, 400);
+    return () => {
+      cancelled = true;
+      if (typeof ric === "number" && typeof requestIdleCallback !== "function") window.clearTimeout(ric);
+      else if (typeof ric === "number" && typeof cancelIdleCallback === "function") cancelIdleCallback(ric);
+      unsub?.();
+    };
   }, []);
 
   const signIn = useCallback(async (email: string, password: string) => {
-    const credential=await signInWithEmailAndPassword(getClientAuth(), email, password);
+    const [{ signInWithEmailAndPassword }, auth] = await Promise.all([import("firebase/auth"), getClientAuth()]);
+    const credential = await signInWithEmailAndPassword(auth, email, password);
     await syncServerSession(credential.user);
   }, []);
 
   const signUp = useCallback(async (name: string, email: string, password: string) => {
-    const cred = await createUserWithEmailAndPassword(getClientAuth(), email, password);
+    const [{ createUserWithEmailAndPassword, updateProfile }, auth] = await Promise.all([import("firebase/auth"), getClientAuth()]);
+    const cred = await createUserWithEmailAndPassword(auth, email, password);
     if (name.trim()) await updateProfile(cred.user, { displayName: name.trim() });
     await syncServerSession(cred.user);
   }, []);
 
   const signInWithGoogle = useCallback(async () => {
+    const [{ GoogleAuthProvider, signInWithPopup }, auth] = await Promise.all([import("firebase/auth"), getClientAuth()]);
     const provider = new GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
-    const credential = await signInWithPopup(getClientAuth(), provider);
+    const credential = await signInWithPopup(auth, provider);
     await syncServerSession(credential.user);
   }, []);
 
   const signOut = useCallback(async () => {
     const response=await fetch('/api/auth/session',{method:'DELETE'});if(!response.ok)throw new Error('session-unavailable');
-    await fbSignOut(getClientAuth());
+    const [{ signOut: fbSignOut }, auth] = await Promise.all([import("firebase/auth"), getClientAuth()]);
+    await fbSignOut(auth);
   }, []);
 
   const value = useMemo(

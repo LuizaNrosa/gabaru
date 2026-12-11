@@ -1,5 +1,8 @@
 // © 2026 Luiza Nascimento Rosa. Todos os direitos reservados.
 import {createHash} from 'node:crypto';
+// O HTML autoral da apostila vem do Firestore; importar o CSS do KaTeX aqui
+// garante estilos de fórmula mesmo que um capítulo use marcação gerada pelo KaTeX.
+import 'katex/dist/katex.min.css';
 import Link from 'next/link';
 import {cookies} from 'next/headers';
 import {notFound,redirect} from 'next/navigation';

@@ -25,6 +25,7 @@
     "resolucoes:lote": "node scripts/gerar-resolucoes-lote.mjs",
     "validar:fase2": "node --test tests/catalogo-v2.test.mjs tests/qualidade-fase2.test.mjs tests/sitemap-fase2.test.mjs tests/resolucoes-checkpoint.test.mjs",
     "validar:links": "node scripts/verificar-links-internos.mjs",
+    "validar:orfas": "node scripts/verificar-orfas.mjs",
     "validar:fluxos-fase2": "node scripts/verificar-fase2.mjs",
     "acervo:sanear": "node scripts/sanear-acervo.mjs",
     "test:e2e": "playwright test",

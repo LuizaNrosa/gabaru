@@ -5,6 +5,7 @@ import { ARCHIVES, ARCHIVE_INFO, type Institution } from "@/lib/vestibular-archi
 import unespNovas from "@/data/unesp-2015-2016-2021.json";
 import unespHistoricas from "@/data/unesp-2011-2014.json";
 import { VestibularDocumentReader } from "@/components/vestibular-document-reader";
+import { ExamQuestionIndex } from "@/components/exam-question-index";
 
 export function VestibularYearPage({ institution, year }: { institution: Institution; year: string }) {
   if (!/^\d{4}$/.test(year)) notFound();
@@ -21,5 +22,6 @@ export function VestibularYearPage({ institution, year }: { institution: Institu
     <h1 className="gb-page-title">{ARCHIVE_INFO[institution].name} {year}</h1>
     <p className="mt-5 text-lg">Selecione o documento para consultar a prova, os anexos e os arquivos de respostas disponíveis.</p>
     <VestibularDocumentReader documents={documents} />
+    <ExamQuestionIndex prefixo={`/questoes/${institution}-${year}-`} />
   </main>;
 }

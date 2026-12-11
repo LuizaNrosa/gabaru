@@ -1,6 +1,6 @@
-import {env} from '../../env.mjs';
+import { env } from '../../env.mjs';
 import { getApp, getApps, initializeApp, type FirebaseApp } from "firebase/app";
-import { connectAuthEmulator, getAuth, type Auth } from "firebase/auth";
+import type { Auth } from "firebase/auth";
 
 // Os acessos literais NEXT_PUBLIC_* para o build estão centralizados em src/env.mjs.
 const firebaseConfig = {
@@ -16,15 +16,25 @@ export const isFirebaseConfigured = Boolean(
   firebaseConfig.apiKey && firebaseConfig.projectId && firebaseConfig.appId,
 );
 
-/** Inicialização preguiçosa: build e páginas públicas funcionam sem as chaves. */
+/**
+ * Inicialização preguiçosa: build e páginas públicas funcionam sem as chaves.
+ * O SDK pesado de Auth (firebase/auth, ~100 KB) só é baixado quando o
+ * autenticador de verdade é necessário — login, logout ou restauração de
+ * sessão em idle — mantendo a hidratação das páginas públicas leve.
+ */
 const emulatedAuth = new WeakSet<Auth>();
-export function getClientAuth(): Auth {
+export async function getClientAuth(): Promise<Auth> {
   if (!isFirebaseConfigured) throw new Error("firebase-not-configured");
   const app: FirebaseApp = getApps().length ? getApp() : initializeApp(firebaseConfig);
-  const auth=getAuth(app);
-  const emulator=env.NEXT_PUBLIC_FIREBASE_AUTH_EMULATOR_URL;
-  if(emulator&&!emulatedAuth.has(auth)&&typeof location!=='undefined'&&['localhost','127.0.0.1'].includes(location.hostname)&&firebaseConfig.projectId?.startsWith('demo-')){
-    const url=new URL(emulator);if(url.protocol==='http:'&&['127.0.0.1','localhost'].includes(url.hostname)){connectAuthEmulator(auth,url.origin,{disableWarnings:true});emulatedAuth.add(auth);}
+  const { connectAuthEmulator, getAuth } = await import("firebase/auth");
+  const auth = getAuth(app);
+  const emulator = env.NEXT_PUBLIC_FIREBASE_AUTH_EMULATOR_URL;
+  if (emulator && !emulatedAuth.has(auth) && typeof location !== 'undefined' && ['localhost', '127.0.0.1'].includes(location.hostname) && firebaseConfig.projectId?.startsWith('demo-')) {
+    const url = new URL(emulator);
+    if (url.protocol === 'http:' && ['127.0.0.1', 'localhost'].includes(url.hostname)) {
+      connectAuthEmulator(auth, url.origin, { disableWarnings: true });
+      emulatedAuth.add(auth);
+    }
   }
   return auth;
 }

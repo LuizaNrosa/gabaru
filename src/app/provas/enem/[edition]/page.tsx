@@ -2,6 +2,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import {SafeText} from "@/components/safe-text";
 import { ExamYearIndex } from "@/components/exam-year-index";
 import { ExamEditorial } from "@/components/exam-editorial";
+import { ExamQuestionIndex } from "@/components/exam-question-index";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ENEM_SOURCE, enemExams, enemTitle, readEnemExam } from "@/lib/enem-acervo";
@@ -37,6 +38,7 @@ export default async function Page({ params }: Props) {
     <p className="mt-5 text-lg">{exam.total} itens · caderno organizado por questão.</p>
     <p className="gb-notice mt-6">Consulte cada questão abaixo. As disciplinas e habilidades são classificações de estudo do Gabaru. {verified ? "Este caderno conta com correção pelo gabarito oficial." : "Este caderno ainda não tem correção automática."} {exam.pageCount ? "As páginas integrais aparecem no leitor." : "Os recortes originais aparecem no leitor."} Quando o caderno inclui as duas opções de língua estrangeira, escolha inglês ou espanhol antes de responder.</p>
     <details className="mt-4"><summary className="cursor-pointer py-2 text-sm text-n5">Fonte oficial e outros materiais</summary><div className="gb-actions"><a className="gb-text-link" href={`${ENEM_SOURCE}/${exam.year}`} target="_blank" rel="noopener noreferrer">Consultar a edição no Inep ↗</a><Link className="gb-text-link" href={`/treino?ano=${exam.year}`}>Treinar questões deste ano ↗</Link></div></details>
+    <ExamQuestionIndex prefixo={`/questoes/${exam.id}-q`}/>
     {verification && "language" in verification && <p className="gb-notice mt-5">
       Neste caderno, a correção das questões de língua estrangeira corresponde à opção de inglês.
     </p>}

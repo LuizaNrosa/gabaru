@@ -1,4 +1,5 @@
 type Events = {
+  web_vital: { metric: string; value: number; rating: string; element: string };
   view_prova: { instituicao: string; ano: number; semestre?: number };
   begin_simulado: { instituicao: string; qtd_questoes: number };
   complete_simulado: { instituicao: string; acertos: number; erros: number };
@@ -18,6 +19,7 @@ type AnalyticsWindow = Window & {
 export const gaId = process.env.NEXT_PUBLIC_GA4_ID;
 export const analyticsChoiceKey = "gabaru:analytics";
 let active = false;
+let vitalsStarted = false;
 
 export function setAnalyticsConsent(accepted: boolean) {
   if (!gaId || !/^G-[A-Z0-9]+$/.test(gaId)) return;
@@ -26,6 +28,15 @@ export function setAnalyticsConsent(accepted: boolean) {
   Reflect.set(analytics, `ga-disable-${gaId}`, !accepted);
   const advertisingDisabled = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" };
   if (!accepted) return;
+  if (!vitalsStarted) {
+    vitalsStarted = true;
+    void import("web-vitals/attribution").then(({ onCLS, onINP, onLCP }) => {
+      const options = { generateTarget: (element: Node | null) => element instanceof Element ? element.tagName.toLowerCase() : "unknown" };
+      onCLS(metric => trackAnalytics("web_vital", { metric: metric.name, value: Math.round(metric.value * 1000), rating: metric.rating, element: metric.attribution.largestShiftTarget ?? "unknown" }), options);
+      onINP(metric => trackAnalytics("web_vital", { metric: metric.name, value: Math.round(metric.value), rating: metric.rating, element: metric.attribution.interactionTarget ?? "unknown" }), options);
+      onLCP(metric => trackAnalytics("web_vital", { metric: metric.name, value: Math.round(metric.value), rating: metric.rating, element: metric.attribution.target ?? "unknown" }), options);
+    }).catch(() => { vitalsStarted = false; });
+  }
   if (!analytics.gtag) {
     const queue = analytics.dataLayer ?? [];
     analytics.dataLayer = queue;

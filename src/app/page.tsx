@@ -18,24 +18,22 @@ export default function Home() {
     <main id="conteudo-principal" tabIndex={-1} className="gb-home">
       <section className="gb-hero gb-container" aria-labelledby="gb-title">
         <div className="gb-hero-copy">
-          <p className="gb-eyebrow"><span className="gb-live-dot" /> SEU PRÓXIMO PASSO COMEÇA AQUI</p>
-          <h1 id="gb-title">ENEM, vestibulinhos e vestibulares. <em>É com Gabaru.</em></h1>
-          <p className="gb-lead">Estude com provas oficiais e questões de edições anteriores. Escolha seu objetivo e comece a praticar de graça.</p>
+          <h1 id="gb-title">Estude com <em>provas anteriores</em></h1>
+          <p className="gb-lead">Prepare-se para ETEC, Institutos Federais, ENEM e vestibulares paulistas com provas oficiais e questões de edições anteriores.</p>
           <div className="gb-actions">
-            <Link className="gb-button" href="/provas">Escolher minha prova <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
-            <Link className="gb-text-link" href="/treino">Treinar questões do ENEM <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
+            <a className="gb-button" href="#gb-titulo-escolha">Escolher minha prova <ArrowRight className="inline size-4" aria-hidden="true" /></a>
+            <Link className="gb-text-link" href="/treino">Treinar para o ENEM <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
           </div>
-          <p className="gb-footnote">Grátis para começar, sem cadastro.</p>
+          <p className="gb-footnote">Consulte as provas e comece o treino do ENEM de graça, sem cadastro.</p>
         </div>
         <div className="gb-hero-board">
           {/* section nomeada por título (1.3.1): aria-label em div é ignorado
               por leitores de tela; a região precisa de um papel semântico. */}
           <section className="gb-hero-choice" aria-labelledby="gb-titulo-escolha">
             <div className="gb-hero-choice-heading">
-              <p className="gb-eyebrow">ESCOLHA SEU CAMINHO</p>
               <Simbolo />
             </div>
-            <h2 id="gb-titulo-escolha">Qual é a sua próxima prova?</h2>
+            <h2 id="gb-titulo-escolha" tabIndex={-1}>Qual prova você vai fazer?</h2>
             <div className="gb-choice-list">
               {caminhos.map((item) => <Link key={item.href} href={item.href} className="gb-choice">
                 <span><strong>{item.titulo}</strong><small>{item.texto}</small></span>
@@ -45,15 +43,8 @@ export default function Home() {
           </section>
         </div>
       </section>
-      <section className="gb-home-proof" aria-label="O que você encontra no Gabaru">
-        <div className="gb-container gb-proof-grid">
-          <div><strong>Provas anteriores</strong><span>Escolha por instituição e edição.</span></div>
-          <div><strong>Questões do ENEM</strong><span>Treine por disciplina no seu ritmo.</span></div>
-          <div><strong>Grátis para começar</strong><span>Acesse os treinos disponíveis sem cadastro.</span></div>
-        </div>
-      </section>
-      <section className="gb-home-next"><div className="gb-container gb-home-next-inner"><div><p className="gb-eyebrow">ESTUDO GRATUITO</p><h2>Pratique hoje.<br /><em>Continue amanhã.</em></h2><p>Explore o acervo e encontre o treino disponível para a sua prova. Os recursos e a correção variam conforme a edição.</p></div><Link href="/provas" className="gb-button gb-button-light">Ver acervo de provas <ArrowRight className="inline size-4" aria-hidden="true" /></Link></div></section>
-      <section className="gb-section gb-container gb-home-materials"><div><p className="gb-eyebrow">PARA SEGUIR ESTUDANDO</p><h2>Mais caminhos para aprender.</h2><p>Conheça os materiais gratuitos e as ferramentas disponíveis no Gabaru.</p></div><div className="gb-actions"><Link href="/materiais-gratuitos" className="gb-button">Ver materiais gratuitos <ArrowRight className="inline size-4" aria-hidden="true" /></Link><Link href="/planos" className="gb-text-link">Materiais e videoaulas</Link></div></section>
+      <section className="gb-home-next"><div className="gb-container gb-home-next-inner"><div><h2>Acervo de provas por edição</h2><p>Consulte os cadernos por instituição e ano. Cada edição indica os recursos disponíveis, como PDF oficial, gabarito e questões comentadas.</p></div><Link href="/provas" className="gb-button gb-button-light">Ver acervo de provas <ArrowRight className="inline size-4" aria-hidden="true" /></Link></div></section>
+      <section className="gb-section gb-container gb-home-materials"><div><h2>Materiais para continuar estudando</h2></div><div className="gb-actions"><Link href="/materiais-gratuitos" className="gb-button">Ver materiais gratuitos <ArrowRight className="inline size-4" aria-hidden="true" /></Link><Link href="/planos" className="gb-text-link">Conhecer os planos</Link></div></section>
     </main>
   );
 }

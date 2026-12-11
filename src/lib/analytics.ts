@@ -27,7 +27,10 @@ export function setAnalyticsConsent(accepted: boolean) {
   active = accepted;
   Reflect.set(analytics, `ga-disable-${gaId}`, !accepted);
   const advertisingDisabled = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" };
-  if (!accepted) return;
+  if (!accepted) {
+    analytics.gtag?.("consent", "update", { ...advertisingDisabled, analytics_storage: "denied" });
+    return;
+  }
   if (!vitalsStarted) {
     vitalsStarted = true;
     void import("web-vitals/attribution").then(({ onCLS, onINP, onLCP }) => {
@@ -46,7 +49,6 @@ export function setAnalyticsConsent(accepted: boolean) {
       queue.push(arguments);
     };
     analytics.gtag("consent", "default", { ...advertisingDisabled, analytics_storage: "denied" });
-    analytics.gtag("consent", "update", { ...advertisingDisabled, analytics_storage: "granted" });
     analytics.gtag("js", new Date());
     analytics.gtag("config", gaId, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
     const script = document.createElement("script");
@@ -54,6 +56,7 @@ export function setAnalyticsConsent(accepted: boolean) {
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + gaId;
     document.head.append(script);
   }
+  analytics.gtag?.("consent", "update", { ...advertisingDisabled, analytics_storage: "granted" });
 }
 
 export function trackAnalytics<Name extends keyof Events>(name: Name, params: Events[Name]) {

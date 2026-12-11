@@ -7,7 +7,7 @@ export const emptyFilters:Filters={status:'',habilidade:'',categoria:'',comentad
 export function filtersFromParams(params:URLSearchParams):Filters {return Object.fromEntries(Object.entries(questionParsers).map(([key,parser])=>[key,parser.parse(params.get(key)??'')??parser.defaultValue])) as Filters;}
 export function filterParams(filters:Filters){const params=new URLSearchParams();for(const [key,value] of Object.entries(filters))if(value&&!(key==='pagina'&&value==='1'))params.set(key,value);return params;}
 export function makeSearch(items:SearchItem[]) {
-  const index=new MiniSearch<SearchItem>({fields:['enunciado','tema','banca','disciplina','assunto','habilidade'],idField:'id',processTerm:term=>term.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g,''),searchOptions:{prefix:true,fuzzy:0.15,combineWith:'AND'}});
+  const index=new MiniSearch<SearchItem>({fields:['enunciado','tema','banca','disciplina','assunto','habilidade'],idField:'id',processTerm:term=>term.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),searchOptions:{prefix:true,fuzzy:0.15,combineWith:'AND'}});
   index.addAll(items);return index;
 }
 export const PAGE_SIZE=30;

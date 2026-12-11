@@ -1,9 +1,16 @@
 import 'server-only';
 import {catalogo,nomeTaxonomia} from './index';
-import type {SearchItem} from './search';
+import {makeSearch, type SearchItem} from './search';
 
 /** Itens da busca de /questoes. Ficam fora do HTML: o navegador baixa sob demanda em /questoes/indice-busca. */
 export const searchItems:SearchItem[]=catalogo.questoes.filter(q=>q.nivelQualidade!=='nivel-0-quarentena'&&q.enunciado.trim()&&q.alternativas.length>=4).map(({id,slug,banca,ano,disciplina,assunto,tema,enunciado,habilidade,youtubeVideoId,categoria,nivelQualidade,correta,statusPublicacao})=>({id,slug,banca,ano,disciplina,assunto,tema,enunciado:enunciado.slice(0,400),habilidade,youtubeVideoId,categoria,nivelQualidade,correta,statusPublicacao}));
+
+let searchIndex: ReturnType<typeof makeSearch> | undefined;
+
+export function getSearchIndex() {
+  searchIndex ??= makeSearch(searchItems);
+  return searchIndex;
+}
 
 export const searchLabels:Record<string,string>={enem:'ENEM',vestibulinho:'Vestibulinho',vestibulares:'Vestibulares',...Object.fromEntries([...searchItems.flatMap(q=>[q.disciplina,q.assunto]).map(s=>[s,nomeTaxonomia(s)]),...catalogo.bancas.map(b=>[b.slug,b.sigla])])};
 

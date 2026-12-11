@@ -1,0 +1,117 @@
+import openNext from "./worker.js";
+export * from "./worker.js";
+
+const archivePrefix = "/acervo/";
+const samplePath = "/amostras/ciencias/amostra.pdf";
+const restrictedArchivePath = /gabarit|respost|answer|premium|apostila|resolu|pago|solu[çc]/i;
+
+function responseHeaders(object) {
+  const headers = new Headers();
+  object.writeHttpMetadata(headers);
+  headers.set("content-type", object.key.endsWith(".webp") ? "image/webp" : "application/pdf");
+  headers.set("accept-ranges", "bytes");
+  headers.set("cache-control", "public, max-age=86400, stale-while-revalidate=604800");
+  headers.set("etag", object.httpEtag);
+  headers.set("last-modified", object.uploaded.toUTCString());
+  headers.set("x-content-type-options", "nosniff");
+  return headers;
+}
+
+function parseRange(header, size) {
+  const match = /^bytes=(\d*)-(\d*)$/.exec(header);
+  if (!match || (!match[1] && !match[2])) return null;
+  if (size === 0) return false;
+  if (!match[1]) {
+    const suffix = Number(match[2]);
+    if (!Number.isSafeInteger(suffix) || suffix <= 0) return false;
+    const length = Math.min(suffix, size);
+    return { offset: size - length, length };
+  }
+  const offset = Number(match[1]);
+  const end = match[2] ? Math.min(Number(match[2]), size - 1) : size - 1;
+  if (!Number.isSafeInteger(offset) || offset >= size || end < offset) return false;
+  return { offset, length: end - offset + 1 };
+}
+
+async function serveArchive(request, bucket, key) {
+  const rangeHeader = request.method === "GET" && request.headers.get("range");
+  const ifRange = request.headers.get("if-range");
+  const ifNoneMatch = request.headers.get("if-none-match");
+  const useMetadata = Boolean(rangeHeader || ifNoneMatch || request.method === "HEAD");
+  const metadata = useMetadata ? await bucket.head(key) : null;
+  if (useMetadata && !metadata) return null;
+
+  if (metadata && ifNoneMatch?.split(",").some(tag => {
+    const candidate = tag.trim().replace(/^W\//, "");
+    return candidate === "*" || candidate === metadata.httpEtag;
+  })) return new Response(null, { status: 304, headers: responseHeaders(metadata) });
+
+  if (request.method === "HEAD") {
+    const headers = responseHeaders(metadata);
+    headers.set("content-length", String(metadata.size));
+    return new Response(null, { headers });
+  }
+
+  const range = rangeHeader && (!ifRange || ifRange === metadata.httpEtag)
+    ? parseRange(rangeHeader, metadata.size)
+    : null;
+  if (range === false) {
+    const headers = responseHeaders(metadata);
+    headers.set("content-range", `bytes */${metadata.size}`);
+    return new Response(null, { status: 416, headers });
+  }
+
+  const object = await bucket.get(key, range ? { range } : undefined);
+  if (!object) return null;
+  const headers = responseHeaders(object);
+  if (range) {
+    headers.set("content-length", String(range.length));
+    headers.set("content-range", `bytes ${range.offset}-${range.offset + range.length - 1}/${object.size}`);
+  } else {
+    headers.set("content-length", String(object.size));
+  }
+  return new Response(object.body, { status: range ? 206 : 200, headers });
+}
+
+export default {
+  async fetch(request, env, context) {
+    const restrictedStaging = env.STAGING_ACCESS_REQUIRED === "true";
+    if (restrictedStaging) {
+      const expected = env.STAGING_ACCESS_TOKEN;
+      const received = request.headers.get("X-Gabaru-Staging");
+      const encoder = new TextEncoder();
+      const valid = expected && /^[a-f0-9]{64}$/.test(received ?? "") && received.length === expected.length
+        && crypto.subtle.timingSafeEqual(encoder.encode(expected), encoder.encode(received));
+      if (!valid) return new Response(null, { status: 401, headers: { "cache-control": "no-store" } });
+    }
+    let path;
+    try {
+      path = decodeURIComponent(new URL(request.url).pathname);
+    } catch {
+      return new Response(null, { status: 400 });
+    }
+    const isArchive = path.startsWith(archivePrefix);
+    if (isArchive && restrictedArchivePath.test(path)) {
+      return new Response(null, { status: 404, headers: { "cache-control": "no-store" } });
+    }
+    const isPublicFile = (isArchive && /\.(pdf|webp)$/i.test(path)) || path === samplePath;
+    const fromArchive = isPublicFile && ["GET", "HEAD"].includes(request.method)
+      ? await serveArchive(request, env.GABARU_PUBLIC, "gabaru-publico" + path)
+      : null;
+    const fromSearch = path === "/questoes/indice-busca" && ["GET", "HEAD"].includes(request.method)
+      ? await env.ASSETS.fetch(request)
+      : null;
+    if (fromSearch && [200, 304].includes(fromSearch.status)) {
+      const headers = new Headers(fromSearch.headers);
+      headers.set("content-type", "application/json; charset=utf-8");
+      headers.set("x-robots-tag", "noindex");
+      headers.set("cache-control", restrictedStaging ? "private, no-store" : "public, max-age=300, s-maxage=86400, stale-while-revalidate=604800");
+      return new Response(fromSearch.body, { status: fromSearch.status, headers });
+    }
+    const response = fromArchive ?? await openNext.fetch(request, env, context);
+    if (!restrictedStaging || response.status === 101) return response;
+    const headers = new Headers(response.headers);
+    headers.set("cache-control", "private, no-store");
+    return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+  },
+};

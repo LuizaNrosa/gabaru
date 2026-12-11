@@ -33,3 +33,9 @@ __pycache__/
 # Corpo das apostilas pagas: o repositório é público. O HTML fica no Firestore
 # (scripts/publicar-apostila-matematica.mjs); só o indice.json público entra no Git.
 /content/apostilas/**/*.html
+
+# Cloudflare build and local Worker state
+/.open-next/
+/.wrangler/
+.dev.vars*
+!.dev.vars.example

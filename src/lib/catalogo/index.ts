@@ -1,9 +1,13 @@
 import 'server-only';
 import {questionMetaSchema} from './schema';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Catalogo } from './types';
-export const catalogo = JSON.parse(readFileSync(join(process.cwd(), 'src/data/catalogo-v2.json'), 'utf8')) as Catalogo;
+const workerCatalogPath = '/bundle/server-functions/default/src/data/catalogo-v2.json';
+const catalogPath = existsSync(workerCatalogPath)
+  ? workerCatalogPath
+  : join(process.cwd(), 'src/data/catalogo-v2.json');
+export const catalogo = JSON.parse(readFileSync(catalogPath, 'utf8')) as Catalogo;
 questionMetaSchema.array().parse(catalogo.questoes);
 export const questoesIndexaveis=catalogo.questoes.filter(q=>q.nivelQualidade!=='nivel-0-quarentena');
 export const questoesPublicadas = catalogo.questoes.filter(q => q.nivelQualidade === 'nivel-2-resolucao-comentada');

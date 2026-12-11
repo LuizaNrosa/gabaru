@@ -1,5 +1,13 @@
 import Link from "next/link";
 import { CONTAINER } from "@/components/ui";
+import type { Metadata } from "next";
+
+// 404 não entra no índice, mas mantém os links de saída seguidos.
+// O Next também emite um noindex automático em respostas 404; aqui
+// garantimos que o robots da página seja único e coerente.
+export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (

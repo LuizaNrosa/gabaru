@@ -1,3 +1,4 @@
+import 'katex/dist/katex.min.css';
 import type {MathSegment} from '@/lib/catalogo/types';
 import {sanitizePlainText,sanitizeMath} from '@/lib/security/content';
 import katex from 'katex';

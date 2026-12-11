@@ -45,11 +45,37 @@ jobs:
       - name: Testes (node --test + PGlite)
         run: npm test
 
-      - name: Build de produção
-        # O prebuild baixa PDFs oficiais quando faltam; no CI os acervos já
-        # vêm commitados, então o download é pulado (hash confere).
-        run: npm run build
+      - name: Compilar o Worker
+        run: npm run cf:build
         env:
-          # Nenhuma credencial real: o site degrada com elegância sem elas
-          # (rotas dependentes respondem 503 — comportamento provado).
           NEXT_PUBLIC_SITE_URL: https://gabaru.com.br
+          NEXT_PUBLIC_INDEXAR: "1"
+
+      - name: Preparar Chromium para os testes de interface
+        run: npx --no-install playwright install --with-deps chromium
+
+      - name: Verificar o preview do Worker
+        env:
+          VERIFY_EXTERNAL_SERVER: "1"
+          VERIFY_BASE_URL: http://127.0.0.1:3000
+          LHCI_BASE_URL: http://127.0.0.1:3000
+        run: |
+          mkdir -p work
+          npx --no-install wrangler dev --local --ip 127.0.0.1 --port 3000 --var STAGING_ACCESS_REQUIRED:false --var NEXT_PUBLIC_INDEXAR:1 --show-interactive-dev-session=false > work/workerd-ci.log 2>&1 &
+          worker_pid=$!
+          trap 'kill "$worker_pid" 2>/dev/null || true' EXIT
+          curl --fail --silent --show-error --retry 15 --retry-connrefused --retry-delay 2 --max-time 5 "$VERIFY_BASE_URL/" > /dev/null
+          npx --no-install playwright test tests/e2e/workers-publico.spec.ts tests/e2e/nota-de-corte-acessibilidade.spec.ts
+          CHROME_PATH="$(command -v google-chrome)" npx --yes @lhci/cli@0.15.1 autorun --config=lighthouserc.cjs
+
+      - name: Guardar relatórios de qualidade
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: qualidade-workers
+          path: |
+            work/workerd-ci.log
+            work/lighthouse/
+            work/engenharia-total/playwright-resultados.json
+            test-results/
+          if-no-files-found: ignore

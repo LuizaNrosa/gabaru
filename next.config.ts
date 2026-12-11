@@ -12,7 +12,7 @@ const gaTag = gaConfigured ? " https://www.googletagmanager.com" : "";
 const gaCollector = gaConfigured ? " https://*.google-analytics.com https://*.analytics.google.com" : "";
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' https://apis.google.com${gaTag}${isDev ? " 'unsafe-eval'" : ""}`,
+  `script-src 'self' 'unsafe-inline' https://apis.google.com https://static.cloudflareinsights.com${gaTag}${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
   "img-src 'self' data: blob: https://i.ytimg.com https://lh3.googleusercontent.com",
@@ -38,10 +38,11 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   outputFileTracingExcludes: { "/*": ["./bibliografia-pdfs/**", "./work/**", "./public/**/*.webp", "./public/**/*.png", "./public/**/*.jpg", "./public/**/*.jpeg", "./node_modules/@napi-rs/canvas/**", "./node_modules/@napi-rs/canvas-*/**"] },
+  outputFileTracingIncludes: { "/*": ["./node_modules/pg-cloudflare/**/*"] },
   poweredByHeader: false,
 
   async redirects() {
-    return [{source:"/sitemap-index.xml",destination:"/sitemap.xml",statusCode:301},...Array.from({length:5},(_,i)=>({source:`/questoes/enem-2011-d2-q09${i+1}`,destination:`https://gabaru.com.br/questoes/enem-2011-d2-q09${i+1}-en`,statusCode:301})),{
+    return [{source:"/sitemap-index.xml",destination:"/sitemap.xml",statusCode:301},{source:"/busca",destination:"/questoes",statusCode:301},...Array.from({length:5},(_,i)=>({source:`/questoes/enem-2011-d2-q09${i+1}`,destination:`https://gabaru.com.br/questoes/enem-2011-d2-q09${i+1}-en`,statusCode:301})),{
       source: "/:path*",
       has: [{ type: "host", value: "www\\.gabaru\\.com\\.br" }],
       destination: "https://gabaru.com.br/:path*",

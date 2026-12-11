@@ -1,0 +1,30 @@
+{
+  "name": "gabaru-staging",
+  "account_id": "affafd23d09e72efc0414fd516ccca55",
+  "main": ".open-next/worker.stage.mjs",
+  "base_dir": ".open-next",
+  "find_additional_modules": true,
+  "rules": [
+    { "type": "ESModule", "globs": ["*server-functions/default/handler.mjs"] },
+    { "type": "Text", "globs": ["server-functions/default/src/data/catalogo-v2.json"], "fallthrough": false },
+    { "type": "Data", "globs": ["*.excluded-data-module"], "fallthrough": false },
+    { "type": "CompiledWasm", "globs": ["*.excluded-wasm-module"], "fallthrough": false }
+  ],
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "vars": { "STAGING_ACCESS_REQUIRED": "true" },
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "r2_buckets": [
+    { "binding": "GABARU_PUBLIC", "bucket_name": "gabaru-staging-public" },
+    { "binding": "GABARU_PRIVATE", "bucket_name": "gabaru-staging-private" },
+    { "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "gabaru-staging-next-cache" }
+  ]
+}

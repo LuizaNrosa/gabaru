@@ -25,6 +25,7 @@
     "resolucoes:lote": "node scripts/gerar-resolucoes-lote.mjs",
     "validar:fase2": "node --test tests/catalogo-v2.test.mjs tests/qualidade-fase2.test.mjs tests/sitemap-fase2.test.mjs tests/resolucoes-checkpoint.test.mjs",
     "validar:links": "node scripts/verificar-links-internos.mjs",
+    "validar:orfas": "node scripts/verificar-orfas.mjs",
     "validar:fluxos-fase2": "node scripts/verificar-fase2.mjs",
     "acervo:sanear": "node scripts/sanear-acervo.mjs",
     "test:e2e": "playwright test",
@@ -37,7 +38,9 @@
     "check:oxlint": "npx --yes oxlint@latest --nextjs-plugin --react-plugin src",
     "fix:oxlint": "npx --yes oxlint@latest --fix --nextjs-plugin --react-plugin src",
     "check:knip": "npx --yes knip@latest",
-    "postbuild": "node scripts/gerar-sitemaps.mjs"
+    "postbuild": "node scripts/gerar-sitemaps.mjs",
+    "cf:build": "opennextjs-cloudflare build && node scripts/preparar-worker-cloudflare.mjs",
+    "cf:preview": "opennextjs-cloudflare preview --var STAGING_ACCESS_REQUIRED:false"
   },
   "dependencies": {
     "@t3-oss/env-nextjs": "^0.13.11",
@@ -45,7 +48,6 @@
     "firebase": "^13.3.0",
     "firebase-admin": "^14.5.1",
     "function-plot": "^1.26.0",
-    "isomorphic-dompurify": "^4.9.0",
     "katex": "^0.19.1",
     "lucide-react": "^1.84.0",
     "minisearch": "^7.2.0",
@@ -56,10 +58,12 @@
     "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "sanitize-html": "^2.18.2",
     "server-only": "^0.0.1",
     "smiles-drawer": "^2.4.2",
     "stripe": "^17.0.0",
     "ts-fsrs": "^6.0.1",
+    "web-vitals": "^6.2.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -67,6 +71,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@electric-sql/pglite": "^0.6.1",
     "@napi-rs/canvas": "1.2.1",
+    "@opennextjs/cloudflare": "1.20.20",
     "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/htmlhint": "^1.1.5",
@@ -75,18 +80,22 @@
     "@types/pg": "^8.23.1",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
+    "@types/sanitize-html": "^2.16.2",
     "eslint": "^9.0.0",
     "eslint-config-next": "^16.4.6",
     "eslint-plugin-security": "^4.2.1",
     "htmlhint": "^1.9.2",
     "linkinator": "^8.1.0",
+    "pagefind": "1.6.0",
     "pdfjs-dist": "6.5.438",
     "playwright": "^1.65.0",
     "postcss": "^8.5.34",
     "schema-dts": "^2.1.0",
+    "sharp": "0.35.5",
     "tailwindcss": "^4.0.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "wrangler": "4.172.1"
   },
   "overrides": {
     "@grpc/grpc-js": "1.14.6",
@@ -101,7 +110,8 @@
     },
     "linkinator": {
       "glob": "15.0.0"
-    }
+    },
+    "sharp": "0.35.5"
   },
   "author": {
     "name": "Luiza Nascimento Rosa",

@@ -25,21 +25,37 @@ test("a consulta tem nome acessível e oferece a página da instituição", asyn
     .toEqual([]);
 });
 
-test("o menu móvel referencia a navegação apenas quando ela está montada", async ({ page }) => {
+test("o menu móvel mantém a relação ARIA e devolve o foco com Escape", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 760 });
   await page.goto("/nota-de-corte");
 
   const toggle = page.getByRole("button", { name: "Abrir menu" });
   const nav = page.getByRole("navigation", { name: "Navegação móvel" });
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
-  await expect(toggle).not.toHaveAttribute("aria-controls", /.+/);
+  await expect(toggle).toHaveAttribute("aria-controls", "gb-mobile-nav");
   await expect(nav).toHaveCount(0);
+  await expect(page.locator("#gb-mobile-nav")).toHaveAttribute("hidden", "");
 
   await toggle.press("Enter");
   const close = page.getByRole("button", { name: "Fechar menu" });
   await expect(close).toHaveAttribute("aria-controls", "gb-mobile-nav");
   await expect(close).toHaveAttribute("aria-expanded", "true");
   await expect(nav).toHaveAttribute("id", "gb-mobile-nav");
+  await page.keyboard.press("Tab");
+  await expect(nav.getByRole("link", { name: "Vestibulinho ETEC" })).toBeFocused();
+  const resultado = await new AxeBuilder({ page })
+    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
+    .analyze();
+  expect(resultado.violations.map(({ id }) => id)).toEqual([]);
+  await page.keyboard.press("Escape");
+  await expect(toggle).toBeFocused();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(nav).toHaveCount(0);
+
+  await toggle.press("Enter");
+  await nav.getByRole("link", { name: "ENEM", exact: true }).click();
+  await expect(page).toHaveURL(/\/enem$/);
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
 });
 
 test("a navegação rápida mantém fundo opaco e links acessíveis no celular", async ({ page }) => {

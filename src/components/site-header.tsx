@@ -2,14 +2,14 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Wordmark } from "@/components/logo";
 import { EM_CONSTRUCAO } from "@/lib/construcao";
 const links = [
   ["Vestibulinho ETEC", "/etec"],
   ["Vestibulinhos", "/pre-vestibulinho"],
   ["Nota de corte", "/nota-de-corte"],
-  ["ENEM", "/pre-vestibular"],
+  ["ENEM", "/enem"],
   ["Questões", "/questoes"],
   ["Livros", "/livros"],
   ["Videoaulas", "/videoaulas"],
@@ -22,13 +22,27 @@ function secaoAtiva(pathname: string, href: string): boolean {
 }
 
 export function SiteHeader() {
-  const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  return <SiteNavigation key={pathname} pathname={pathname} />;
+}
+
+function SiteNavigation({ pathname }: { pathname: string }) {
+  const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
+
+  function current(href: string) {
+    if (pathname === href) return "page";
+    if (secaoAtiva(pathname, href)) return "location";
+  }
+
   return (
     <header
       className="gb-header"
       onKeyDown={(e) => {
-        if (e.key === "Escape") setOpen(false);
+        if (e.key !== "Escape" || !open) return;
+        e.preventDefault();
+        setOpen(false);
+        menuButton.current?.focus();
       }}
     >
       {EM_CONSTRUCAO && (
@@ -52,45 +66,48 @@ export function SiteHeader() {
             <Link
               key={href}
               href={href}
-              aria-current={secaoAtiva(pathname, href) ? "page" : undefined}
+              aria-current={current(href)}
             >
               {label}
             </Link>
           ))}
         </nav>
-        <Link href="/login" className="gb-login">
+        <Link href="/login" className="gb-login" onNavigate={() => setOpen(false)}>
           Entrar <ArrowRight className="inline size-4" aria-hidden="true" />
         </Link>
         <button
+          ref={menuButton}
           type="button"
           className="gb-menu-toggle"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
           aria-expanded={open}
-          aria-controls={open ? "gb-mobile-nav" : undefined}
-          onClick={() => setOpen(!open)}
+          aria-controls="gb-mobile-nav"
+          onClick={() => setOpen(previous => !previous)}
         >
           {open ? "Fechar −" : "Menu +"}
         </button>
       </div>
-      {open && (
         <nav
           id="gb-mobile-nav"
           className="gb-mobile-nav"
           aria-label="Navegação móvel"
+          hidden={!open}
         >
           {links.map(([label, href]) => (
             <Link
               key={href}
               href={href}
-              onClick={() => setOpen(false)}
-              aria-current={secaoAtiva(pathname, href) ? "page" : undefined}
+              onNavigate={() => {
+                setOpen(false);
+                if (pathname === href) menuButton.current?.focus();
+              }}
+              aria-current={current(href)}
             >
               {label}
               <span aria-hidden="true">↗</span>
             </Link>
           ))}
         </nav>
-      )}
     </header>
   );
 }

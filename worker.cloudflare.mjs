@@ -90,6 +90,29 @@ export default {
     } catch {
       return new Response(null, { status: 400 });
     }
+    if (["/api/loja/apostila-matematica","/api/etec/caderno"].includes(path) && request.method === "GET") {
+      const headers = new Headers(request.headers);
+      headers.set("x-gabaru-verificar-acesso", "1");
+      const access = await openNext.fetch(new Request(request, { headers }), env, context);
+      if (access.status !== 204) return access;
+      if(path==="/api/etec/caderno"){
+        const parts=await Promise.all([0,1,2,3].map(i=>env.GABARU_PRIVATE.get("colecao/939-v1-"+i)));
+        if(parts.some(x=>!x))return new Response(null,{status:503});
+        const stream=new FixedLengthStream(parts.reduce((n,x)=>n+x.size,0));
+        const send=async()=>{for(const [i,x] of parts.entries())await x.body.pipeTo(stream.writable,{preventClose:i<3});};
+        send().catch(()=>stream.writable.abort().catch(()=>{}));
+        return new Response(stream.readable,{headers:{"content-type":"application/pdf","content-disposition":'attachment; filename="Gabaru-ETEC-939.pdf"',"cache-control":"private, no-store"}});
+      }
+      const object = await env.GABARU_PRIVATE.get("apostilas/matematica-etec/Gabaru-Matematica-Completa.pdf");
+      if (!object) return new Response("A apostila está temporariamente indisponível.", { status: 404, headers: { "cache-control": "private, no-store" } });
+      return new Response(object.body, { headers: {
+        "content-type": "application/pdf",
+        "content-disposition": 'attachment; filename="Gabaru-Matematica-ETEC.pdf"',
+        "content-length": String(object.size),
+        "cache-control": "private, no-store",
+        "x-content-type-options": "nosniff",
+      } });
+    }
     const isArchive = path.startsWith(archivePrefix);
     if (isArchive && restrictedArchivePath.test(path)) {
       return new Response(null, { status: 404, headers: { "cache-control": "no-store" } });

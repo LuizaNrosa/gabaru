@@ -27,3 +27,17 @@ test('valor adulterado na compra da apostila não libera nada',async()=>{const {
 test('pagamento da assinatura preserva a apostila já comprada',async()=>{const {db,records}=fixture();records.set('billing_entitlements/alice',{produtos:{'apostila-matematica-etec':{grantedAt:now,orderId:'x',paymentId:'mercadopago_9'}}});await applyBillingEvent(db,{eventId:'s1',type:'payment',resourceId:'123'},snapshot,'7',now);const ent=records.get('billing_entitlements/alice') as {produtos:Record<string,unknown>;grants:Record<string,number>};expect(ent.produtos['apostila-matematica-etec']).toBeTruthy();expect(Object.keys(ent.grants)).toHaveLength(1);});
 test('pedido de produto aceita só id do catálogo, nunca preço',async()=>{const {compraSchema,produtos}=await import('@/lib/loja/produtos');const good={produto:'apostila-matematica-etec',requestId:'bfe63d80-7ba4-4b46-afc3-206a5ffce484'};expect(compraSchema.safeParse(good).success).toBe(true);for(const field of [{preco:1},{precoCentavos:1},{uid:'victim'},{produto:'outro'}])expect(compraSchema.safeParse({...good,...field}).success).toBe(false);expect(produtos['apostila-matematica-etec'].precoCentavos).toBe(1500);});
 test('Pix do produto usa a descrição do catálogo',async()=>{let body:Record<string,unknown>={};const order={id:orderId,uid:'alice',email:'alice@example.invalid',plan:'produto' as const,produto:'apostila-matematica-etec' as const,descricao:'Gabaru: Apostila de Matemática ETEC (acesso vitalício)',method:'pix' as const,days:0,amountCents:1500,provider:'mercadopago' as const,status:'creating',createdAt:now};const p=new MercadoPagoProvider(config,async(_u,init)=>{body=JSON.parse(String(init?.body));return new Response(JSON.stringify({id:'123',collector_id:7,transaction_amount:15,currency_id:'BRL',point_of_interaction:{transaction_data:{qr_code:'pix',qr_code_base64:'YWJj'}}}));});await p.createCheckout(order);expect(body.description).toBe(order.descricao);expect(body.transaction_amount).toBe(15);});
+test('coleção ETEC concede 30 dias uma vez, reserva a posição 100 e revoga no estorno',async()=>{
+ const {db,records}=fixture();
+ records.set('billing_counters/etec939',{total:99});
+ records.set('billing_orders/'+orderId,{...records.get('billing_orders/'+orderId),colecao:'etec939',amountCents:2500});
+ const run=(eventId:string,status:string)=>applyBillingEvent(db,{type:'payment',resourceId:'123',eventId},{...snapshot,status,amountCents:2500},'7',now);
+ await run('one','pending');
+ expect(records.has('etec939/alice')).toBe(false);
+ await run('two','approved');
+ await run('three','approved');
+ expect(records.get('etec939/alice')).toMatchObject({position:100,until:now+30*86400000});
+ expect(records.get('billing_counters/etec939')?.total).toBe(100);
+ await run('four','refunded');
+ expect(records.get('etec939/alice')?.until).toBe(0);
+});

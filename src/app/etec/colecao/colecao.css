@@ -1,0 +1,27 @@
+.colecao-etec{max-width:72rem}.colecao-instrucoes,.colecao-treino,.colecao-futuro{margin:2rem 0;padding:clamp(1.25rem,3vw,2rem);border:1px solid #d5ccb8;border-radius:14px;background:#fbf8f1}.colecao-instrucoes{background:#f2e5d2}.colecao-instrucoes ol{padding-left:1.5rem;line-height:1.9}.colecao-instrucoes p{margin-top:1rem}.colecao-botao{display:inline-block;background:#ac211b;color:#fff;border:0;border-radius:6px;padding:.9rem 1.2rem;font-weight:800;cursor:pointer;text-decoration:none}.colecao-botao:hover{background:#851811}.colecao-treino-cab{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.colecao-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.8rem;margin:1.5rem 0}.colecao-questao{border:1px solid #d5ccb8;border-radius:9px;padding:.8rem 1rem;background:white}.colecao-questao legend{font-weight:800;padding:0 .3rem}.colecao-alternativas{display:flex;gap:.4rem;flex-wrap:wrap}.colecao-alternativas label{position:relative;cursor:pointer}.colecao-alternativas input{position:absolute;opacity:0}.colecao-alternativas span{display:grid;place-items:center;width:2.6rem;height:2.6rem;border:1px solid #877c70;border-radius:50%;font-weight:700}.colecao-alternativas input:focus-visible+span{outline:3px solid #1b5d9a;outline-offset:2px}.colecao-alternativas .selecionada span{background:#2e3f38;color:white;border-color:#2e3f38}.colecao-feedback{margin:.7rem 0 0}.colecao-resultado{padding:1.25rem;background:#dce9df;border-radius:8px}.colecao-futuro{border-left:5px solid #b1251b}
+.colecao-etec{color:#14392f;padding-block:2rem 5rem;line-height:1.6}
+.colecao-etec nav,.colecao-etec .detalhe,.colecao-etec .atalhos{font-size:.9rem}
+.colecao-etec a:not(.colecao-botao){text-decoration:underline;text-underline-offset:4px}
+.vitrine{display:grid;grid-template-columns: .87fr 1.13fr;gap:6%;align-items:center;margin:2rem 0}
+.livro{display:grid;place-items:center;position:relative;background:repeating-linear-gradient(0deg,#e1e9dd 0 27px,#d2dfd0 27px 28px);padding:14% 15%}
+.livro img{width:100%;height:auto;transform:rotate(-4deg);box-shadow:3px 3px #fdf9f0,5px 5px #cbbfa7,10px 20px 32px #13392f35}
+.livro span{position:absolute;right:5%;bottom:11%;background:#ffc967;color:#17372e;padding:12px 19px;transform:rotate(5deg);font-weight:900;letter-spacing:.06em;font-size:.82rem}
+.colecao-etec .selo{color:#a92119;font-size:.76rem;letter-spacing:.14em;font-weight:850}
+.vitrine h1,.colecao-etec h2{font-weight:800;letter-spacing:-.045em;line-height:1.06;margin:.7rem 0 1.2rem}
+.vitrine h1{font-size:clamp(2.2rem,4vw,3.65rem)}
+.colecao-etec h2{font-size:clamp(1.6rem,3vw,2.45rem)}
+.preco,.atalhos,.bonus{display:flex;align-items:center;gap:1.3rem}
+.preco{margin:1rem 0}.preco strong{font-size:2.5rem;letter-spacing:-.05em}.preco span{font-size:.86rem;line-height:1.35;border-left:1px solid #bdb5a2;padding-left:1rem}
+.vitrine .colecao-botao{width:100%;text-align:center;color:#fff;background:#ad251a}
+.vitrine .detalhe,.nova-conta{display:block;margin:.85rem 0}.nova-conta{text-align:center;font-weight:700}
+.bonus{background:#123a32;color:#fff9eb;padding:1.6rem 2rem}.bonus strong{color:#ffce78;flex:none}
+.indice{margin:3.5rem 0}.indice ol{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem;padding:0;margin:1rem 0}.indice li{display:flex;justify-content:space-between;border-bottom:1px solid #cfc6af;padding:.8rem 0}.indice b{color:#a52217}
+.colecao-etec :focus-visible{outline:3px solid #146ac2;outline-offset:4px}.colecao-etec button:disabled{opacity:.65;cursor:default}
+#treino{scroll-margin-top:6rem}.colecao-etec .colecao-instrucoes ol{list-style:decimal;margin-bottom:1rem}
+@media(max-width:760px){.vitrine,.indice ol{grid-template-columns:1fr;gap:0}.livro{display:none}.bonus{display:grid;gap:.5rem;padding:1.2rem}.vitrine h1{font-size:2.3rem}.colecao-etec .colecao-questao{min-width:0;padding:.65rem}.colecao-alternativas{gap:.22rem}.colecao-alternativas span{width:clamp(2rem,10vw,2.6rem)}}
+@media(max-width:760px){.vitrine .livro{display:block;float:right;width:80px;padding:0;background:none;position:absolute;right:1.8rem;top:0}.vitrine{position:relative}.livro span{display:none}.vitrine header .selo{max-width:55%;min-height:112px;display:flex;align-items:center}}
+.apoio939,.ajuda939{background:#e1eadd;color:#14392f;padding:1.25rem;border-left:4px solid #205440;margin:1rem 0}
+.apoio939{display:flex;align-items:center;gap:1.5rem;justify-content:space-between}.apoio939 p{max-width:54ch}.apoio939 a{flex:none}
+.amostra939{display:inline-block;margin-top:.8rem;font-weight:700;color:#942019}
+#indice939,#pedido939{scroll-margin-top:7rem}
+@media(max-width:760px){.apoio939{display:grid;gap:1rem}}

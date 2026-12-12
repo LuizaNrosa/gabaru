@@ -13,6 +13,27 @@ export async function applyBillingEvent(db:Firestore,event:BillingNotification,s
  if(snapshot.amountCents!==order.amountCents||snapshot.currency!=='BRL')throw Error('billing-amount-mismatch');
  const paymentRef=db.collection('billing_payments').doc(providerName+'_'+snapshot.resourceId),entitlementsRef=db.collection('billing_entitlements').doc(order.uid);
  const paid=await tx.get(paymentRef),entitlements=await tx.get(entitlementsRef),owner=await tx.get(ownerRef);if(paid.exists&&paid.data()?.orderId!==order.id)throw Error('billing-payment-owner-mismatch');
+ if(order.colecao==='etec939'){
+  if(order.method!=='pix'||order.amountCents!==2500||order.days!==30)throw Error('invalid-collection');
+  const ref=db.collection('etec939').doc(order.uid),counter=db.collection('billing_counters').doc('etec939');
+  const current=(await tx.get(ref)).data()??{};
+  const approved=snapshot.status==='approved';
+  if(approved&&!paid.data()?.grantedAt){
+   if(!snapshot.paidAt||snapshot.paidAt>now+300000)throw Error('invalid-date');
+   let position=Number(current.position||0);
+   if(!position){
+    position=Number((await tx.get(counter)).data()?.total||0)+1;
+    tx.set(counter,{total:position});
+   }
+   tx.set(ref,{position,until:Math.max(now,Number(current.until||0))+30*86400000,payment:snapshot.resourceId},{merge:true});
+  }else if(['refunded','charged_back','cancelled'].includes(snapshot.status)&&current.payment===snapshot.resourceId){
+   tx.set(ref,{until:0},{merge:true});
+  }
+  tx.set(paymentRef,{orderId:order.id,uid:order.uid,status:snapshot.status,grantedAt:paid.data()?.grantedAt??(approved?now:null),updatedAt:now});
+  tx.update(orderRef,{status:snapshot.status,updatedAt:now});
+  tx.create(eventRef,{processedAt:now,resourceId:event.resourceId,type:event.type,provider:order.provider});
+  return {replayed:false,accessGranted:approved};
+ }
  // Produto avulso (compra única): libera só o produto; nunca mexe no plano premium nem nos grants da assinatura.
  if(order.plan==='produto'){
   if(!order.produto||order.method!=='pix')throw Error('billing-product-invalid');

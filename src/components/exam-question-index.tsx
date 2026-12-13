@@ -13,8 +13,8 @@ export function ExamQuestionIndex({ prefixo }: { prefixo: string }) {
   const grupos = new Map<string, { numero: string; href: string }[]>();
   for (const { href } of questoes) {
     // Cauda após o prefixo: "q001" ou "fase1-v1-q002" ou "regular-<id>-q069".
-    const cauda = href.slice(prefixo.length).replace(/^-/, "");
-    const m = cauda.match(/^(?:([a-z0-9][a-z0-9-]*?)-)?q(\d+)$/i);
+    const cauda = href.slice(prefixo.replace(/-q$/, "-").length).replace(/^-/, "");
+    const m = cauda.match(/^(?:([a-z0-9][a-z0-9-]*?)-)?q(\d+)(?:-en|-es)?$/i);
     if (!m) continue;
     const chave = m[1] ?? "prova";
     if (!grupos.has(chave)) grupos.set(chave, []);
@@ -38,7 +38,7 @@ export function ExamQuestionIndex({ prefixo }: { prefixo: string }) {
           <ol className="mt-1 flex flex-wrap gap-x-4 gap-y-2" role="list">
             {itens.map((q) => (
               <li key={q.href}>
-                <Link className="gb-text-link text-sm" href={q.href}>
+                <Link prefetch={false} className="gb-text-link text-sm" href={q.href}>
                   Questão {Number(q.numero)}
                 </Link>
               </li>

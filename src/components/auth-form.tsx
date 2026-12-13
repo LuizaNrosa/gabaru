@@ -29,7 +29,8 @@ export function AuthForm({ modo }: { modo: "login" | "cadastro" }) {
     try {
       if (cadastro) await signUp(nome, email, senha);
       else await signIn(email, senha);
-      router.push(new URLSearchParams(window.location.search).get("next")==="/etec/colecao"?"/etec/colecao":"/painel");
+      const target=new URLSearchParams(window.location.search).get("next");
+      router.push(target==="/etec/colecao"||target==="/ifsp/colecao"?target:"/painel");
     } catch (err) {
       setErro(friendlyAuthError(err));
     } finally {
@@ -42,7 +43,8 @@ export function AuthForm({ modo }: { modo: "login" | "cadastro" }) {
     setEnviando(true);
     try {
       await signInWithGoogle();
-      router.push(new URLSearchParams(window.location.search).get("next")==="/etec/colecao"?"/etec/colecao":"/painel");
+      const target=new URLSearchParams(window.location.search).get("next");
+      router.push(target==="/etec/colecao"||target==="/ifsp/colecao"?target:"/painel");
     } catch (err) {
       setErro(friendlyAuthError(err));
     } finally {

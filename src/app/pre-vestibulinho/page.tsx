@@ -13,7 +13,7 @@ export const metadata=metaPagina({
 const escolas=[
  ["ETEC","São Paulo","Disponível"],
  ["IFSC","Santa Catarina","Próximo lote"],
- ["IFSP","São Paulo","Em preparação"],
+ ["IFSP","São Paulo","Disponível"],
  ["COLUNI","Minas Gerais · UFV"],
  ["Embraer","São Paulo"],
  ["IFAM","Amazonas"],["IFBA","Bahia"],["IFCE","Ceará"],["IFMG","Minas Gerais"],
@@ -42,9 +42,16 @@ export default function Page(){
  <li key={nome}><div><h3>{nome}</h3><small>{estado}</small></div>
  <span className={status?'pv-status':'pv-plano'}>{status||'Caderno previsto'}</span>
  <Link href={'/provas/'+nome.toLowerCase()}>Provas de {nome} <ArrowUpRight size={16} aria-hidden/></Link>
+ {nome==='IFSP'&&<Link className="pv-buy" href="/ifsp/colecao">Ver PDF · R$ 10</Link>}
  {nome==='ETEC'&&<a href="#caderno" className="pv-buy">Ver PDF · R$ 10</a>}
  </li>)}</ul>
  </section>
+ <section className="pv-feature mb-8">
+ <Image src="/capas/ifsp-300.png" alt="Capa do Caderno de Resolução IFSP" width={595} height={842} unoptimized/>
+ <div><p className="pv-label">Disponível agora · IFSP</p><h2>Matemática e Português em 10 provas do IFSP</h2>
+ <p>São 150 questões de cada matéria. Os textos, gráficos e tirinhas acompanham os exercícios. Resolva primeiro e confira o gabarito oficial no fim.</p>
+ <Link className="pv-button" href="/ifsp/colecao">Conhecer o caderno · R$ 10</Link><small>Pix único. Baixe em até 30 dias e guarde o PDF.</small>
+ <Link href="/provas/ifsp">Ver provas gratuitas →</Link></div></section>
  <section id="caderno" className="pv-feature">
  <Image src="/capas/etec-939.png" alt="Capa do Caderno de Resolução ETEC" width={595} height={842} unoptimized/>
  <div><p className="pv-label">Disponível agora · ETEC</p>
@@ -55,7 +62,7 @@ export default function Page(){
  <small>Pix único, sem renovação. Baixe em até 30 dias e guarde o PDF.</small>
  <Link href="/etec/colecao#treino">Experimentar a prova grátis →</Link></div>
  </section>
- <section className="pv-end"><div><BookOpen aria-hidden/><h2>Seu IF ainda não tem caderno?</h2><p>Comece pelas provas gratuitas. A próxima coleção será a do IFSC, em Santa Catarina. Também estamos preparando o material do IFSP, em São Paulo.</p><Link href="/provas/if">Ver outros Institutos Federais →</Link></div>
+ <section className="pv-end"><div><BookOpen aria-hidden/><h2>Seu IF ainda não tem caderno?</h2><p>Comece pelas provas gratuitas. A próxima coleção será a do IFSC, em Santa Catarina. O caderno do IFSP, em São Paulo, já está disponível.</p><Link href="/provas/if">Ver outros Institutos Federais →</Link></div>
  <div><PlayCircle aria-hidden/><h2>Aulas online e cursos em vídeo</h2><p>Estamos preparando aulas para acompanhar a resolução das questões. Por enquanto, você pode estudar com os cadernos e as provas anteriores.</p><a href="https://wa.me/5511981803906" rel="noopener noreferrer" target="_blank">Tirar uma dúvida com a Luiza ↗</a></div></section>
  </div></main>
 }

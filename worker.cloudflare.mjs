@@ -90,7 +90,7 @@ export default {
     } catch {
       return new Response(null, { status: 400 });
     }
-    if (["/api/loja/apostila-matematica","/api/etec/caderno","/api/ifsp/caderno","/api/ifsc/caderno","/api/coluni/caderno"].includes(path) && request.method === "GET") {
+    if (["/api/loja/apostila-matematica","/api/etec/caderno","/api/ifsp/caderno","/api/ifsc/caderno","/api/coluni/caderno","/api/embraer/caderno"].includes(path) && request.method === "GET") {
       const headers = new Headers(request.headers);
       headers.set("x-gabaru-verificar-acesso", "1");
       const access = await openNext.fetch(new Request(request, { headers }), env, context);
@@ -101,14 +101,15 @@ export default {
         if(!file)return new Response(null,{status:503});
         return new Response(file.body,{headers:{"content-type":"application/pdf","content-disposition":'attachment; filename="Gabaru-COLUNI-582.pdf"',"content-length":String(file.size),"cache-control":"private, no-store","x-content-type-options":"nosniff"}});
       }
+      const embraer=path==="/api/embraer/caderno";
       const ifsc=path==="/api/ifsc/caderno";
-      if(ifsc||ifsp||path==="/api/etec/caderno"){
-        const parts=await Promise.all((ifsc?[0,1,2]:ifsp?[0,1]:[0,1,2,3]).map(i=>env.GABARU_PRIVATE.get((ifsc?"colecao/ifsc436-v1-":ifsp?"colecao/ifsp300-v1-":"colecao/939-v1-")+i)));
+      if(embraer||ifsc||ifsp||path==="/api/etec/caderno"){
+        const parts=await Promise.all((embraer?[0,1]:ifsc?[0,1,2]:ifsp?[0,1]:[0,1,2,3]).map(i=>env.GABARU_PRIVATE.get((embraer?"colecao/embraer580-v1-":ifsc?"colecao/ifsc436-v1-":ifsp?"colecao/ifsp300-v1-":"colecao/939-v1-")+i)));
         if(parts.some(x=>!x))return new Response(null,{status:503});
         const stream=new FixedLengthStream(parts.reduce((n,x)=>n+x.size,0));
-        const send=async()=>{for(const [i,x] of parts.entries())await x.body.pipeTo(stream.writable,{preventClose:i<3});};
+        const send=async()=>{for(const [i,x] of parts.entries())await x.body.pipeTo(stream.writable,{preventClose:i<parts.length-1});};
         send().catch(()=>stream.writable.abort().catch(()=>{}));
-        return new Response(stream.readable,{headers:{"content-type":"application/pdf","content-disposition":ifsc?'attachment; filename="Gabaru-IFSC-436.pdf"':ifsp?'attachment; filename="Gabaru-IFSP-300.pdf"':'attachment; filename="Gabaru-ETEC-939.pdf"',"cache-control":"private, no-store"}});
+        return new Response(stream.readable,{headers:{"content-type":"application/pdf","content-disposition":embraer?'attachment; filename="Gabaru-EMBRAER-580.pdf"':ifsc?'attachment; filename="Gabaru-IFSC-436.pdf"':ifsp?'attachment; filename="Gabaru-IFSP-300.pdf"':'attachment; filename="Gabaru-ETEC-939.pdf"',"cache-control":"private, no-store"}});
       }
       const object = await env.GABARU_PRIVATE.get("apostilas/matematica-etec/Gabaru-Matematica-Completa.pdf");
       if (!object) return new Response("A apostila está temporariamente indisponível.", { status: 404, headers: { "cache-control": "private, no-store" } });

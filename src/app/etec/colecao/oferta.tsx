@@ -4,16 +4,16 @@ import {trackAnalytics} from '@/lib/analytics';
 import Link from 'next/link';
 import {useAuth} from '@/context/auth-context';
 import type {CheckoutResult} from '@/lib/billing/types';
-export function Oferta({ifsp=false,ifsc=false,coluni=false}:{coluni?:boolean;ifsp?:boolean;ifsc?:boolean}){const {user}=useAuth();return <Pedido coluni={coluni} ifsc={ifsc} ifsp={ifsp} key={user?.uid??"visitante"}/>;}
-function Pedido({ifsp,ifsc,coluni}:{coluni:boolean;ifsp:boolean;ifsc:boolean}){
- const api=coluni?'/api/coluni/caderno':ifsc?'/api/ifsc/caderno':ifsp?'/api/ifsp/caderno':'/api/etec/caderno';
- const path=coluni?'/coluni/colecao':ifsc?'/ifsc/colecao':ifsp?'/ifsp/colecao':'/etec/colecao';
+export function Oferta({ifsp=false,ifsc=false,embraer=false,coluni=false}:{embraer?:boolean;coluni?:boolean;ifsp?:boolean;ifsc?:boolean}){const {user}=useAuth();return <Pedido embraer={embraer} coluni={coluni} ifsc={ifsc} ifsp={ifsp} key={user?.uid??"visitante"}/>;}
+function Pedido({ifsp,ifsc,embraer,coluni}:{embraer:boolean;coluni:boolean;ifsp:boolean;ifsc:boolean}){
+ const api=embraer?'/api/embraer/caderno':coluni?'/api/coluni/caderno':ifsc?'/api/ifsc/caderno':ifsp?'/api/ifsp/caderno':'/api/etec/caderno';
+ const path=embraer?'/embraer/colecao':coluni?'/coluni/colecao':ifsc?'/ifsc/colecao':ifsp?'/ifsp/colecao':'/etec/colecao';
  const {user,loading}=useAuth();
  const [data,set]=useState<{until?:number;bonus?:boolean;pix?:CheckoutResult}>({});
  const [busy,wait]=useState(true),[msg,say]=useState('');
  const check=useCallback(async(buy=false)=>{
   if(!user)return;
-  if(buy)trackAnalytics('begin_checkout',{plano:coluni?'coluni582':ifsc?'ifsc436':ifsp?'ifsp300':'etec939',value:10,currency:'BRL'});
+  if(buy)trackAnalytics('begin_checkout',{plano:embraer?'embraer580':coluni?'coluni582':ifsc?'ifsc436':ifsp?'ifsp300':'etec939',value:10,currency:'BRL'});
   wait(true);say('');
   try{
    const r=await fetch(api+(buy?'?acao=comprar':''),{method:'POST',headers:{Authorization:'Bearer '+await user.getIdToken()}});
@@ -21,12 +21,12 @@ function Pedido({ifsp,ifsc,coluni}:{coluni:boolean;ifsp:boolean;ifsc:boolean}){
    const status=await r.json();set(status.until && status.until<=Date.now()?{}:status);
   }catch{say('Não conseguimos consultar o pedido. Se já pagou, não pague de novo. Tente conferir em instantes.');}
   finally{wait(false);}
- },[user,api,ifsp,ifsc,coluni]);
+ },[user,api,ifsp,ifsc,embraer,coluni]);
  useEffect(()=>{const timer=setTimeout(()=>void check(),0);return()=>clearTimeout(timer);},[check]);
  useEffect(()=>{if(!data.pix||busy)return;const t=setTimeout(()=>void check(),20000);return()=>clearTimeout(t);},[data,busy,msg,check]);
  if(loading)return <p>Conferindo seu acesso…</p>;
  if(!user)return <><Link className="colecao-botao" href={'/login?next='+path}>Entrar para comprar ou baixar</Link><Link className="nova-conta" href={'/cadastro?next='+path}>Criar minha conta</Link></>;
- if(data.until)return <div><a className="colecao-botao" download href={api}>Baixar meu caderno · PDF de {coluni?'26':ifsc?'111':ifsp?'63':'153'} MB</a><p>Acesso até {new Date(data.until).toLocaleDateString('pt-BR')}.</p>{data.bonus&&<p>Você está entre os 100 primeiros! O curso em vídeo está reservado para 2027.</p>}</div>;
+ if(data.until)return <div><a className="colecao-botao" download href={api}>Baixar meu caderno · PDF de {embraer?'62':coluni?'26':ifsc?'111':ifsp?'63':'153'} MB</a><p>Acesso até {new Date(data.until).toLocaleDateString('pt-BR')}.</p>{data.bonus&&<p>Você está entre os 100 primeiros! O curso em vídeo está reservado para 2027.</p>}</div>;
  return <div>{data.pix&&<>
  {/* eslint-disable-next-line @next/next/no-img-element */}
  <img width="220" height="220" alt="QR Code Pix" src={'data:image/png;base64,'+data.pix.qrCodeBase64}/>

@@ -25,8 +25,10 @@ function Pedido({ifsp,ifsc,embraer,coluni}:{embraer:boolean;coluni:boolean;ifsp:
  useEffect(()=>{const timer=setTimeout(()=>void check(),0);return()=>clearTimeout(timer);},[check]);
  useEffect(()=>{if(!data.pix||busy)return;const t=setTimeout(()=>void check(),20000);return()=>clearTimeout(t);},[data,busy,msg,check]);
  if(loading)return <p>Conferindo seu acesso…</p>;
+ if(embraer&&!user)return <Link className="colecao-botao" href={'/login?next='+path}>Entrar para baixar</Link>;
  if(!user)return <><Link className="colecao-botao" href={'/login?next='+path}>Entrar para comprar ou baixar</Link><Link className="nova-conta" href={'/cadastro?next='+path}>Criar minha conta</Link></>;
  if(data.until)return <div><a className="colecao-botao" download href={api}>Baixar meu caderno · PDF de {embraer?'62':coluni?'26':ifsc?'111':ifsp?'63':'153'} MB</a><p>Acesso até {new Date(data.until).toLocaleDateString('pt-BR')}.</p>{data.bonus&&<p>Você está entre os 100 primeiros! O curso em vídeo está reservado para 2027.</p>}</div>;
+ if(embraer)return <div><button className="colecao-botao" disabled={busy} onClick={()=>void check(false)}>{busy?'Consultando…':'Conferir compra anterior'}</button><p role="status">{msg}</p></div>;
  return <div>{data.pix&&<>
  {/* eslint-disable-next-line @next/next/no-img-element */}
  <img width="220" height="220" alt="QR Code Pix" src={'data:image/png;base64,'+data.pix.qrCodeBase64}/>

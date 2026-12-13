@@ -25,6 +25,7 @@ export async function pedido(req:Request,colecao:Colecao){
  try{
  const db=await billingDb(),ref=db.collection(colecao).doc(user.uid);
  const action=new URL(req.url).searchParams.get('acao');
+ if(colecao==='embraer580'&&action==='comprar')return reply({indisponivel:true},409);
  const current=(await ref.get()).data();
  if(Number(current?.until)>Date.now())return reply({until:current?.until,bonus:colecao==='etec939'&&current?.position<=100});
  if(action!=='comprar'&&!current?.order)return reply({});
@@ -61,6 +62,6 @@ export async function pedido(req:Request,colecao:Colecao){
   const data=(await ref.get()).data();
   return reply({until:data?.until,bonus:colecao==='etec939'&&data?.position<=100});
  }
- return reply(order.amountCents===1000?{pix:order.checkout}:{});
+ return reply(colecao!=='embraer580'&&order.amountCents===1000?{pix:order.checkout}:{});
  }catch{console.error('etec939_checkout_unavailable');return reply({},503);}
 }

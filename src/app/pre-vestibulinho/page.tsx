@@ -37,9 +37,8 @@ export default function Page(){
  <div className="pv-shelf"><Image src={'/capas/'+id+'-'+total+'.png'} width={595} height={842} alt="" unoptimized priority={id==="etec"}/></div>
  <div className="pv-info"><h2>{nome}</h2><p>{local}</p>
  <p className="pv-count">{total} questões · {provas} provas</p>
- <span>Ver caderno <ArrowRight size={18} aria-hidden/></span></div>
+ <span>{id==="embraer"?"Em revisão":"Ver caderno"} <ArrowRight size={18} aria-hidden/></span></div>
  </Link></li>})}</ul>
- <p className="pv-note">No caderno Embraer, o gabarito segue a compilação do Curso Santos Dumont, sem confirmação direta da Vunesp.</p>
  </section>
  <section className="pv-guide"><div><p className="pv-label">Por dentro do PDF</p>
  <h2>Hoje é dia de Matemática?</h2>

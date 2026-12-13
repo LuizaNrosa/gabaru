@@ -11,7 +11,7 @@ function Pedido(){
  const [busy,wait]=useState(true),[msg,say]=useState('');
  const check=useCallback(async(buy=false)=>{
   if(!user)return;
-  if(buy)trackAnalytics('begin_checkout',{plano:'etec939',value:25,currency:'BRL'});
+  if(buy)trackAnalytics('begin_checkout',{plano:'etec939',value:10,currency:'BRL'});
   wait(true);say('');
   try{
    const r=await fetch('/api/etec/caderno'+(buy?'?acao=comprar':''),{method:'POST',headers:{Authorization:'Bearer '+await user.getIdToken()}});
@@ -31,7 +31,7 @@ function Pedido(){
  <label>Pix Copia e Cola<textarea style={{width:'100%'}} readOnly onFocus={e=>e.target.select()} value={data.pix.qrCode}/></label>
  <button onClick={()=>navigator.clipboard.writeText(data.pix?.qrCode??'').then(()=>say('Código copiado.')).catch(()=>say('Selecione e copie o código acima.'))}>Copiar Pix</button>
  <p>Depois de pagar, confira a liberação aqui. Não repita o pagamento.</p></>}
- <button className="colecao-botao" disabled={busy} onClick={()=>void check(!data.pix&&!msg)}>{busy?'Consultando…':data.pix||msg?'Conferir pagamento':'Gerar Pix de R$ 25'}</button><p role="status">{msg}</p>{(msg||data.pix)&&<aside className="ajuda939">Problema com o Pix? Se já pagou, não faça outro pagamento. <a href="https://wa.me/5511981803906?text=Oi%2C%20Luiza%21%20Preciso%20de%20ajuda%20com%20o%20Pix%20do%20caderno%20ETEC." target="_blank" rel="noopener noreferrer">Pedir ajuda à Luiza pelo WhatsApp</a></aside>}</div>
+ <button className="colecao-botao" disabled={busy} onClick={()=>void check(!data.pix&&!msg)}>{busy?'Consultando…':data.pix||msg?'Conferir pagamento':'Gerar Pix de R$ 10'}</button><p role="status">{msg}</p>{(msg||data.pix)&&<aside className="ajuda939">Problema com o Pix? Se já pagou, não faça outro pagamento. <a href="https://wa.me/5511981803906?text=Oi%2C%20Luiza%21%20Preciso%20de%20ajuda%20com%20o%20Pix%20do%20caderno%20ETEC." target="_blank" rel="noopener noreferrer">Pedir ajuda à Luiza pelo WhatsApp</a></aside>}</div>
 }
 
 

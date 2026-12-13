@@ -33,12 +33,12 @@ export async function POST(req:Request){
   if(Number(state?.until)>Date.now())return null;
   if(state?.order){
    const old=(await tx.get(db.collection('billing_orders').doc(state.order))).data() as BillingOrder;
-   if(old.uid!==user.uid||old.colecao!=='etec939'||old.amountCents!==2500)throw Error();
-   if(['creating','pending','in_process'].includes(old.status))return old;
+   if(old.uid!==user.uid||old.colecao!=='etec939'||![1000,2500].includes(old.amountCents))throw Error();
+   if(['creating','pending','in_process'].includes(old.status)&&(old.amountCents===1000||action!=='comprar'))return old;
   }
   if(action!=='comprar'||getServerEnv().LOJA_ENABLED!=='1')return null;
   const id=createHash('sha256').update(randomUUID()).digest('hex');
-  const value:BillingOrder={id,uid:user.uid,colecao:'etec939',plan:'pix-30',method:'pix',amountCents:2500,descricao:'Caderno ETEC 939 | 30 dias',days:30,email:user.email!,provider:provider.name,status:'creating',createdAt:Date.now()};
+  const value:BillingOrder={id,uid:user.uid,colecao:'etec939',plan:'pix-30',method:'pix',amountCents:1000,descricao:'Caderno ETEC 939 | 30 dias',days:30,email:user.email!,provider:provider.name,status:'creating',createdAt:Date.now()};
   tx.create(db.collection('billing_orders').doc(id),value);
   tx.set(ref,{order:id},{merge:true});return value;
  });
@@ -60,6 +60,6 @@ export async function POST(req:Request){
   const data=(await ref.get()).data();
   return reply({until:data?.until,bonus:data?.position<=100});
  }
- return reply({pix:order.checkout});
+ return reply(order.amountCents===1000?{pix:order.checkout}:{});
  }catch{console.error('etec939_checkout_unavailable');return reply({},503);}
 }

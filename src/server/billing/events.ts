@@ -14,7 +14,7 @@ export async function applyBillingEvent(db:Firestore,event:BillingNotification,s
  const paymentRef=db.collection('billing_payments').doc(providerName+'_'+snapshot.resourceId),entitlementsRef=db.collection('billing_entitlements').doc(order.uid);
  const paid=await tx.get(paymentRef),entitlements=await tx.get(entitlementsRef),owner=await tx.get(ownerRef);if(paid.exists&&paid.data()?.orderId!==order.id)throw Error('billing-payment-owner-mismatch');
  if(order.colecao==='etec939'){
-  if(order.method!=='pix'||order.amountCents!==2500||order.days!==30)throw Error('invalid-collection');
+  if(order.method!=='pix'||![1000,2500].includes(order.amountCents)||order.days!==30)throw Error('invalid-collection');
   const ref=db.collection('etec939').doc(order.uid),counter=db.collection('billing_counters').doc('etec939');
   const current=(await tx.get(ref)).data()??{};
   const approved=snapshot.status==='approved';

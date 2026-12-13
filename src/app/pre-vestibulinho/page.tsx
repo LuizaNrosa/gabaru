@@ -1,64 +1,61 @@
-import { PageHero, CONTAINER } from "@/components/ui";
-import { PathCards } from "@/components/path-cards";
-import { provasDa } from "@/data/provas";
 import Link from "next/link";
-import { VestibulinhoCollection } from "@/components/exam-collection";
-import { InstitutoCollection } from "@/components/instituto-collection";
+import Image from "next/image";
+import { ArrowUpRight, BookOpen, PlayCircle } from "lucide-react";
 import { metaPagina } from "@/lib/seo";
-export const metadata = metaPagina({
-  titulo: "Vestibulinhos: seu próximo passo",
-  descricao: "Provas oficiais da ETEC, COLUNI, IFSC, IFSP, IFMG, IFRN, IFCE, IFMT, IFRS e IFBA por instituição e edição, com cadernos e gabaritos.",
-  caminho: "/pre-vestibulinho",
-});
-export default function Page() {
-  return (
-    <main id="conteudo-principal" tabIndex={-1}>
-      <PageHero
-        eyebrow="Vestibulinhos"
-        titulo={
-          <>
-            Uma boa base abre <mark>novos caminhos.</mark>
-          </>
-        }
-      >
-        <p>
-          ETEC, colégios universitários, Colégio Embraer e Institutos Federais
-          fazem parte do foco do Gabaru. Cada processo seletivo exige preparação
-          própria.
-        </p>
-      </PageHero>
-      <section id="provas" className={`${CONTAINER} py-10`}>
-        <h2 className="gb-section-title mb-6">ETEC e COLUNI</h2><VestibulinhoCollection />
-      </section>
-      <section className={`${CONTAINER} py-10`} aria-labelledby="institutos-titulo">
-        <p className="gb-eyebrow">ENCONTRE O SEU IF</p>
-        <h2 id="institutos-titulo" className="gb-section-title mt-3">Institutos Federais</h2>
-        <p className="mt-3 mb-6 text-n5">Escolha seu instituto e treine com as provas disponíveis. Estamos ampliando o acervo para mais estados.</p>
-        <InstitutoCollection />
-      </section>
-      <section className={`${CONTAINER} py-10`}>
-        <p className="gb-notice mb-8">
-          Os acervos incluem ETEC, COLUNI, IFSC, IFSP, IFMG, IFRN, IFCE, IFMT, IFRS e IFBA. Confira as provas e a forma de correção disponível em cada instituição.
-        </p>
-        <PathCards items={provasDa("vestibulinho")} />
-      </section>
-      <section className={`${CONTAINER} py-8`}>
-        <h2 className="gb-section-title">Começamos pela fonte.</h2>
-        <p className="mt-4 max-w-2xl text-n5">
-          Estamos organizando provas, gabaritos e habilidades por instituição e
-          edição. Você poderá identificar a origem de cada questão e saber o que
-          já foi revisado.
-        </p>
-        <div className="gb-actions">
-          <Link className="gb-button" href="/materiais-gratuitos">
-            Consultar fontes oficiais ↗
-          </Link>
-          <Link href="/treino" className="gb-text-link">
-            Experimentar treino ENEM ↗
-          </Link>
-        </div>
-      </section>
-    </main>
-  );
-}
+import "./cadernos.css";
 
+export const metadata=metaPagina({
+ titulo:"Cadernos de questões para vestibulinhos | ETEC, IFs e COLUNI",
+ descricao:"Escolha sua instituição, treine com provas gratuitas e conheça os cadernos por matéria com gabarito oficial. Cada PDF custa R$ 10.",
+ caminho:"/pre-vestibulinho"
+});
+
+const escolas=[
+ ["ETEC","São Paulo","Disponível"],
+ ["IFSC","Santa Catarina","Próximo lote"],
+ ["IFSP","São Paulo","Em preparação"],
+ ["COLUNI","Minas Gerais · UFV"],
+ ["Embraer","São Paulo"],
+ ["IFAM","Amazonas"],["IFBA","Bahia"],["IFCE","Ceará"],["IFMG","Minas Gerais"],
+ ["IFMT","Mato Grosso"],["IFRN","Rio Grande do Norte"],["IFRS","Rio Grande do Sul"]
+];
+
+export default function Page(){
+ return <main id="conteudo-principal" tabIndex={-1} className="pv">
+ <div className="gb-container">
+ <header className="pv-intro"><div>
+ <p className="pv-label">Gabaru / Pré-vestibulinho</p>
+ <h1>Qual prova você vai fazer?</h1>
+ <p>Escolha sua escola e encontre as provas anteriores. Se quiser revisar uma matéria de cada vez, já fizemos a separação para você nos cadernos do Gabaru.</p>
+ <a href="#provas" className="pv-button">Encontrar minha instituição ↓</a>
+ </div>
+ <div className="pv-paper"><span className="pv-label">Cadernos de questões</span>
+ <strong>Uma matéria por vez.</strong>
+ <p>Escolha um assunto no índice, resolva no papel e confira o gabarito oficial só no final.</p>
+ <div><b>R$ 10</b> por caderno em PDF</div>
+ </div></header>
+ <section id="provas" aria-labelledby="institutos-titulo">
+ <p className="pv-label">Escolha por instituição</p>
+ <h2 id="institutos-titulo">Provas e cadernos</h2>
+ <p>As provas avulsas são gratuitas. Cada instituição terá seu próprio caderno. Veja quais já estão prontos.</p>
+ <ul className="pv-grid">{escolas.map(([nome,estado,status])=>
+ <li key={nome}><div><h3>{nome}</h3><small>{estado}</small></div>
+ <span className={status?'pv-status':'pv-plano'}>{status||'Caderno previsto'}</span>
+ <Link href={'/provas/'+nome.toLowerCase()}>Provas de {nome} <ArrowUpRight size={16} aria-hidden/></Link>
+ {nome==='ETEC'&&<a href="#caderno" className="pv-buy">Ver PDF · R$ 10</a>}
+ </li>)}</ul>
+ </section>
+ <section id="caderno" className="pv-feature">
+ <Image src="/capas/etec-939.png" alt="Capa do Caderno de Resolução ETEC" width={595} height={842} unoptimized/>
+ <div><p className="pv-label">Disponível agora · ETEC</p>
+ <h2>19 provas em um só caderno</h2>
+ <p>Vai treinar Matemática hoje? Abra o índice e vá direto às 126 questões da matéria. Quando quiser revisar Português, há outras 166 esperando por você.</p>
+ <p>São 939 questões em oito seções, com espaço para as contas. As três anuladas estão sinalizadas. No gabarito, toque no número para voltar à questão.</p>
+ <Link className="pv-button" href="/etec/colecao">Conhecer o caderno · R$ 10</Link>
+ <small>Pix único, sem renovação. Baixe em até 30 dias e guarde o PDF.</small>
+ <Link href="/etec/colecao#treino">Experimentar a prova grátis →</Link></div>
+ </section>
+ <section className="pv-end"><div><BookOpen aria-hidden/><h2>Seu IF ainda não tem caderno?</h2><p>Comece pelas provas gratuitas. A próxima coleção será a do IFSC, em Santa Catarina. Também estamos preparando o material do IFSP, em São Paulo.</p><Link href="/provas/if">Ver outros Institutos Federais →</Link></div>
+ <div><PlayCircle aria-hidden/><h2>Aulas online e cursos em vídeo</h2><p>Estamos preparando aulas para acompanhar a resolução das questões. Por enquanto, você pode estudar com os cadernos e as provas anteriores.</p><a href="https://wa.me/5511981803906" rel="noopener noreferrer" target="_blank">Tirar uma dúvida com a Luiza ↗</a></div></section>
+ </div></main>
+}

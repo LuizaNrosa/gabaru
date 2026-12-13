@@ -90,12 +90,17 @@ export default {
     } catch {
       return new Response(null, { status: 400 });
     }
-    if (["/api/loja/apostila-matematica","/api/etec/caderno","/api/ifsp/caderno","/api/ifsc/caderno"].includes(path) && request.method === "GET") {
+    if (["/api/loja/apostila-matematica","/api/etec/caderno","/api/ifsp/caderno","/api/ifsc/caderno","/api/coluni/caderno"].includes(path) && request.method === "GET") {
       const headers = new Headers(request.headers);
       headers.set("x-gabaru-verificar-acesso", "1");
       const access = await openNext.fetch(new Request(request, { headers }), env, context);
       if (access.status !== 204) return access;
       const ifsp=path==="/api/ifsp/caderno";
+      if(path==="/api/coluni/caderno"){
+        const file=await env.GABARU_PRIVATE.get("colecao/coluni582-v1-0");
+        if(!file)return new Response(null,{status:503});
+        return new Response(file.body,{headers:{"content-type":"application/pdf","content-disposition":'attachment; filename="Gabaru-COLUNI-582.pdf"',"content-length":String(file.size),"cache-control":"private, no-store","x-content-type-options":"nosniff"}});
+      }
       const ifsc=path==="/api/ifsc/caderno";
       if(ifsc||ifsp||path==="/api/etec/caderno"){
         const parts=await Promise.all((ifsc?[0,1,2]:ifsp?[0,1]:[0,1,2,3]).map(i=>env.GABARU_PRIVATE.get((ifsc?"colecao/ifsc436-v1-":ifsp?"colecao/ifsp300-v1-":"colecao/939-v1-")+i)));

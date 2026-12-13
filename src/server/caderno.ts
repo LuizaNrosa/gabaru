@@ -9,7 +9,7 @@ import type {BillingOrder} from '@/lib/billing/types';
 import {getServerEnv} from '../env.mjs';
 
 const headers={'Cache-Control':'private, no-store'};
-type Colecao='etec939'|'ifsp300'|'ifsc436';
+type Colecao='etec939'|'ifsp300'|'ifsc436'|'coluni582';
 export async function acesso(colecao:Colecao){
  const token=(await cookies()).get('__session')?.value;
  const user=token?await verifySessionCookie(token):null;
@@ -39,7 +39,7 @@ export async function pedido(req:Request,colecao:Colecao){
   }
   if(action!=='comprar'||getServerEnv().LOJA_ENABLED!=='1')return null;
   const id=createHash('sha256').update(randomUUID()).digest('hex');
-  const value:BillingOrder={id,uid:user.uid,colecao,plan:'pix-30',method:'pix',amountCents:1000,descricao:colecao==='ifsc436'?'Caderno IFSC 436 | 30 dias':colecao==='ifsp300'?'Caderno IFSP 300 | 30 dias':'Caderno ETEC 939 | 30 dias',days:30,email:user.email!,provider:provider.name,status:'creating',createdAt:Date.now()};
+  const value:BillingOrder={id,uid:user.uid,colecao,plan:'pix-30',method:'pix',amountCents:1000,descricao:colecao==='coluni582'?'Caderno COLUNI 582 | 30 dias':colecao==='ifsc436'?'Caderno IFSC 436 | 30 dias':colecao==='ifsp300'?'Caderno IFSP 300 | 30 dias':'Caderno ETEC 939 | 30 dias',days:30,email:user.email!,provider:provider.name,status:'creating',createdAt:Date.now()};
   tx.create(db.collection('billing_orders').doc(id),value);
   tx.set(ref,{order:id},{merge:true});return value;
  });

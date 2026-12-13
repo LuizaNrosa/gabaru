@@ -1,7 +1,7 @@
 import {createHash} from 'node:crypto';import {readFileSync} from 'node:fs';
 export const ORIGIN='https://gabaru.com.br';
 const guideChapters = JSON.parse(readFileSync('src/data/guia-etec.json', 'utf8'));
-export const stage2Paths = ['/etec', '/etec/colecao','/ifsp/colecao','/ifsc/colecao','/pre-vestibulinho', '/verificador', '/guia-etec', ...guideChapters.map(chapter => '/guia-etec/' + chapter.slug)];
+export const stage2Paths = ['/etec', '/etec/colecao','/ifsp/colecao','/ifsc/colecao','/coluni/colecao','/pre-vestibulinho', '/verificador', '/guia-etec', ...guideChapters.map(chapter => '/guia-etec/' + chapter.slug)];
 export const FAMILIES=['hubs','provas','disciplinas','questoes','livros'];
 export const digest=value=>createHash('sha256').update(typeof value==='string'?value:JSON.stringify(value)).digest('hex');
 export function partUrls(kind,total){return Array.from({length:Math.ceil(total/2000)},(_,i)=>`/sitemap-${kind}${i?'-'+i:''}.xml`);}
@@ -17,7 +17,7 @@ export function buildPublicCatalog({catalog,books=[],previous,sourceDate,pageFin
  }
  const questions=catalog.questoes.filter(q=>q.tier!=='tier-0-quarentena'&&q.nivelQualidade!=='nivel-0-quarentena'&&(['tier-1-gabarito-oficial','tier-2-completa'].includes(q.tier)||['nivel-1-gabarito-oficial','nivel-2-resolucao-comentada'].includes(q.nivelQualidade)));
  const bookMetadata=books.map(b=>({slug:b.slug,titulo:b.titulo,descricao:b.descricao??'',capa:`/capas/livro-${b.slug}.svg`,social:`/capas/social-livro-${b.slug}.svg`,capitulos:(b.capitulos??[]).map(c=>({slug:c.slug,titulo:c.titulo,status:c.status??'preparacao'}))}));
- for(const loc of ['/etec','/etec/colecao','/ifsp/colecao','/ifsc/colecao','/pre-vestibulinho','/verificador','/','/sobre','/privacidade','/termos','/reembolso','/enem','/vestibulinho','/vestibulares','/provas','/questoes','/videoaulas','/nota-de-corte','/nota-de-corte/etec','/quanto-custa-cursinho-etec','/etec/sao-jose-dos-campos','/etec/campinas'])add('hubs',loc,{path:loc,...(['/questoes','/provas'].includes(loc)?{catalog:questions}: {})},loc==='/'?1:0.7,['/sobre','/privacidade','/termos','/reembolso'].includes(loc)?'monthly':'weekly');
+ for(const loc of ['/etec','/etec/colecao','/ifsp/colecao','/ifsc/colecao','/coluni/colecao','/pre-vestibulinho','/verificador','/','/sobre','/privacidade','/termos','/reembolso','/enem','/vestibulinho','/vestibulares','/provas','/questoes','/videoaulas','/nota-de-corte','/nota-de-corte/etec','/quanto-custa-cursinho-etec','/etec/sao-jose-dos-campos','/etec/campinas'])add('hubs',loc,{path:loc,...(['/questoes','/provas'].includes(loc)?{catalog:questions}: {})},loc==='/'?1:0.7,['/sobre','/privacidade','/termos','/reembolso'].includes(loc)?'monthly':'weekly');
  for(const b of catalog.bancas.filter(b=>catalog.cadernos.some(e=>e.banca===b.slug)))add('hubs','/banca/'+b.slug,{b,exams:catalog.cadernos.filter(e=>e.banca===b.slug)},0.7);
  const exams=new Map();for(const e of catalog.cadernos.filter(e=>['nivel-1-gabarito-oficial','nivel-2-resolucao-comentada'].includes(e.nivelQualidade)))if(e.href)exams.set(e.href,e);
  for(const [loc,e] of exams)add('provas',loc,{e,questions:questions.filter(q=>q.edicao===e.id||e.questoes?.includes(q.id))},0.8);

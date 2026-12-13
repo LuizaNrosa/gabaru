@@ -14,7 +14,7 @@ const escolas=[
  ["ETEC","São Paulo","Disponível"],
  ["IFSC","Santa Catarina","Disponível"],
  ["IFSP","São Paulo","Disponível"],
- ["COLUNI","Minas Gerais · UFV"],
+ ["COLUNI","Minas Gerais · UFV","Disponível"],
  ["Embraer","São Paulo"],
  ["IFAM","Amazonas"],["IFBA","Bahia"],["IFCE","Ceará"],["IFMG","Minas Gerais"],
  ["IFMT","Mato Grosso"],["IFRN","Rio Grande do Norte"],["IFRS","Rio Grande do Sul"]
@@ -43,10 +43,17 @@ export default function Page(){
  <span className={status?'pv-status':'pv-plano'}>{status||'Caderno previsto'}</span>
  <Link href={'/provas/'+nome.toLowerCase()}>Provas de {nome} <ArrowUpRight size={16} aria-hidden/></Link>
  {nome==='IFSC'&&<Link className="pv-buy" href="/ifsc/colecao">Ver PDF · R$ 10</Link>}
+ {nome==='COLUNI'&&<Link className="pv-buy" href="/coluni/colecao">Ver PDF · R$ 10</Link>}
  {nome==='IFSP'&&<Link className="pv-buy" href="/ifsp/colecao">Ver PDF · R$ 10</Link>}
  {nome==='ETEC'&&<a href="#caderno" className="pv-buy">Ver PDF · R$ 10</a>}
  </li>)}</ul>
  </section>
+ <section className="pv-feature mb-8" style={{background:'#153a98'}}>
+ <Image src="/capas/coluni-582.png" alt="Capa do Caderno de Resolução COLUNI" width={595} height={842} unoptimized/>
+ <div><p className="pv-label">Viçosa · COLUNI/UFV</p><h2>582 questões em seis disciplinas</h2>
+ <p>Escolha uma matéria e treine com as provas de 2013 a 2026. Marque suas respostas e confira o gabarito no final.</p>
+ <Link className="pv-button" href="/coluni/colecao">Conhecer o caderno · R$ 10</Link><small>Pix único. Baixe em até 30 dias e guarde o PDF.</small>
+ <Link href="/provas/coluni">Ver provas gratuitas →</Link></div></section>
  <section className="pv-feature mb-8" style={{background:'#521f42'}}>
  <Image src="/capas/ifsc-436.png" alt="Capa do Caderno de Resolução IFSC" width={595} height={842} unoptimized/>
  <div><p className="pv-label">Santa Catarina · IFSC</p><h2>436 questões em nove seções</h2>
@@ -69,7 +76,7 @@ export default function Page(){
  <small>Pix único, sem renovação. Baixe em até 30 dias e guarde o PDF.</small>
  <Link href="/etec/colecao#treino">Experimentar a prova grátis →</Link></div>
  </section>
- <section className="pv-end"><div><BookOpen aria-hidden/><h2>Seu IF ainda não tem caderno?</h2><p>Comece pelas provas gratuitas. Já temos cadernos para ETEC, IFSC e IFSP. As outras coleções serão lançadas à medida que os gabaritos forem conferidos.</p><Link href="/provas/if">Ver outros Institutos Federais →</Link></div>
+ <section className="pv-end"><div><BookOpen aria-hidden/><h2>Seu IF ainda não tem caderno?</h2><p>Comece pelas provas gratuitas. Já temos cadernos para ETEC, COLUNI, IFSC e IFSP. As outras coleções serão lançadas à medida que os gabaritos forem conferidos.</p><Link href="/provas/if">Ver outros Institutos Federais →</Link></div>
  <div><PlayCircle aria-hidden/><h2>Aulas online e cursos em vídeo</h2><p>Estamos preparando aulas para acompanhar a resolução das questões. Por enquanto, você pode estudar com os cadernos e as provas anteriores.</p><a href="https://wa.me/5511981803906" rel="noopener noreferrer" target="_blank">Tirar uma dúvida com a Luiza ↗</a></div></section>
  </div></main>
 }

@@ -6104,7 +6104,7 @@
     },
     "validacao": {
       "hash": "39e844158d644241d80015bd2323423a5e0808e202574843563dfc7ae0ad34ad",
-      "fingerprint": "95f3a45302735d1049af46fc01b29c5ab57900696d4c2f8aa54557e57fe59103",
+      "fingerprint": "19e099088f5243fef90e64fc99c774667915258cf3a21a726b140944f94753ac",
       "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2025_primeira_fase_prova_V2.pdf",
       "gabarito": "E",
       "modelFile": "src/data/editorial/modelos-resolucoes-massivas.json",
@@ -7968,7 +7968,7 @@
     },
     "validacao": {
       "hash": "e9c733aa758f01b43799c51cbc947f2ff10f3ea243c6e06357190727a09905d9",
-      "fingerprint": "f73312caaedb79709aa26d02c618970b8af44b0956377d47e2ec0dca0f793109",
+      "fingerprint": "19e099088f5243fef90e64fc99c774667915258cf3a21a726b140944f94753ac",
       "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2025_primeira_fase_prova_V3.pdf",
       "gabarito": "E",
       "modelFile": "src/data/editorial/modelos-resolucoes-massivas.json",
@@ -9741,7 +9741,7 @@
     },
     "validacao": {
       "hash": "349418d62a41f7933756e7cba9ef1024d9964b960518b71c56500b3e19118b57",
-      "fingerprint": "23fb2fff2744f73eda8bf3acf3fcdb867adf6242bfb92190813b8659790f1df8",
+      "fingerprint": "19e099088f5243fef90e64fc99c774667915258cf3a21a726b140944f94753ac",
       "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2025_primeira_fase_prova_V4.pdf",
       "gabarito": "E",
       "modelFile": "src/data/editorial/modelos-resolucoes-massivas.json",

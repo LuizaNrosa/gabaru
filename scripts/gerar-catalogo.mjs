@@ -35,7 +35,6 @@ function question(exam,id,num,statement,options,correct,extra={}) {
  const imported=ingestion.get(id);if(imported){if(imported.correta!==q.correta)throw new Error('Ingestão diverge do gabarito original: '+id);for(const k of ['enunciado','alternativas','textoBase','imagens','proveniencia','tabelas'])if(imported[k]!==undefined)q[k]=imported[k];}
  const restored=rescue[id];if(restored&&restored.originalFingerprint===contentFingerprint(q)&&sourceHash(restored.source.file)===restored.source.sha256){for(const k of ['enunciado','alternativas','proveniencia',...(!q.correta?['correta']:[])])if(restored.updates[k]!==undefined)q[k]=restored.updates[k];}
  const promoted=massive[id];if(promoted&&promoted.fingerprint===contentFingerprint(q)&&massiveSource(promoted.sourceFile)===promoted.sourceSha)for(const k of ['enunciado','alternativas','imagens','textoBase','correta','anulada','quantidadeAlternativas','proveniencia'])if(promoted.changes[k]!==undefined)q[k]=promoted.changes[k];
- if(batchEditorial[id]?.validacao?.fingerprint===contentFingerprint(q))for(const k of ['disciplina','assunto','resolucaoEstruturada'])if(batchEditorial[id][k]!==undefined)q[k]=batchEditorial[id][k];
  // Apply reviewed transcription after OCR and preserve the independent answer key.
  const revisao = revisoes[id];
  if (revisao) {
@@ -46,6 +45,7 @@ function question(exam,id,num,statement,options,correct,extra={}) {
   }
   q.proveniencia = {...q.proveniencia,pagina:revisao.pagina};
  }
+ if(batchEditorial[id]?.validacao?.fingerprint===contentFingerprint(q))for(const k of ['disciplina','assunto','resolucaoEstruturada'])if(batchEditorial[id][k]!==undefined)q[k]=batchEditorial[id][k];
  q.categoria=board(q.banca).categoria;
  if(editorial[id]||batchEditorial[id])q.enunciado=q.enunciado.replace(/\n+/g,' ');
  const disc=q.disciplina;q.area=['matematica'].includes(disc)?'matematica':['fisica','quimica','biologia','ciencias'].includes(disc)?'ciencias-da-natureza':['historia','geografia','filosofia','sociologia','atualidades'].includes(disc)?'ciencias-humanas':disc==='a-classificar'?'a-classificar':'linguagens';

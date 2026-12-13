@@ -7,7 +7,7 @@ import { metaHome } from "@/lib/seo";
 export const metadata: Metadata = metaHome();
 
 const caminhos = [
-  { titulo: "ETEC", texto: "Resolva provas anteriores do Vestibulinho e consulte nota de corte e demanda.", href: "/etec" },
+  { titulo: "ETEC", texto: "Conheça o caderno de 939 questões, treine com provas anteriores e consulte notas de corte.", href: "/etec" },
   { titulo: "Institutos Federais", texto: "Encontre provas e gabaritos do seu IF por estado.", href: "/institutos-federais" },
   { titulo: "ENEM", texto: "Pratique por disciplina e explore as provas por ano.", href: "/enem" },
   { titulo: "Vestibulares paulistas", texto: "Estude para a FUVEST, Unesp (Vunesp) e Unicamp.", href: "/vestibulares-paulistas" },
@@ -22,7 +22,7 @@ export default function Home() {
           <p className="gb-lead">Prepare-se para ETEC, Institutos Federais, ENEM e vestibulares paulistas com provas oficiais e questões de edições anteriores.</p>
           <div className="gb-actions">
             <a className="gb-button" href="#gb-titulo-escolha">Escolher minha prova <ArrowRight className="inline size-4" aria-hidden="true" /></a>
-            <Link className="gb-text-link" href="/treino">Treinar para o ENEM <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
+            <Link className="gb-text-link" href="/etec/colecao">ETEC · Ver 939 questões por matéria <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
           </div>
           <p className="gb-footnote">Consulte as provas e comece o treino do ENEM de graça, sem cadastro.</p>
         </div>

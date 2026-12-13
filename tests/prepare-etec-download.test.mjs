@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, writeFile, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 
@@ -29,7 +29,7 @@ if(${JSON.stringify(mode)}==='forbidden')return new Response(null,{status:403});
 if(${JSON.stringify(mode)}==='unavailable')return new Response(null,{status:503});
 return new Response(${JSON.stringify(mode)}==='corrupt'?Buffer.from('wrong bytes'):bytes);
 };`);
-  const result = spawnSync(process.execPath, ['--import', hook, script], { cwd: dir, encoding: 'utf8' });
+  const result = spawnSync(process.execPath, ['--import', pathToFileURL(hook).href, script], { cwd: dir, encoding: 'utf8' });
   return { dir, result };
 }
 test('retries a transient error and preserves the verified PDFs', async () => {

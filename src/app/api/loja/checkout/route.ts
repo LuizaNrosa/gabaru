@@ -2,7 +2,8 @@
 import {getServerEnv} from '../../../../env.mjs';
 import {NextResponse} from 'next/server';
 import {createHash} from 'node:crypto';
-import {verifyRequestUser,adminDb} from '@/lib/firebase/admin';
+import {verifyRequestUser} from '@/lib/firebase/admin';
+import {billingDb} from '@/lib/firebase/billing-db';
 import {origemPermitida} from '@/lib/seguranca';
 import {readJsonBody} from '@/lib/security/input';
 import {getBillingProvider} from '@/lib/billing/provider';
@@ -18,7 +19,7 @@ export async function POST(req:Request){
  if(!user.email)return NextResponse.json({error:'Sua conta precisa de um e-mail.'},{status:400});
  try{
   if(getServerEnv().LOJA_ENABLED!=='1')throw Error('loja-indisponivel');
-  const produto=produtos[input.produto],provider=getBillingProvider(),db=await adminDb();
+  const produto=produtos[input.produto],provider=getBillingProvider(),db=await billingDb();
   const id=createHash('sha256').update(user.uid+':produto:'+input.requestId).digest('hex'),ref=db.collection('billing_orders').doc(id);
   const ja=(await db.collection('billing_entitlements').doc(user.uid).get()).data()?.produtos?.[produto.id];
   if(ja)return NextResponse.json({comprado:true},{headers:{'Cache-Control':'no-store'}});

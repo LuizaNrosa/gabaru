@@ -1,137 +1,30 @@
-import Link from "next/link";
-import { JsonLd } from "@/components/json-ld";
-import { PreparacaoLink } from "@/components/preparacao-link";
-import { ETEC_ACCESS_PLANS, ETEC_DISCOUNTS, ETEC_PLAN_INCLUDES, formatBRL } from "@/lib/billing/etec-pricing";
-import { CONTAINER, PageHero } from "@/components/ui";
-import { metaPagina } from "@/lib/seo";
-import { schemaGraph } from "@/lib/seo/schema-graph";
-import exams from "@/data/etec-exams.json";
+import Link from 'next/link';
+import Image from 'next/image';
+import { ArrowDownRight, ArrowRight, BookOpen, CheckCircle2, FileText, MapPin, MessageCircle } from 'lucide-react';
+import { JsonLd } from '@/components/json-ld';
+import { metaPagina } from '@/lib/seo';
+import { schemaGraph } from '@/lib/seo/schema-graph';
+import exams from '@/data/etec-exams.json';
+import './etec.css';
 
-const examSource = "https://vestibulinho.etec.sp.gov.br/duvidas-frequentes/?c=17";
-const questions = [
-  {
-    question: "Quando é a prova do Vestibulinho ETEC 2027/1?",
-    answer: "A prova do primeiro semestre de 2027 está marcada para domingo, 6 de dezembro de 2026. O exame começa às 13h30 e tem duração de quatro horas. Confira o local e as orientações de chegada no portal do Vestibulinho.",
-  },
-  {
-    question: "Quantas questões tem a prova da ETEC?",
-    answer: "Na edição 2027/1, o exame para ingresso no Ensino Médio ou no primeiro módulo do Ensino Técnico tem 50 questões objetivas. A prova de Especialização Técnica tem 30 questões.",
-  },
-  {
-    question: "Existe uma nota de corte única para a ETEC?",
-    answer: "A referência depende da unidade, do curso, do turno e da edição. Na consulta do Gabaru, a demanda mostra a concorrência por vaga. O corte histórico aparece quando existe uma lista oficial conferida para a combinação.",
-  },
-  {
-    question: "Onde posso resolver provas anteriores da ETEC?",
-    answer: "O acervo do Gabaru reúne cadernos anteriores com gabaritos oficiais. Você pode escolher uma edição, fazer a prova no leitor e usar o gabarito para identificar os temas que precisa revisar.",
-  },
+const examSource='https://vestibulinho.etec.sp.gov.br/duvidas-frequentes/?c=17';
+const questions=[
+ {question:'Quando foi a prova do Vestibulinho ETEC 2027/1?',answer:'A prova do primeiro semestre de 2027 foi realizada no domingo, 6 de dezembro de 2026. O exame começou às 13h30 e teve duração de quatro horas. Para as próximas edições, confira o calendário no portal oficial do Vestibulinho.'},
+ {question:'Quantas questões tem a prova da ETEC?',answer:'Na edição 2027/1, o exame para ingresso no Ensino Médio ou no primeiro módulo do Ensino Técnico teve 50 questões objetivas. A prova de Especialização Técnica teve 30 questões.'},
+ {question:'Existe uma nota de corte única para a ETEC?',answer:'A referência depende da unidade, do curso, do turno e da edição. Na consulta do Gabaru, a demanda mostra a concorrência por vaga. O corte histórico aparece quando existe uma lista oficial conferida para a combinação.'},
+ {question:'Onde posso resolver provas anteriores da ETEC?',answer:'O acervo do Gabaru reúne cadernos anteriores com gabaritos oficiais. Você pode escolher uma edição, fazer a prova no leitor e usar o gabarito para identificar os temas que precisa revisar.'},
 ];
-
-export const metadata = metaPagina({
-  titulo: "Vestibulinho ETEC: provas e preparação gratuita",
-  descricao: "Resolva provas anteriores da ETEC, confira o gabarito oficial e consulte nota de corte e demanda por curso.",
-  caminho: "/etec",
-});
-
-export default function EtecPage() {
-  return (
-    <main id="conteudo-principal" tabIndex={-1}>
-      <JsonLd dados={schemaGraph({
-        path: "/etec",
-        title: "Vestibulinho ETEC",
-        breadcrumbs: [{ name: "Início", path: "/" }, { name: "Vestibulinho ETEC", path: "/etec" }],
-        faq: questions,
-      })} />
-      <PageHero eyebrow="Vestibulinho ETEC" titulo={<>Faça a prova da ETEC. <mark>Prepare-se para a próxima.</mark></>}>
-        <p>O acesso de estudo da ETEC reúne provas anteriores no leitor do Gabaru, com marcação de respostas e correção pelo gabarito oficial.</p>
-        <div className="gb-actions">
-          <Link href="/provas/etec" className="gb-button">Consultar o catálogo de provas</Link>
-          <Link href="/nota-de-corte/etec" className="gb-text-link">Consultar nota de corte e demanda</Link>
-          <Link href="/guia-etec" className="gb-text-link">Abrir o guia gratuito em 12 capítulos</Link>
-          <Link href="/quanto-custa-cursinho-etec" className="gb-text-link">Comparar custos de cursinhos</Link>
-        </div>
-        <section id="planos-etec" aria-labelledby="planos-etec-titulo" className="mt-6 rounded-lg border border-n2 bg-white/80 p-5">
-          <h2 id="planos-etec-titulo" className="text-lg font-bold">
-            Acesso Vestibulinho ETEC — 1, 6 ou 12 meses
-          </h2>
-          <p className="mt-1 text-sm text-n5">
-            Direito de acesso pelo período escolhido, com {ETEC_DISCOUNTS.pixPercent}% de desconto no Pix ou{" "}
-            {ETEC_DISCOUNTS.cardPercent}% de desconto no cartão de crédito.
-          </p>
-          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-medium" aria-label="Conteúdo incluído">
-            {ETEC_PLAN_INCLUDES.map((item) => (
-              <li key={item}>· {item}</li>
-            ))}
-          </ul>
-          <div className="mt-4 grid gap-4 sm:grid-cols-3">
-            {ETEC_ACCESS_PLANS.map((plan) => (
-              <article key={plan.id} className="rounded-md border border-n2 bg-white p-4">
-                <div className="flex items-baseline justify-between gap-2">
-                  <h3 className="font-bold">{plan.label}</h3>
-                  {plan.badge && <span className="text-xs font-semibold text-n5">{plan.badge}</span>}
-                </div>
-                <p className="mt-1 text-xs text-n5">Base: {formatBRL(plan.baseMonthlyCents)}/mês</p>
-                <dl className="mt-3 space-y-1 text-sm">
-                  <div>
-                    <dt className="font-semibold">Pix ({ETEC_DISCOUNTS.pixPercent}% OFF)</dt>
-                    <dd className="text-n5">
-                      {formatBRL(plan.pixTotalCents)}
-                      {plan.months > 1 ? ` (${formatBRL(plan.pixMonthlyCents)}/mês)` : ""}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-semibold">Cartão ({ETEC_DISCOUNTS.cardPercent}% OFF)</dt>
-                    <dd className="text-n5">
-                      {formatBRL(plan.cardTotalCents)}
-                      {plan.months > 1 ? ` (${formatBRL(plan.cardMonthlyCents)}/mês)` : ""}
-                    </dd>
-                  </div>
-                </dl>
-              </article>
-            ))}
-          </div>
-          <div className="mt-4 flex flex-wrap gap-4 text-sm">
-            <Link href="/planos" className="gb-text-link inline-flex min-h-11 items-center font-semibold">
-              Escolher plano
-            </Link>
-            <Link href="/quanto-custa-cursinho-etec" className="gb-text-link inline-flex min-h-11 items-center">
-              Comparar com outros cursinhos
-            </Link>
-          </div>
-        </section>
-        <p className="gb-footnote">{exams.length} cadernos no catálogo do Gabaru.</p>
-      </PageHero>
-      <section className={`${CONTAINER} py-6`} aria-labelledby="etec-cidades">
-        <h2 id="etec-cidades" className="gb-section-title">ETEC por cidade</h2>
-        <ul className="mt-4 flex flex-wrap gap-4">
-          <li><Link href="/etec/sao-jose-dos-campos" className="gb-text-link">São José dos Campos</Link></li>
-          <li><Link href="/etec/campinas" className="gb-text-link">Campinas</Link></li>
-        </ul>
-      </section>
-      <section className={`${CONTAINER} py-8`} aria-labelledby="etec-duvidas">
-        <h2 id="etec-duvidas" className="gb-section-title">Dúvidas sobre o Vestibulinho ETEC</h2>
-        <dl className="mt-6 max-w-3xl space-y-6">
-          {questions.map(({ question, answer }) => (
-            <div key={question}>
-              <dt className="font-bold">{question}</dt>
-              <dd className="mt-2 text-n5">{answer}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-5">
-          <a href={examSource} className="gb-text-link underline">Conferir as orientações oficiais sobre o exame</a>
-        </p>
-      </section>
-      <PreparacaoLink objetivo="etec" />
-      <section className={`${CONTAINER} py-10`} aria-labelledby="etec-acompanhamento">
-        <div className="rounded-lg border border-n2 bg-gold-soft p-6 sm:p-8">
-          <p className="gb-eyebrow">Em preparação</p>
-          <h2 id="etec-acompanhamento" className="gb-section-title mt-3">Saiba o que revisar depois da prova.</h2>
-          <p className="mt-4 max-w-2xl text-n5">
-            Estamos preparando o relatório de acertos e erros por matéria e um espaço para enviar dúvidas a um professor na própria questão.
-          </p>
-        </div>
-      </section>
-    </main>
-  );
-}
+export const metadata=metaPagina({titulo:'Preparação para o Vestibulinho ETEC | Gabaru',descricao:'Conheça o caderno com 939 questões da ETEC por matéria, pratique com provas anteriores e consulte a demanda e as notas de corte.',caminho:'/etec'});
+export default function EtecPage(){return <main id="conteudo-principal" className="etec-page" tabIndex={-1}>
+ <JsonLd dados={schemaGraph({path:'/etec',title:'Vestibulinho ETEC',breadcrumbs:[{name:'Início',path:'/'},{name:'Vestibulinho ETEC',path:'/etec'}],faq:questions})}/>
+ <section className="etec-hero" aria-labelledby="etec-titulo"><div className="etec-wrap etec-hero-grid">
+  <div className="etec-hero-copy"><p className="etec-kicker">GABARU · VESTIBULINHO ETEC</p><h1 id="etec-titulo">939 questões oficiais da ETEC, por matéria.</h1><p className="etec-intro">Quer praticar porcentagem ou interpretação de texto? Comece pela matéria que precisa revisar. Reunimos 19 provas em um único PDF, com espaço para suas contas e gabarito só no final.</p><div className="etec-actions"><Link href="/etec/colecao" className="etec-button etec-button-light">Ver o caderno · R$ 10 <ArrowRight size={18} aria-hidden="true"/></Link><Link href="/etec/colecao#treino" className="etec-hero-link">Fazer um treino grátis <ArrowDownRight size={18} aria-hidden="true"/></Link></div><p className="etec-note"><MapPin size={17} aria-hidden="true"/> Preparação online para estudantes de todas as cidades.</p></div>
+  <div className="etec-hero-object"><div className="etec-cover-frame"><Image src="/capas/etec-939.png" width={1200} height={1697} alt="Capa do caderno de 939 questões para o Vestibulinho ETEC" priority unoptimized/></div><span className="etec-cover-label">19 PROVAS <b>8 SEÇÕES</b></span></div>
+ </div></section>
+ <section className="etec-wrap etec-introduction" aria-labelledby="etec-caminho"><div><p className="etec-kicker etec-red">UM PASSO DE CADA VEZ</p><h2 id="etec-caminho">Estudar fica mais leve quando você sabe por onde começar.</h2></div><p>O Gabaru reúne material para você conhecer a prova, praticar e voltar aos assuntos que precisam de mais atenção. Tudo no seu tempo, pelo celular ou computador.</p></section>
+ <section className="etec-wrap etec-book" aria-labelledby="etec-apostila"><div className="etec-book-art"><div className="etec-sheet"><span>APOSTILA GABARU</span><strong>Matemática</strong><p>Teoria, exemplos e prática para o Vestibulinho ETEC.</p><div className="etec-stamp" aria-label="Preparação ETEC">GABARU<br/>ETEC<br/>ESTUDE JUNTO</div></div></div><div className="etec-book-copy"><p className="etec-kicker etec-red">PARA CONHECER E ESTUDAR</p><h2 id="etec-apostila">A Matemática explicada do começo.</h2><p>Uma apostila pensada para quem quer entender de verdade: linguagem próxima, contas feitas passo a passo e questões para praticar o que acabou de aprender.</p><ul className="etec-checks"><li><CheckCircle2 size={18} aria-hidden="true"/>13 capítulos de teoria e exemplos resolvidos</li><li><CheckCircle2 size={18} aria-hidden="true"/>Exercícios de fixação e questões com gabarito comentado</li><li><CheckCircle2 size={18} aria-hidden="true"/>Primeiro capítulo gratuito para quem tem conta</li></ul><Link className="etec-button etec-button-red" href="/apostilas/matematica-etec">Conhecer a apostila de Matemática <ArrowRight size={18} aria-hidden="true"/></Link><p className="etec-small">A leitura acontece aqui no Gabaru, no celular ou no computador.</p></div></section>
+ <section className="etec-tools" aria-labelledby="etec-praticar"><div className="etec-wrap"><div className="etec-section-head"><div><p className="etec-kicker">SEU PRÓXIMO PASSO</p><h2 id="etec-praticar">Da primeira questão à prova.</h2></div><p>Conheça o exame, pratique com provas anteriores e descubra o caminho que faz sentido para você.</p></div><div className="etec-tool-list"><Link href="/provas/etec"><FileText aria-hidden="true"/><span><b>Resolva provas anteriores</b><small>{exams.length} cadernos no catálogo, com gabaritos oficiais.</small></span><ArrowRight aria-hidden="true"/></Link><Link href="/guia-etec"><BookOpen aria-hidden="true"/><span><b>Comece pelo guia gratuito</b><small>Um ponto de partida em 12 capítulos para organizar seus estudos.</small></span><ArrowRight aria-hidden="true"/></Link><Link href="/nota-de-corte/etec"><MapPin aria-hidden="true"/><span><b>Consulte nota de corte e demanda</b><small>Encontre informações por unidade, curso, turno e edição.</small></span><ArrowRight aria-hidden="true"/></Link></div></div></section>
+ <section className="etec-wrap etec-faq" aria-labelledby="etec-duvidas"><div className="etec-faq-heading"><p className="etec-kicker etec-red">A GENTE AJUDA</p><h2 id="etec-duvidas">Dúvidas sobre o Vestibulinho ETEC</h2><p>As regras e datas podem mudar a cada edição. Confira sempre as informações no portal oficial.</p><a className="etec-text-link" href={examSource}>Conferir orientações oficiais <ArrowRight size={17} aria-hidden="true"/></a></div><dl>{questions.map(({question,answer})=><div key={question}><dt>{question}</dt><dd>{answer}</dd></div>)}</dl></section>
+ <section className="etec-wrap etec-next" aria-labelledby="etec-preparacao"><div><p className="etec-kicker">EM PREPARAÇÃO</p><h2 id="etec-preparacao">Tem mais coisa boa a caminho.</h2><p>Estamos preparando materiais, videoaulas, exercícios resolvidos, um relatório de acertos e erros por matéria e um espaço para enviar dúvidas a um professor na própria questão.</p><Link href="/planos#etec" className="etec-next-link">Conhecer a preparação ETEC <ArrowRight size={18} aria-hidden="true"/></Link></div><div className="etec-help"><MessageCircle size={26} aria-hidden="true"/><h3>Ficou com alguma dúvida?</h3><p>Escreva para a Luiza. Teremos o maior prazer em ajudar você.</p><a href="https://wa.me/5511981803906" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp <ArrowRight size={16} aria-hidden="true"/></a></div></section>
+ <section className="etec-wrap etec-local" aria-labelledby="etec-cidades"><div><h2 id="etec-cidades">Sua ETEC, sua cidade.</h2><p>O estudo no Gabaru é online e acompanha você onde estiver.</p></div></section>
+ </main>}

@@ -1,6 +1,6 @@
 // © 2026 Luiza Nascimento Rosa. Todos os direitos reservados.
 import 'server-only';
-import {adminDb} from '@/lib/firebase/admin';
+import {billingDb} from '@/lib/firebase/billing-db';
 import type {ProdutoId} from '@/lib/billing/types';
 import {hasPremiumAccess} from './subscriptions';
 
@@ -10,7 +10,7 @@ import {hasPremiumAccess} from './subscriptions';
  */
 export async function temProduto(uid: string, produto: ProdutoId) {
   try {
-    const doc = (await (await adminDb()).collection('billing_entitlements').doc(uid).get()).data();
+    const doc = (await (await billingDb()).collection('billing_entitlements').doc(uid).get()).data();
     const compra = doc?.produtos?.[produto];
     if (compra && typeof compra.grantedAt === 'number') return true;
   } catch {

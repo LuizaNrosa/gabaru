@@ -56,3 +56,19 @@ test('o Pix IFSP libera só o IFSP e preserva o acesso ETEC',async()=>{
  expect(records.get('ifsp300/alice')?.until).toBe(0);
  expect(records.get('etec939/alice')?.until).toBe(now+10000);
 });
+
+test('o Pix IFSC libera só o IFSC e preserva o acesso ETEC',async()=>{
+ const {db,records}=fixture();
+ records.set('etec939/alice',{until:now+10000});
+ records.set('billing_orders/'+orderId,{...records.get('billing_orders/'+orderId),colecao:'ifsc436',amountCents:1000});
+ const run=(eventId:string,status:string)=>applyBillingEvent(db,{type:'payment',resourceId:'123',eventId},{...snapshot,status,amountCents:1000},'7',now);
+ await run('ifsp1','pending');
+ expect(records.has('ifsc436/alice')).toBe(false);
+ await run('ifsp2','approved');
+ await run('ifsp3','approved');
+ expect(records.get('ifsc436/alice')?.until).toBe(now+30*86400000);
+ expect(records.has('billing_counters/etec939')).toBe(false);
+ await run('ifsp4','refunded');
+ expect(records.get('ifsc436/alice')?.until).toBe(0);
+ expect(records.get('etec939/alice')?.until).toBe(now+10000);
+});

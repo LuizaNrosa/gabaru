@@ -1,3 +1,4 @@
+import { AvaliarPagina } from "@/components/avaliar-pagina";
 import Link from "next/link";
 import Image from "next/image";
 import type {CSSProperties} from "react";
@@ -51,5 +52,7 @@ export default function Page(){
  <nav aria-label="Provas gratuitas">{["ETEC","IFSP","IFSC","COLUNI",...institutos].map(nome=>
  <Link key={nome} href={nome==="ETEC"?"/etec/colecao#treino":"/provas/"+nome.toLowerCase()}>{nome}<ArrowUpRight size={15} aria-hidden/></Link>)}</nav>
  <p>As aulas em vídeo estão em produção. Ficou com alguma dúvida? <a href="https://wa.me/5511981803906">Fale com a Luiza no WhatsApp</a>.</p></section>
+ <AvaliarPagina pagina="cadernos de pré-vestibulinho" pergunta="Como foi escolher seu caderno?"
+   motivos={["Achei meu caderno", "Faltou a minha escola", "Tenho dúvida sobre a compra"]} />
  </div></main>
 }

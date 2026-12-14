@@ -32,7 +32,7 @@ const editions = new Set(catalog.questoes.filter(q => q.nivelQualidade !== "nive
 const paths = new Set(Object.values(families).flat().map(x => x.loc));
 for (const exam of catalog.cadernos) if (editions.has(exam.id)) paths.add(exam.href);
 for (const loc of paths) {
-  if (!/^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(loc)) continue;
+  if (!/^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|pre-vestibulinho|nota-de-corte\/etec|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(loc)) continue;
   const key = loc.slice(1);
   await mkdir(new URL("./", new URL(key, study)), {recursive:true});
   for (const ext of [".html", ".rsc"]) {

@@ -1,6 +1,7 @@
 import openNext from "./worker.js";
 export * from "./worker.js";
 
+const publicHeaders = {}; // BUILD_PUBLIC_HEADERS
 const archivePrefix = "/acervo/";
 const samplePath = "/amostras/ciencias/amostra.pdf";
 const restrictedArchivePath = /gabarit|respost|answer|premium|apostila|resolu|pago|solu[çc]/i;
@@ -120,6 +121,24 @@ export default {
         "cache-control": "private, no-store",
         "x-content-type-options": "nosniff",
       } });
+    }
+    // Only prerendered, public study routes. Keep API and paid downloads on their own paths.
+    const url = new URL(request.url);
+    if (path.startsWith("/_study/")) return new Response(null, { status: 404 });
+    if (url.hostname !== "www.gabaru.com.br" && ["GET", "HEAD"].includes(request.method)
+      && /^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(path)
+      && path !== "/questoes/indice-busca" && path === url.pathname && !request.headers.has("next-router-segment-prefetch")) {
+      const rsc = request.headers.get("rsc") === "1";
+      const file = new URL("/_study" + path + (rsc ? ".rsc" : ".html"), url);
+      const asset = await env.ASSETS.fetch(new Request(file, {method: request.method}));
+      if (asset.status === 200) {
+        const headers = new Headers(publicHeaders);
+        headers.set("content-type", rsc ? "text/x-component" : "text/html; charset=utf-8");
+        headers.set("vary", "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Url");
+        headers.set("cache-control", restrictedStaging ? "private, no-store" : "public, max-age=0, must-revalidate");
+        headers.set("x-gabaru-render", "static");
+        return new Response(asset.body, { headers });
+      }
     }
     const isArchive = path.startsWith(archivePrefix);
     if (isArchive && restrictedArchivePath.test(path)) {

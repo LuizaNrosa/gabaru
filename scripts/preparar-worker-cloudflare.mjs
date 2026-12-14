@@ -26,8 +26,13 @@ const { families } = JSON.parse(await readFile(new URL("../src/data/seo-publico.
 const study = new URL("../.open-next/assets/_study/", import.meta.url);
 const app = new URL("../.next/server/app/", import.meta.url);
 let count = 0;
-for (const {loc} of Object.values(families).flat()) {
-  if (!/^\/(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?$/.test(loc)) continue;
+// Include exam readers linked from public questions, retaining their editorial noindex.
+const catalog = JSON.parse(await readFile(new URL("../src/data/catalogo-v2.json", import.meta.url), "utf8"));
+const editions = new Set(catalog.questoes.filter(q => q.nivelQualidade !== "nivel-0-quarentena").map(q => q.edicao));
+const paths = new Set(Object.values(families).flat().map(x => x.loc));
+for (const exam of catalog.cadernos) if (editions.has(exam.id)) paths.add(exam.href);
+for (const loc of paths) {
+  if (!/^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(loc)) continue;
   const key = loc.slice(1);
   await mkdir(new URL("./", new URL(key, study)), {recursive:true});
   for (const ext of [".html", ".rsc"]) {

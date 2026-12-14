@@ -30,7 +30,8 @@ export default async function Page({searchParams}:{searchParams:Promise<{dias?:s
  const cookie=(await cookies()).get('__session')?.value;
  const user=cookie?await verifySessionCookie(cookie):null;
  if(!user?.email_verified||user.email?.toLowerCase()!=='meugabaru@gmail.com')notFound();
- const days=({1:1,7:7,30:30} as Record<number,number>)[Number((await searchParams).dias)]??7;
+ const range=(await searchParams).dias;
+ const days=range==='1'?1:range==='30'?30:7;
  const result=await loadReport(days).catch(()=>null);
  if(!result){
    console.error('funnel_report_unavailable');

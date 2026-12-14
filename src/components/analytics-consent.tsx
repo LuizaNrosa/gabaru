@@ -1,6 +1,6 @@
 "use client";
 
-import { resetFunnel } from "@/lib/funil-cliente";
+import { resetFunnel, funnelChoiceKey } from "@/lib/funil-cliente";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useSyncExternalStore } from "react";
 import { analyticsChoiceKey, gaId, setAnalyticsConsent, trackAnalytics } from "@/lib/analytics";
@@ -11,7 +11,7 @@ let temporaryChoice: Choice | null = null;
 
 function getChoice() {
   try {
-    const value = localStorage.getItem(analyticsChoiceKey);
+    const value = localStorage.getItem(funnelChoiceKey);
     return value === "accepted" || value === "declined" ? value : temporaryChoice;
   } catch {
     return temporaryChoice;
@@ -30,7 +30,7 @@ function subscribe(onChange: () => void) {
 function saveChoice(choice: Choice) {
   temporaryChoice = choice;
   if(choice==='declined')resetFunnel();
-  try { localStorage.setItem(analyticsChoiceKey, choice); } catch {}
+  try { localStorage.setItem(funnelChoiceKey, choice); localStorage.setItem(analyticsChoiceKey, choice); } catch {}
   setAnalyticsConsent(choice === "accepted");
   window.dispatchEvent(new Event(eventName));
 }

@@ -1,10 +1,10 @@
 import type {Product,Stage} from './funil';
-import {analyticsChoiceKey} from './analytics';
+export const funnelChoiceKey='gabaru:medicao:v2';
 
 const key='gabaru:funil:v1';
 function session(){
   try {
-    if(localStorage.getItem(analyticsChoiceKey)!=='accepted'){
+    if(localStorage.getItem(funnelChoiceKey)!=='accepted'){
       sessionStorage.removeItem(key);
       return;
     }

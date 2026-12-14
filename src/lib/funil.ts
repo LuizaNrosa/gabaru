@@ -30,7 +30,7 @@ export function summarize(events:Row[], orders:Row[], product:Product){
     if(['pending','in_process'].includes(String(order.status)))pending++;
     if(['rejected','cancelled'].includes(String(order.status)))failed++;
     if(order.status==='refunded'||order.status==='charged_back'){reversed++;continue;}
-    if(order.status!=='approved'||!order.resourceId)continue;
+    if(order.status!=='approved'||!order.resourceId||!Number.isSafeInteger(order.amountCents)||Number(order.amountCents)<=0)continue;
     paid++;
     cents+=Number(order.amountCents);
     if(validSession(order.funnelId)&&Number(order.createdAt)>=(firstTraining.get(order.funnelId)??Infinity)) buyers.add(order.funnelId);

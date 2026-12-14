@@ -18,3 +18,16 @@ test("Only public study routes use static delivery", async () => {
   assert.equal((await fetch("/_study/banca/etec.html")).status,404);
   assert.equal((await worker.fetch(new Request("https://gabaru.com.br/banca/etec"),{STAGING_ACCESS_REQUIRED:"true"},{})).status,401);
 });
+
+test("Legacy font and public ETEC exams resolve without exposing answer keys", async () => {
+  const fetch = url => worker.fetch(new Request(url), {}, {});
+  const root = "https://gabaru.com.br";
+  const font = await fetch(root + "/_next/static/immutable/media/50a63ac321745c44.p.3gjqgyucvuvvf.woff2");
+  assert.equal(font.status, 301);
+  assert.equal(font.headers.get("location"), root + "/fonts/atkinson/50a63ac321745c44.p.202x5_1668z2o.woff2");
+  const path = "/acervo/etec/2019-2/prova.pdf";
+  const pdf = await fetch("https://www.gabaru.com.br" + path);
+  assert.equal(pdf.status, 301);
+  assert.equal(pdf.headers.get("location"), root + path);
+  assert.equal((await fetch("https://www.gabaru.com.br/acervo/etec/2019-2/gabarito.pdf")).status, 404);
+});

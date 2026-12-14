@@ -124,6 +124,15 @@ export default {
     }
     // Only prerendered, public study routes. Keep API and paid downloads on their own paths.
     const url = new URL(request.url);
+    if (["GET", "HEAD"].includes(request.method) && !restrictedStaging) {
+      if (path === "/_next/static/immutable/media/50a63ac321745c44.p.3gjqgyucvuvvf.woff2") {
+        return Response.redirect(new URL("/fonts/atkinson/50a63ac321745c44.p.202x5_1668z2o.woff2", url), 301);
+      }
+      if (url.hostname === "www.gabaru.com.br" && /^\/acervo\/etec\/\d{4}-[12]\/prova\.pdf$/.test(url.pathname)) {
+        url.hostname = "gabaru.com.br";
+        return Response.redirect(url, 301);
+      }
+    }
     if (path.startsWith("/_study/")) return new Response(null, { status: 404 });
     if (url.hostname !== "www.gabaru.com.br" && ["GET", "HEAD"].includes(request.method)
       && /^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(path)

@@ -79,3 +79,20 @@ test("a navegação rápida mantém fundo opaco e links acessíveis no celular",
   expect(scan.violations).toHaveLength(0);
   expect(scan.incomplete).toHaveLength(0);
 });
+
+test("a consulta ETEC oferece treino, caderno e avaliação opcional no celular", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("/nota-de-corte/etec");
+  const treino = page.getByRole("region", { name: "Quantas você acertaria hoje?" });
+  await expect(treino.getByRole("link", { name: /Fazer a prova grátis/ })).toHaveAttribute("href", "/etec/colecao#treino");
+  await expect(treino.getByRole("link", { name: /Ver caderno/ })).toHaveAttribute("href", "/etec/colecao");
+  for (const path of ["/nota-de-corte/etec", "/pre-vestibulinho"]) {
+    await page.goto(path);
+    const summary = page.getByText("Avaliar esta página", { exact: true });
+    await summary.focus();
+    await page.keyboard.press("Enter");
+    const links = page.locator("details[open] a[href^='https://wa.me/5511981803906?text=']");
+    await expect(links).toHaveCount(3);
+    await expect(links.first()).toBeVisible();
+  }
+});

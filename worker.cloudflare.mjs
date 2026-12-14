@@ -135,7 +135,7 @@ export default {
     }
     if (path.startsWith("/_study/")) return new Response(null, { status: 404 });
     if (url.hostname !== "www.gabaru.com.br" && ["GET", "HEAD"].includes(request.method)
-      && /^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(path)
+      && /^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|pre-vestibulinho|nota-de-corte\/etec|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(path)
       && path !== "/questoes/indice-busca" && path === url.pathname && !request.headers.has("next-router-segment-prefetch")) {
       const rsc = request.headers.get("rsc") === "1";
       const file = new URL("/_study" + path + (rsc ? ".rsc" : ".html"), url);

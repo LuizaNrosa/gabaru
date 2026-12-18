@@ -1,0 +1,1657 @@
+{
+  "etec-2012-1-q005": {
+    "disciplina": "portugues",
+    "assunto": "ortografia",
+    "lote": 1,
+    "pagina": 4,
+    "fingerprint": "4d193713b755db6e1ea3a2d521684cde67dc26b14ab4794f006f304023f82ae0"
+  },
+  "etec-2012-1-q017": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 1,
+    "pagina": 9,
+    "fingerprint": "85f546c037293ce447b60be8eda67cb3d0e66983aa8dde70cd17e06430906897"
+  },
+  "etec-2012-1-q018": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 1,
+    "pagina": 9,
+    "fingerprint": "cbb793bd29bf409690f968a5cb48528428e744ff1ba738889fba90dd1042232d"
+  },
+  "etec-2012-1-q023": {
+    "disciplina": "quimica",
+    "assunto": "quimica-organica",
+    "lote": 1,
+    "pagina": 11,
+    "fingerprint": "c20b0dc979e462ffc055c096b4f22235a6a475610fb40cd6898a2d6dc167530d"
+  },
+  "etec-2012-1-q024": {
+    "disciplina": "historia",
+    "assunto": "brasil-colonial",
+    "lote": 1,
+    "pagina": 12,
+    "fingerprint": "a1b9f9c708825c1d81468b5abef115d137661eabb6171545635e61f703f3e3e7"
+  },
+  "etec-2012-1-q030": {
+    "disciplina": "geografia",
+    "assunto": "agropecuaria",
+    "lote": 1,
+    "pagina": 14,
+    "fingerprint": "fa2ca4f493ecd322b5c2ccff92604e36694f33ca6a5630ea4b851ab2445e4161"
+  },
+  "etec-2012-1-q033": {
+    "disciplina": "biologia",
+    "assunto": "ecossistemas",
+    "lote": 1,
+    "pagina": 15,
+    "fingerprint": "fe3fbad899ff3830f9fae78ef88da1c38bad179b8abbd008df6f0e0c4ea75784"
+  },
+  "etec-2012-1-q034": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 1,
+    "pagina": 16,
+    "fingerprint": "0d3ff17ce767816eab6091ab98eebbaaa51d54ad08f4f20e211ffb2aaf5e7517"
+  },
+  "etec-2012-1-q035": {
+    "disciplina": "quimica",
+    "assunto": "sais",
+    "lote": 1,
+    "pagina": 16,
+    "fingerprint": "32b60de520b2e565a0d08a38753b437b15efc603ba42417cb7dd8700d39fa426"
+  },
+  "etec-2012-1-q040": {
+    "disciplina": "historia",
+    "assunto": "trabalho-rural",
+    "lote": 1,
+    "pagina": 18,
+    "fingerprint": "2430a517de84670009eda58f6a082b09b84247d3df6b8e832bf40762400dd27f"
+  },
+  "etec-2012-1-q045": {
+    "disciplina": "historia",
+    "assunto": "brasil-colonial",
+    "lote": 1,
+    "pagina": 20,
+    "fingerprint": "51bad0a35130255df5e1e2404a73d76f776f59a6807efc6d7de86b029aa485ce"
+  },
+  "etec-2012-1-q049": {
+    "disciplina": "historia",
+    "assunto": "revolucao-francesa",
+    "lote": 1,
+    "pagina": 22,
+    "fingerprint": "63723d1ba6db0353aca62c4b5120867126b063fee3e75f5403b0df6d9d183c7d"
+  },
+  "etec-2019-1-q001": {
+    "disciplina": "biologia",
+    "assunto": "zoologia",
+    "lote": 2,
+    "pagina": 2,
+    "fingerprint": "5a4949d6ce8a3d844763d4e5d4f29808bb22f949d990a6b4011db7a97fc9398a"
+  },
+  "etec-2019-1-q003": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 2,
+    "pagina": 3,
+    "fingerprint": "363c08c1324f15187e221e6c4dea43c02f24e9a09c3f81eba8b7bdcf80709cd4"
+  },
+  "etec-2019-1-q004": {
+    "disciplina": "portugues",
+    "assunto": "foco-narrativo",
+    "lote": 2,
+    "pagina": 3,
+    "fingerprint": "fae2c201ae539e5cb2be1802c2d8edeecc93df794192714c2bbab296b2c950c7"
+  },
+  "etec-2019-1-q006": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 2,
+    "pagina": 4,
+    "fingerprint": "f66c1197bd62ff468d6988c5be51d16d3693fda80e1d1221f302782953010c5c"
+  },
+  "etec-2019-1-q008": {
+    "disciplina": "quimica",
+    "assunto": "estrutura-atomica",
+    "lote": 2,
+    "pagina": 5,
+    "fingerprint": "119b6f469c4423c21be14ebe9b6021ba4cf9618b6d174c8a6f97c73426808167"
+  },
+  "etec-2019-1-q010": {
+    "disciplina": "geografia",
+    "assunto": "blocos-economicos",
+    "lote": 2,
+    "pagina": 6,
+    "fingerprint": "fbc2835bd82626d02266993b6bfd87965ce7f95527819f122a3017b3e46d6350"
+  },
+  "etec-2019-1-q011": {
+    "disciplina": "geografia",
+    "assunto": "blocos-economicos",
+    "lote": 2,
+    "pagina": 6,
+    "fingerprint": "968c6e0f6bed1c85e47105bf52ac7681e2b11aedd0bdf42f58f4dd6ba03a77c6"
+  },
+  "etec-2019-1-q017": {
+    "disciplina": "portugues",
+    "assunto": "discurso-direto-e-indireto",
+    "lote": 2,
+    "pagina": 9,
+    "fingerprint": "00d1fa6195ad1df4ea41e5273e097261b5c33d7f1812effac089378c1a84dea8"
+  },
+  "etec-2019-1-q019": {
+    "disciplina": "matematica",
+    "assunto": "proporcionalidade",
+    "lote": 2,
+    "pagina": 10,
+    "fingerprint": "611f99230dbbecaf0e999d001d72af6aa1713ace9b026bede00c99677d5bc166"
+  },
+  "etec-2019-1-q021": {
+    "disciplina": "biologia",
+    "assunto": "corpo-humano",
+    "lote": 2,
+    "pagina": 11,
+    "fingerprint": "56965d7e37636ce997e49e30114b25881b07347d709c5206aa6ee2ece0b727cf"
+  },
+  "etec-2019-1-q035": {
+    "disciplina": "historia",
+    "assunto": "iluminismo",
+    "lote": 2,
+    "pagina": 17,
+    "fingerprint": "cd0ef023227516676bfba2bdbd36627d9b74600d2df27831cb1cfe490b822793"
+  },
+  "etec-2019-1-q037": {
+    "disciplina": "portugues",
+    "assunto": "tempos-verbais",
+    "lote": 2,
+    "pagina": 18,
+    "fingerprint": "f035dd72400cc766d50e977bdacce22e0258eebe0fe40a3b6d8151e0920f74f9"
+  },
+  "etec-2019-1-q040": {
+    "disciplina": "matematica",
+    "assunto": "medidas-de-tempo",
+    "lote": 2,
+    "pagina": 19,
+    "fingerprint": "501164d222fb517fd8ce00a06d894bbc269d1562056de3b6b9dd5b437613c8e4"
+  },
+  "etec-2019-1-q042": {
+    "disciplina": "geografia",
+    "assunto": "regioes-brasileiras",
+    "lote": 2,
+    "pagina": 20,
+    "fingerprint": "222791b72f130224dbfb803241ed3326d38708d8159f93ab3de74e9589399ef8"
+  },
+  "etec-2014-2-q004": {
+    "disciplina": "geografia",
+    "assunto": "tecnologia-e-trabalho",
+    "lote": 2,
+    "pagina": 4,
+    "fingerprint": "42598645625f688eb056f9ab37caf7f641784ed8d337e9598768844da6aad2b5"
+  },
+  "etec-2014-2-q012": {
+    "disciplina": "geografia",
+    "assunto": "agropecuaria",
+    "lote": 2,
+    "pagina": 7,
+    "fingerprint": "b1240d4df677b9c909d21f641f5ea041e1b2c5c2848134c91d005518e5bc6fc2"
+  },
+  "etec-2014-2-q016": {
+    "disciplina": "matematica",
+    "assunto": "medidas-de-tempo",
+    "lote": 2,
+    "pagina": 8,
+    "fingerprint": "9a1e39e234894361d6a0eed0622e922a56b942ff2ef69c7f846905b4dc0e7ea6"
+  },
+  "etec-2014-2-q021": {
+    "disciplina": "matematica",
+    "assunto": "geometria-plana",
+    "lote": 2,
+    "pagina": 10,
+    "fingerprint": "69840200c1f209970cd6985c20b34af919403e946c3b1f66e7afd58bbe8713a6"
+  },
+  "etec-2014-2-q023": {
+    "disciplina": "biologia",
+    "assunto": "prevencao-de-doencas",
+    "lote": 2,
+    "pagina": 11,
+    "fingerprint": "e8baed7af6d04a6573cbc1c63df45aa6502ec9b9ae3a240742f07b18230e6f82"
+  },
+  "etec-2014-2-q028": {
+    "disciplina": "portugues",
+    "assunto": "pronomes",
+    "lote": 2,
+    "pagina": 13,
+    "fingerprint": "445b5fe8ced1a40f7368819525a4769d72acaac0f9a50eb8aa99b6ff09401ff7"
+  },
+  "etec-2014-2-q030": {
+    "disciplina": "quimica",
+    "assunto": "estados-fisicos-da-materia",
+    "lote": 2,
+    "pagina": 14,
+    "fingerprint": "4bd781a798752400ff419e5252e68aaca582c53cd221b212e3cc303122ba33a8"
+  },
+  "etec-2014-2-q032": {
+    "disciplina": "biologia",
+    "assunto": "nutricao",
+    "lote": 2,
+    "pagina": 15,
+    "fingerprint": "a68df0ae33c684edac337c8a29fbdbfa637bd873605007165b43600e703ddbdd"
+  },
+  "etec-2014-2-q033": {
+    "disciplina": "fisica",
+    "assunto": "transmissao-de-calor",
+    "lote": 2,
+    "pagina": 15,
+    "fingerprint": "ec8e10c97ea754d791a564be990f0190e07cf3b5a5f69aa075bcdf5d8b1ec8a4"
+  },
+  "etec-2014-2-q034": {
+    "disciplina": "geografia",
+    "assunto": "demografia",
+    "lote": 2,
+    "pagina": 15,
+    "fingerprint": "64099ff7fd2a66728b4b80e893a39be8d13f4ff62f310c8792781c6fdf3325c0"
+  },
+  "etec-2014-2-q042": {
+    "disciplina": "quimica",
+    "assunto": "transformacoes-quimicas",
+    "lote": 2,
+    "pagina": 19,
+    "fingerprint": "d984a0d2b2020bed735713c6e604122d5fd25f49602376e45f03badc619ed32b"
+  },
+  "etec-2014-2-q043": {
+    "disciplina": "fisica",
+    "assunto": "eletrostatica",
+    "lote": 2,
+    "pagina": 19,
+    "fingerprint": "029c27c685bdc59f9554351e3dbc2f7541f2b65d83efaf1d7555a92cc6de4a6d"
+  },
+  "etec-2014-2-q047": {
+    "disciplina": "portugues",
+    "assunto": "gramatica",
+    "lote": 2,
+    "pagina": 21,
+    "fingerprint": "5ea30a11f6173cb1eb7cbcad4dc45a9c65480269d8416185dbb15a60ea540666"
+  },
+  "etec-2014-2-q049": {
+    "disciplina": "fisica",
+    "assunto": "eletricidade",
+    "lote": 2,
+    "pagina": 22,
+    "fingerprint": "2552378c134a091bd70f36db131647bf3ea0dc207e1b31c2f1ddd032cb36b8cb"
+  },
+  "etec-2015-2-q007": {
+    "disciplina": "biologia",
+    "assunto": "prevencao-de-doencas",
+    "lote": 2,
+    "pagina": 4,
+    "fingerprint": "289d52726e43deb14828e531bf9e3688c256db5110cf85293cb9ed78de9494e3"
+  },
+  "etec-2015-2-q012": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 2,
+    "pagina": 6,
+    "fingerprint": "421bbaaf7615dc81655c9860c67f53e00c9ea70a43ffcdf53bdd941fc916550a"
+  },
+  "etec-2015-2-q013": {
+    "disciplina": "biologia",
+    "assunto": "respiracao-celular",
+    "lote": 2,
+    "pagina": 6,
+    "fingerprint": "49c9022aa66501ba18259861948fb7e576c85165d9bfa71cbc8310b05cf8898e"
+  },
+  "etec-2015-2-q027": {
+    "disciplina": "geografia",
+    "assunto": "america-central",
+    "lote": 2,
+    "pagina": 13,
+    "fingerprint": "c6d8ff7496917e054028e991183e877b8e63157b783652de501a4b9fe40e81ee"
+  },
+  "etec-2015-2-q029": {
+    "disciplina": "geografia",
+    "assunto": "migracoes",
+    "lote": 2,
+    "pagina": 14,
+    "fingerprint": "b4cd90d86e97f8e6c96741e187c0aba4342ad9ba203e9fbbdeda65cf78f11e63"
+  },
+  "etec-2015-2-q033": {
+    "disciplina": "historia",
+    "assunto": "brasil-colonial",
+    "lote": 2,
+    "pagina": 15,
+    "fingerprint": "db7d4ed829e47243388587847150e31000caa465689caeca3e66db317101a7f2"
+  },
+  "etec-2015-2-q034": {
+    "disciplina": "matematica",
+    "assunto": "sequencias",
+    "lote": 2,
+    "pagina": 16,
+    "fingerprint": "32898f649c51c57ec8cc61f729a89f8e6cb3275868924f965e98350936d48eb9"
+  },
+  "etec-2015-2-q038": {
+    "disciplina": "geografia",
+    "assunto": "assoreamento",
+    "lote": 2,
+    "pagina": 17,
+    "fingerprint": "3be59c11999bafcb5a935aae6065bb61fbdc95f46d47eb2086e3eb4be10e84ee"
+  },
+  "etec-2014-1-q006": {
+    "disciplina": "biologia",
+    "assunto": "doencas-infecciosas",
+    "lote": 2,
+    "pagina": 5,
+    "fingerprint": "832e88629ead67db6d68d60861f542e5db6c60039f02c34193570160876674cd"
+  },
+  "etec-2014-1-q007": {
+    "disciplina": "geografia",
+    "assunto": "america-do-sul",
+    "lote": 2,
+    "pagina": 5,
+    "fingerprint": "a8d382401a93ed5db7b63aea149919f5882591dd5ba5cc48092669b1b16ff204"
+  },
+  "etec-2014-1-q013": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 2,
+    "pagina": 8,
+    "fingerprint": "ed4efdc4376e26094ef92183d51d3bb7d87bf1e3bd0e6dd02919fcf81bc98e05"
+  },
+  "etec-2014-1-q015": {
+    "disciplina": "portugues",
+    "assunto": "gramatica",
+    "lote": 2,
+    "pagina": 8,
+    "fingerprint": "12700287ba560297b488a5017580b4b0cc8482ad2632e1481480888f259f221c"
+  },
+  "etec-2014-1-q017": {
+    "disciplina": "geografia",
+    "assunto": "coordenadas-geograficas",
+    "lote": 2,
+    "pagina": 9,
+    "fingerprint": "fbed8122a5e02542910d659564e4dfc5a975bd1e64e356868c288ec50ae3dd31"
+  },
+  "etec-2014-1-q020": {
+    "disciplina": "biologia",
+    "assunto": "sistema-nervoso",
+    "lote": 2,
+    "pagina": 10,
+    "fingerprint": "ac529d42ff17d78b1ad151da582d9d1cd28f074907e9e07c266a36a4aac7047d"
+  },
+  "etec-2014-1-q025": {
+    "disciplina": "historia",
+    "assunto": "expansao-maritima",
+    "lote": 2,
+    "pagina": 12,
+    "fingerprint": "5dc4d9cf25f081d98ee06f720d8f426d1f3bb93f63259dbc8d2da7f58b99b70d"
+  },
+  "etec-2014-1-q027": {
+    "disciplina": "geografia",
+    "assunto": "hidrografia",
+    "lote": 2,
+    "pagina": 13,
+    "fingerprint": "240f18603ea7b124be12f8411a9f03dc816dbcf8987ec76bec9b3d9433495131"
+  },
+  "etec-2014-1-q029": {
+    "disciplina": "biologia",
+    "assunto": "reproducao-animal",
+    "lote": 2,
+    "pagina": 13,
+    "fingerprint": "4c52870fd8a7cae532c702ff2baf0541eaa22e8f04db72b8bb4b38cdc30da82e"
+  },
+  "etec-2014-1-q030": {
+    "disciplina": "portugues",
+    "assunto": "funcoes-da-linguagem",
+    "lote": 2,
+    "pagina": 14,
+    "fingerprint": "9e2a267c6dbaab87c5538e4b157da4d7bacd8ac3e15ccb5046e1f0d0811c69d3"
+  },
+  "etec-2014-1-q032": {
+    "disciplina": "historia",
+    "assunto": "antiguidade",
+    "lote": 2,
+    "pagina": 15,
+    "fingerprint": "5e30c423e6412c7a7d132977ba00013ad6a2751db0314b7d879405a20801afae"
+  },
+  "etec-2014-1-q040": {
+    "disciplina": "geografia",
+    "assunto": "industrializacao",
+    "lote": 2,
+    "pagina": 19,
+    "fingerprint": "1e3adee1e92238b922fea631038221e24043e379e8f0a73ff551188cc09f0eb9"
+  },
+  "etec-2014-1-q043": {
+    "disciplina": "matematica",
+    "assunto": "medidas-de-comprimento",
+    "lote": 2,
+    "pagina": 20,
+    "fingerprint": "b27885c017c27f5d7ae8dcc7292dc142c32bfa777d80330b1b28a4173286a4ff"
+  },
+  "etec-2014-1-q044": {
+    "disciplina": "geografia",
+    "assunto": "biomas",
+    "lote": 2,
+    "pagina": 20,
+    "fingerprint": "0cd0b3dff222cf52c3d31b1b07c2a5a8e4b37e1430dad5fa19b954f790ff21cc"
+  },
+  "etec-2014-1-q049": {
+    "disciplina": "fisica",
+    "assunto": "gravitacao",
+    "lote": 2,
+    "pagina": 22,
+    "fingerprint": "963bba771e6172530bb0926e0604a8518f345e8359c75157bb0e1eed9bd2ed81"
+  },
+  "etec-2015-1-q008": {
+    "disciplina": "biologia",
+    "assunto": "meio-ambiente",
+    "lote": 2,
+    "pagina": 4,
+    "fingerprint": "8ca7d4366b7460df67be7ece55ebfa2075987f07a68aa6ceaff7a4e57fb7d64a"
+  },
+  "etec-2015-1-q016": {
+    "disciplina": "matematica",
+    "assunto": "proporcionalidade",
+    "lote": 2,
+    "pagina": 7,
+    "fingerprint": "0db7fe885f55e55ac0976d8accbfa84232c64cdf087831bf19568300220deea4"
+  },
+  "etec-2015-1-q017": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 2,
+    "pagina": 7,
+    "fingerprint": "bed408e3de4182e4d11e6e844b9dc2f1a58eec1463c40aa9cb61eb28b12cf363"
+  },
+  "etec-2015-1-q039": {
+    "disciplina": "quimica",
+    "assunto": "tabela-periodica",
+    "lote": 2,
+    "pagina": 17,
+    "fingerprint": "4d7c719d1e0adbb0ce1206a01c2dab1e03bbbc1969b91578cbed25ea864ff460"
+  },
+  "etec-2015-1-q040": {
+    "disciplina": "quimica",
+    "assunto": "isotopos",
+    "lote": 2,
+    "pagina": 17,
+    "fingerprint": "5c380a6b4c181407cbd41ce3dba19e9184b7dc0b7fa771b4f3c81e8808748349"
+  },
+  "etec-2007-2-q001": {
+    "disciplina": "geografia",
+    "assunto": "tecnologia-e-trabalho",
+    "lote": 3,
+    "pagina": 3,
+    "fingerprint": "6d11999ed980e93c3bd8ce485c786cf7b5b104bc07e1ea1157f8ff66289fd4de"
+  },
+  "etec-2007-2-q012": {
+    "disciplina": "historia",
+    "assunto": "republica-brasileira",
+    "lote": 3,
+    "pagina": 7,
+    "fingerprint": "a47b3ed926fc43ba27e862f4e9b85ca02415eaf59d983f52ba4c75ef29f9ad12"
+  },
+  "etec-2007-2-q027": {
+    "disciplina": "geografia",
+    "assunto": "aquecimento-global",
+    "lote": 3,
+    "pagina": 12,
+    "fingerprint": "625cb92cee2ae3c1748becfbb8cae85530a75e02485717b60a75e8bfd9ff78ba"
+  },
+  "etec-2007-2-q033": {
+    "disciplina": "quimica",
+    "assunto": "combustao",
+    "lote": 3,
+    "pagina": 14,
+    "fingerprint": "51276b7e185a8f2a9abb7dc1e685d667b259ad3d0db7f880aa09c94619e6abd4"
+  },
+  "etec-2007-2-q035": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 3,
+    "pagina": 15,
+    "fingerprint": "9128d058b6d1069665087433f451ab8e263b707b604cc2ca2c9911d3e68ba5c2"
+  },
+  "ifsp-2026-1-tipo2-q002": {
+    "disciplina": "matematica",
+    "assunto": "aritmetica",
+    "lote": 5,
+    "pagina": 3,
+    "fingerprint": "3327678f945c2d98a86a0f320ad8263a96e8c45665c17633c6814c66b660135a"
+  },
+  "ifsp-2026-1-tipo2-q006": {
+    "disciplina": "matematica",
+    "assunto": "expressoes-numericas",
+    "lote": 5,
+    "pagina": 4,
+    "fingerprint": "a5ba1b381e62067210e49d676f025862ee6f5c545e333440b5e6c7e244a5cc08"
+  },
+  "ifsp-2026-1-tipo2-q007": {
+    "disciplina": "matematica",
+    "assunto": "logica",
+    "lote": 5,
+    "pagina": 4,
+    "fingerprint": "bce034610ad71a9d06c185537b5655b2b6285c725476466c488067a6e399b6ab"
+  },
+  "ifsp-2026-1-tipo2-q024": {
+    "disciplina": "portugues",
+    "assunto": "sinonimos",
+    "lote": 5,
+    "pagina": 12,
+    "fingerprint": "b80968d894e8a64c8cab2d3443e7029378a03fdf667fc233bc85e50cbaad20eb"
+  },
+  "ifsp-2026-1-tipo2-q025": {
+    "disciplina": "portugues",
+    "assunto": "coesao-textual",
+    "lote": 5,
+    "pagina": 12,
+    "fingerprint": "6448ac7c9267ab9abdb958fc297d435f2f3604a670dcfeb0078e0d6cea946d39"
+  },
+  "ifsp-2026-1-tipo1-q022": {
+    "disciplina": "matematica",
+    "assunto": "logica",
+    "lote": 5,
+    "pagina": 11,
+    "fingerprint": "bce034610ad71a9d06c185537b5655b2b6285c725476466c488067a6e399b6ab"
+  },
+  "ifsc-2025-1-q001": {
+    "disciplina": "portugues",
+    "assunto": "coesao-textual",
+    "lote": 7,
+    "pagina": 3,
+    "fingerprint": "32f42b937a6186aeb0dedd2fb8456c404353c5a77aca3055688821d35a676393"
+  },
+  "ifsc-2025-1-q002": {
+    "disciplina": "portugues",
+    "assunto": "genero-e-tipologia-textual",
+    "lote": 7,
+    "pagina": 4,
+    "fingerprint": "4ab9d04f333076f3b7db57b05ecd899b81d98086f42b10a379c5484d4f4ec32f"
+  },
+  "ifsc-2025-1-q003": {
+    "disciplina": "portugues",
+    "assunto": "pontuacao",
+    "lote": 7,
+    "pagina": 4,
+    "fingerprint": "e33d8fd6b5109a31d4e79f0dc71992cd826e6057f536ee3a6f43b44bd3e60dfd"
+  },
+  "ifsc-2025-1-q004": {
+    "disciplina": "portugues",
+    "assunto": "tempos-verbais",
+    "lote": 7,
+    "pagina": 5,
+    "fingerprint": "20fd8a545fa74b9a6a58d19911e70539fdbb2acf47f65e52f9200b78a6d9240c"
+  },
+  "ifsc-2025-1-q005": {
+    "disciplina": "portugues",
+    "assunto": "coesao-textual",
+    "lote": 7,
+    "pagina": 6,
+    "fingerprint": "24a7296217963e6558a9e1d1ac9ab09ead7ffbbdb4b5dbdc5cafa37d3d0cfd2d"
+  },
+  "ifsc-2025-1-q006": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 7,
+    "fingerprint": "8d834441358ed57942eea0a093d911ea378ae752f0d8ef72c88e16faceec04dc"
+  },
+  "ifsc-2025-1-q008": {
+    "disciplina": "matematica",
+    "assunto": "medidas-e-unidades",
+    "lote": 7,
+    "pagina": 8,
+    "fingerprint": "26a12388b0468a65e9dfc33a424ccebe2e10a8ee591399d900f86e8cea0d758d"
+  },
+  "ifsc-2025-1-q009": {
+    "disciplina": "matematica",
+    "assunto": "estatistica-e-graficos",
+    "lote": 7,
+    "pagina": 9,
+    "fingerprint": "2ec8ed5a3161de9076df5c8e9556496cacf06637a09a4c02cd7c3f3e95442cea"
+  },
+  "ifsc-2025-1-q016": {
+    "disciplina": "geografia",
+    "assunto": "clima-e-fenomenos-atmosfericos",
+    "lote": 7,
+    "pagina": 14,
+    "fingerprint": "d68b534c9710ee79fda9a2e6515f0fcbfaf95bd47ec1c76726df8c5f5d7f0717"
+  },
+  "ifsc-2025-1-q017": {
+    "disciplina": "geografia",
+    "assunto": "hidrografia-e-ciclo-da-agua",
+    "lote": 7,
+    "pagina": 15,
+    "fingerprint": "af65f51905d22f52d713089f63ccc8b3106bc794ae5e9065066dd20159eac4d3"
+  },
+  "ifsc-2025-1-q018": {
+    "disciplina": "historia",
+    "assunto": "escravidao-resistencia-e-abolicao",
+    "lote": 7,
+    "pagina": 16,
+    "fingerprint": "2aa73aef6c742a399c215ad8dc0f97956df57675aef629d592bcff0a21ade1dd"
+  },
+  "ifsc-2025-1-q019": {
+    "disciplina": "geografia",
+    "assunto": "populacao-migracao-e-urbanizacao",
+    "lote": 7,
+    "pagina": 17,
+    "fingerprint": "dac52f641981ac051077e84e6a99bbaf44823e27fac66624ca2350c39b99e885"
+  },
+  "ifsc-2025-1-q020": {
+    "disciplina": "historia",
+    "assunto": "direitos-humanos-genero-e-cidadania",
+    "lote": 7,
+    "pagina": 18,
+    "fingerprint": "a6d998820fa8bd731aae081f731ea8aa3f9226844cbb99d65bbe4f9cdbbba351"
+  },
+  "ifsc-2025-1-q021": {
+    "disciplina": "geografia",
+    "assunto": "biomas-e-meio-ambiente",
+    "lote": 7,
+    "pagina": 19,
+    "fingerprint": "8c20241cab37da167a391be97370d5f769e657572ec3cfc3fa53aa429e20f1b2"
+  },
+  "ifsc-2025-1-q022": {
+    "disciplina": "quimica",
+    "assunto": "atomos-elementos-e-tabela-periodica",
+    "lote": 7,
+    "pagina": 20,
+    "fingerprint": "3c60e7bcac2f3143dc7c8599adefab6cc00087268306bf7e1a04237011c34176"
+  },
+  "ifsc-2025-1-q023": {
+    "disciplina": "biologia",
+    "assunto": "microbiologia-virus-e-doencas",
+    "lote": 7,
+    "pagina": 21,
+    "fingerprint": "47388ff25cb805493fb05fbbc81c795f80a777c673eca15fe24a6019287173b1"
+  },
+  "ifsc-2025-1-q025": {
+    "disciplina": "fisica",
+    "assunto": "energia-e-suas-transformacoes",
+    "lote": 7,
+    "pagina": 22,
+    "fingerprint": "ec4080f15c1eb28771d7d73882d73edeb91cbbf44aa5010034c5a43ed09f28bf"
+  },
+  "ifsc-2025-1-q026": {
+    "disciplina": "ciencias",
+    "assunto": "ecologia-e-meio-ambiente",
+    "lote": 7,
+    "pagina": 22,
+    "fingerprint": "0af851365598c6d17a092be609b7161e655932b1895c988a809ea27a0b21ce86"
+  },
+  "ifsc-2025-1-q027": {
+    "disciplina": "fisica",
+    "assunto": "astronomia-e-movimentos-celestes",
+    "lote": 7,
+    "pagina": 23,
+    "fingerprint": "e9db700a8cac85b137711ad542be2ec95579236445b4aa151f6b2bcc3c55a652"
+  },
+  "ifsc-2025-1-q028": {
+    "disciplina": "biologia",
+    "assunto": "citologia-e-divisao-celular",
+    "lote": 7,
+    "pagina": 24,
+    "fingerprint": "f05a5b650a8a395589232782d255c22c7e7361c59b75c64f2516fe6795068d0a"
+  },
+  "ifsc-2023-1-q001": {
+    "disciplina": "portugues",
+    "assunto": "variacao-linguistica-e-estrangeirismo",
+    "lote": 7,
+    "pagina": 4,
+    "fingerprint": "3a250c8f0243b8b04b243a7f3b489b82c6648c564234a5de98a580d27d53113f"
+  },
+  "ifsc-2023-1-q002": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 4,
+    "fingerprint": "d7a44154407c84aeb7ce19b6ee648ad220b4b161a4f5afddd94baae4a6a77f6d"
+  },
+  "ifsc-2023-1-q003": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 5,
+    "fingerprint": "5380c65a28c28c1751a0f70a89cbb521b727dadd2409330bf764b94ccd6be2fd"
+  },
+  "ifsc-2023-1-q004": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 6,
+    "fingerprint": "913fe0d4e61ff0b71cad8032273f75cac8f0879c501935fa05b569261520a7c3"
+  },
+  "ifsc-2023-1-q005": {
+    "disciplina": "portugues",
+    "assunto": "ortografia",
+    "lote": 7,
+    "pagina": 7,
+    "fingerprint": "65dad387963444a0fa09226c8a8db070f824fc1ca7abe93da8faf7d0aa3c6def"
+  },
+  "ifsc-2023-1-q006": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 8,
+    "fingerprint": "78a04bd9b2d70002064fb2ad5b3ab672f403552092333b280aa5df684e805912"
+  },
+  "ifsc-2023-1-q008": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 10,
+    "fingerprint": "7f473a6f95ce00c6aa8bd585eac56b02d00d1e406959dde81e9f3e02f411877e"
+  },
+  "ifsc-2023-1-q009": {
+    "disciplina": "portugues",
+    "assunto": "variacao-linguistica-e-estrangeirismo",
+    "lote": 7,
+    "pagina": 10,
+    "fingerprint": "b2c550f88409ca9c67ef2411d38e3739eb0222026fd3391063ca3ecb95163fca"
+  },
+  "ifsc-2023-1-q010": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 11,
+    "fingerprint": "f81a358cc7cdd660e9e60f9aa07b662627245bd27d275a5468a85bd5e091609c"
+  },
+  "ifsc-2023-1-q011": {
+    "disciplina": "matematica",
+    "assunto": "geometria-plana",
+    "lote": 7,
+    "pagina": 12,
+    "fingerprint": "4d47a8469d618f603ea99663197446649ac878f39b37f1c7545d9d0e2101eccf"
+  },
+  "ifsc-2023-1-q012": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 7,
+    "pagina": 12,
+    "fingerprint": "123a096392297ffe412155c4dd6e8247a62ec81b97ab45ff6daf7345c69d1e2c"
+  },
+  "ifsc-2023-1-q017": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 7,
+    "pagina": 14,
+    "fingerprint": "dc8171b5dcdb518f10a1a5a89641285acc66df894e790746cca386bddaafe8e9"
+  },
+  "ifsc-2023-1-q018": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 7,
+    "pagina": 14,
+    "fingerprint": "8b646802701b7e93d9c66bf0127d16d631772e9476e2ab4dd0e7bbaed540d97c"
+  },
+  "ifsc-2023-1-q019": {
+    "disciplina": "matematica",
+    "assunto": "proporcionalidade",
+    "lote": 7,
+    "pagina": 15,
+    "fingerprint": "c92609df77d3441ac44c0f7ba0f92752f3977af6825bd45007c9adc69dc84ebd"
+  },
+  "ifsc-2017-1-q001": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 7,
+    "pagina": 3,
+    "fingerprint": "1921aaa745b1510644c66d4fcb19fd0dd0f8d48ce728cd0d1f142c386908caf1"
+  },
+  "ifsc-2017-1-q002": {
+    "disciplina": "matematica",
+    "assunto": "equacao-do-2o-grau",
+    "lote": 7,
+    "pagina": 4,
+    "fingerprint": "8509435b67c75a3444a4e20c67540a2bff586cd2c90dfe67bf10b7ee9e07f9d1"
+  },
+  "ifsc-2017-1-q004": {
+    "disciplina": "matematica",
+    "assunto": "mmc-mdc-e-divisibilidade",
+    "lote": 7,
+    "pagina": 5,
+    "fingerprint": "3546a124060e935f85d5749d84cc443ffc7b74530c801b052e0c96da7c9122d4"
+  },
+  "ifsc-2017-1-q009": {
+    "disciplina": "matematica",
+    "assunto": "geometria-plana",
+    "lote": 7,
+    "pagina": 10,
+    "fingerprint": "c6bf719561d9fbb911a8a88329f3fb788eb96a556d4c6e2313f61729963746d0"
+  },
+  "ifsc-2017-1-q011": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 12,
+    "fingerprint": "d81a10948a6857e0ff14183d292e37de8aa7f90cd22906078873e7dee5c8b82e"
+  },
+  "ifsc-2017-1-q012": {
+    "disciplina": "portugues",
+    "assunto": "pontuacao",
+    "lote": 7,
+    "pagina": 13,
+    "fingerprint": "374447bbd2bbd0efc593412ef7e52ae670790d38e4c68109bb1111668a0e98f1"
+  },
+  "ifsc-2017-1-q013": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 15,
+    "fingerprint": "b68e636b572d307ed16b9d74ab1bdf210020035ed6e5b131990506461fc2d380"
+  },
+  "ifsc-2017-1-q014": {
+    "disciplina": "portugues",
+    "assunto": "genero-e-tipologia-textual",
+    "lote": 7,
+    "pagina": 16,
+    "fingerprint": "b77cd8c58890b08dce3550531c64dae3d3d55b5e7523d48b191a159796ddb085"
+  },
+  "ifsc-2017-1-q015": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 17,
+    "fingerprint": "b5bfb9b2dd7a847ec2f128578e8c994b901f76964bc2c43f9fd4e14f3959d04a"
+  },
+  "ifsc-2017-1-q016": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 18,
+    "fingerprint": "04953a7fb36574c86831e25669f91bcf45cf7d7cb145128e083cd26e1e7cb305"
+  },
+  "ifsc-2017-1-q017": {
+    "disciplina": "portugues",
+    "assunto": "acentuacao-grafica",
+    "lote": 7,
+    "pagina": 19,
+    "fingerprint": "215d7aafc6c1f5327a3145722e08597ecfee51af4e30d8cf3672265e400cc68e"
+  },
+  "ifsc-2017-1-q018": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 20,
+    "fingerprint": "8887e1b99f1007f14568d9abd0a64923b7ac64876b470906b3a652b538fefa7c"
+  },
+  "ifsc-2017-1-q019": {
+    "disciplina": "portugues",
+    "assunto": "ortografia",
+    "lote": 7,
+    "pagina": 21,
+    "fingerprint": "373e3fa54758052b681723bd8c5f634a2562f8398930eb4de139e183ef311b90"
+  },
+  "ifsc-2017-1-q020": {
+    "disciplina": "portugues",
+    "assunto": "variacao-linguistica-e-estrangeirismo",
+    "lote": 7,
+    "pagina": 22,
+    "fingerprint": "8aef98444dadf7288cc444a813cc47a6baf784ab7737f35b45cf89b2681ee0e2"
+  },
+  "ifsc-2024-1-q004": {
+    "disciplina": "portugues",
+    "assunto": "classes-de-palavras",
+    "lote": 7,
+    "pagina": 5,
+    "fingerprint": "508b4f9f04875a29db287d9089ab49f5e5fadf5aa6fb2e1d4d8de101d4de9b90"
+  },
+  "ifsc-2024-1-q005": {
+    "disciplina": "portugues",
+    "assunto": "genero-e-tipologia-textual",
+    "lote": 7,
+    "pagina": 6,
+    "fingerprint": "703c327bbb14933044465007bdc89e50dfa04fdfe7f7d621fd63c83aed9c30bf"
+  },
+  "ifsc-2024-1-q006": {
+    "disciplina": "portugues",
+    "assunto": "semantica",
+    "lote": 7,
+    "pagina": 7,
+    "fingerprint": "6622cfea7a5251b5fb1b5f25deb14ef571f82312ee63721bcd7f260500ce8e52"
+  },
+  "ifsc-2024-1-q008": {
+    "disciplina": "portugues",
+    "assunto": "tempos-verbais",
+    "lote": 7,
+    "pagina": 9,
+    "fingerprint": "6e91829d844720c520a20fe64f381c4ce891d2d67181ef778677a4ab8a46c8b5"
+  },
+  "ifsc-2024-1-q015": {
+    "disciplina": "matematica",
+    "assunto": "geometria-plana",
+    "lote": 7,
+    "pagina": 14,
+    "fingerprint": "493ce85a09d8c0f5bb92635a8f28afafdea0620ddabcfe4d6adff3b3ceac0210"
+  },
+  "ifsc-2024-1-q017": {
+    "disciplina": "geografia",
+    "assunto": "globalizacao-geopolitica-e-blocos-economicos",
+    "lote": 7,
+    "pagina": 16,
+    "fingerprint": "08fae3d43e7ea68771212b10ce81a7351187b87a174467c9c5e4590008a79cbc"
+  },
+  "ifsc-2024-1-q018": {
+    "disciplina": "historia",
+    "assunto": "era-vargas-e-brasil-contemporaneo",
+    "lote": 7,
+    "pagina": 17,
+    "fingerprint": "5e78233029e14c55292cf26b07095326f6671add0332d84e48c3b1465cb6861b"
+  },
+  "ifsc-2024-1-q019": {
+    "disciplina": "sociologia",
+    "assunto": "direitos-humanos-genero-e-cidadania",
+    "lote": 7,
+    "pagina": 17,
+    "fingerprint": "385082e9d57b392b4ec626ab5997732b567e49fd9f362fe784b7d6a857e05c91"
+  },
+  "ifsc-2024-1-q020": {
+    "disciplina": "geografia",
+    "assunto": "movimentos-da-terra-e-astronomia-geografica",
+    "lote": 7,
+    "pagina": 18,
+    "fingerprint": "bb4b207c1b11bf813bd9ba7c330d863049d8449da01e71e759ff41891cc88b7b"
+  },
+  "ifsc-2024-1-q021": {
+    "disciplina": "historia",
+    "assunto": "era-vargas-e-brasil-contemporaneo",
+    "lote": 7,
+    "pagina": 18,
+    "fingerprint": "a6d8a20fad4f408d02a82a92a5bcd7bd57f3a0b8722c2ec4f533ab897a825589"
+  },
+  "ifsc-2024-1-q022": {
+    "disciplina": "sociologia",
+    "assunto": "direitos-humanos-genero-e-cidadania",
+    "lote": 7,
+    "pagina": 19,
+    "fingerprint": "826c158805c7324e75cd7034b1a090b8ef7baaf5c85cda744fe1672a012c2178"
+  },
+  "ifsc-2024-1-q023": {
+    "disciplina": "historia",
+    "assunto": "brasil-imperio-e-republica-velha",
+    "lote": 7,
+    "pagina": 20,
+    "fingerprint": "43461c78b1f3baa6d9a64e843f510c9773b7e4f8aa1c345f137a5e29cfe25848"
+  },
+  "ifsc-2024-1-q024": {
+    "disciplina": "historia",
+    "assunto": "brasil-colonial",
+    "lote": 7,
+    "pagina": 21,
+    "fingerprint": "b54fc78ebb658742f0ac7afeba5a06cddc4399a2f206709907c2a0d169cadc25"
+  },
+  "ifsc-2018-1-q004": {
+    "disciplina": "matematica",
+    "assunto": "proporcionalidade",
+    "lote": 7,
+    "pagina": 5,
+    "fingerprint": "8daabe5f898975a431e93342baddb5948b3a20db694bfe112514de2a10a84d2b"
+  },
+  "ifsc-2018-1-q005": {
+    "disciplina": "matematica",
+    "assunto": "mmc-mdc-e-divisibilidade",
+    "lote": 7,
+    "pagina": 6,
+    "fingerprint": "65f44594a05172d9675bd59d0d7e7c832f04b8a8acbe14dedd5900907bdff7e9"
+  },
+  "ifsc-2018-1-q007": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 7,
+    "pagina": 8,
+    "fingerprint": "50eb573b90c0297d3be06f5ff34f408f4fec0613746f2369f9b24148e3fec825"
+  },
+  "ifsc-2018-1-q008": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 7,
+    "pagina": 9,
+    "fingerprint": "b452c938d9baf09376856c8471ba564fc301c96708fe6fb958611f49df09065e"
+  },
+  "ifsc-2018-1-q011": {
+    "disciplina": "portugues",
+    "assunto": "genero-e-tipologia-textual",
+    "lote": 7,
+    "pagina": 13,
+    "fingerprint": "24634da73ccd91c78f34ec8b829816d5bb3dcbfee76eb11dea9a42bb9b57b1db"
+  },
+  "ifsc-2018-1-q012": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 14,
+    "fingerprint": "35c0f621d8079abe2195ac7c28e15a4bf8f43843c15607f0d9cf3b9e4a2c01e9"
+  },
+  "ifsc-2018-1-q014": {
+    "disciplina": "portugues",
+    "assunto": "genero-e-tipologia-textual",
+    "lote": 7,
+    "pagina": 16,
+    "fingerprint": "4e0f36902170422f869ab1cd3fa70d228820a06fcad6d16feef87b681021af89"
+  },
+  "ifsc-2018-1-q016": {
+    "disciplina": "portugues",
+    "assunto": "classes-de-palavras",
+    "lote": 7,
+    "pagina": 18,
+    "fingerprint": "054a62201f12278119f5da913ddcafeac1f44247e7f8d7a6857028f93196cfb5"
+  },
+  "ifsc-2018-1-q017": {
+    "disciplina": "portugues",
+    "assunto": "genero-e-tipologia-textual",
+    "lote": 7,
+    "pagina": 19,
+    "fingerprint": "3a142674e43bb903037c011249551cb078d9ba195054aef515d6ecc6acf8e72a"
+  },
+  "ifsc-2018-1-q019": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 7,
+    "pagina": 21,
+    "fingerprint": "c6ab8487249da3841cb10893ebae3133fe0cfa7de169b4e6234651d4639e1711"
+  },
+  "ifsc-2018-1-q020": {
+    "disciplina": "portugues",
+    "assunto": "tempos-verbais",
+    "lote": 7,
+    "pagina": 22,
+    "fingerprint": "8566991656c2a8ea7ffafac408b539f8413ec7f5ffc2429a071d68651d54d8ff"
+  },
+  "ifsc-2019-1-q001": {
+    "disciplina": "matematica",
+    "assunto": "geometria-plana",
+    "lote": 8,
+    "pagina": 3,
+    "fingerprint": "6c84ddce5b6df8df6276b5153e40a169c75198076d945850a194980b37ecf39c"
+  },
+  "ifsc-2019-1-q006": {
+    "disciplina": "matematica",
+    "assunto": "geometria-plana",
+    "lote": 8,
+    "pagina": 7,
+    "fingerprint": "a0d943b6326bf48171dcb1a0ec69ec09a79ed2f070c031a6a2d9f29b9ad54706"
+  },
+  "ifsc-2019-1-q007": {
+    "disciplina": "matematica",
+    "assunto": "medidas-e-unidades",
+    "lote": 8,
+    "pagina": 8,
+    "fingerprint": "0fbb5eeb4970de155e07a2112d28760ecb5fc950679198d4449f63e41ea0afda"
+  },
+  "ifsc-2019-1-q011": {
+    "disciplina": "portugues",
+    "assunto": "ortografia",
+    "lote": 8,
+    "pagina": 12,
+    "fingerprint": "3c9fb0a4feddd1fedff0ba512fbc0e0bc88571d624525f6130b173e296694373"
+  },
+  "ifsc-2019-1-q012": {
+    "disciplina": "portugues",
+    "assunto": "ortografia",
+    "lote": 8,
+    "pagina": 12,
+    "fingerprint": "8c672edc6bc62ebb36d79088eab79f1f6b03a7cd655206e25281682f2e25fdb6"
+  },
+  "ifsc-2019-1-q013": {
+    "disciplina": "portugues",
+    "assunto": "variacao-linguistica-e-estrangeirismo",
+    "lote": 8,
+    "pagina": 13,
+    "fingerprint": "636d95ea047b458bb6e12c0681926b98a2f6684e44f46e6198b4e0d644caaf44"
+  },
+  "ifsc-2019-1-q014": {
+    "disciplina": "portugues",
+    "assunto": "pontuacao",
+    "lote": 8,
+    "pagina": 13,
+    "fingerprint": "4e5b3dd3c7a287e19ccfedf6bdd9c8de924ea4d3026657365ff364e4f477cbe7"
+  },
+  "ifsc-2019-1-q015": {
+    "disciplina": "portugues",
+    "assunto": "semantica",
+    "lote": 8,
+    "pagina": 14,
+    "fingerprint": "bad0cefd47e2d35784eeda94f77bb3846e94028aab68db609c3db3c95ee005e2"
+  },
+  "ifsc-2019-1-q016": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 8,
+    "pagina": 17,
+    "fingerprint": "b6c8f535ac7cbabbe673600594d8c44ee247a278ec08ad33ff31b3486e84354d"
+  },
+  "ifsc-2019-1-q017": {
+    "disciplina": "portugues",
+    "assunto": "semantica",
+    "lote": 8,
+    "pagina": 17,
+    "fingerprint": "0b3fd640a18cad28127e5cb5ba01915da68f690d23d2f323507536dc5a3687ce"
+  },
+  "ifsc-2019-1-q020": {
+    "disciplina": "portugues",
+    "assunto": "genero-e-tipologia-textual",
+    "lote": 8,
+    "pagina": 20,
+    "fingerprint": "c06177d72e0a09ede9e5bc312d76f29a10204a0f524082a9a2296783b035ebb3"
+  },
+  "ifsc-2026-2-q002": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 8,
+    "pagina": 3,
+    "fingerprint": "d5a5b07c13c6bffd1645278554e814b170c8d340db486375a396eed8956e77b8"
+  },
+  "ifsc-2026-2-q003": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 8,
+    "pagina": 4,
+    "fingerprint": "80317b39b97275f24d6998747d3bd6ee6c5cec85e0e371ea5a6996633a38ff95"
+  },
+  "ifsc-2026-2-q007": {
+    "disciplina": "portugues",
+    "assunto": "ortografia",
+    "lote": 8,
+    "pagina": 8,
+    "fingerprint": "936b15c0d33bf2abc7ba1e2cc14866342171a8c181349212e9027c34a7bbe436"
+  },
+  "ifsc-2026-2-q010": {
+    "disciplina": "matematica",
+    "assunto": "probabilidade",
+    "lote": 8,
+    "pagina": 10,
+    "fingerprint": "e2e65fcb08d9373fd9feb3391193234c0813796629901ee2bf68c15b7e6ab66e"
+  },
+  "ifsc-2026-2-q011": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 8,
+    "pagina": 11,
+    "fingerprint": "3a304e072763d743768716cfac3ed6e72a72caa24f07ea08fb5ed1ab1bf668cd"
+  },
+  "ifsc-2026-2-q012": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem-e-juros",
+    "lote": 8,
+    "pagina": 12,
+    "fingerprint": "0c23fe27c35bbedad38352f5deadf36d83eef2268a41cbad923e595e6a4442fe"
+  },
+  "ifsc-2026-2-q015": {
+    "disciplina": "geografia",
+    "assunto": "globalizacao-geopolitica-e-blocos-economicos",
+    "lote": 8,
+    "pagina": 14,
+    "fingerprint": "2843453247446b2853c9fa02a7fab3110973c4675027a0e24dc675ebca32ec61"
+  },
+  "ifsc-2026-2-q016": {
+    "disciplina": "historia",
+    "assunto": "escravidao-resistencia-e-abolicao",
+    "lote": 8,
+    "pagina": 15,
+    "fingerprint": "ba489731d5b27713df31b6b77f77077f4b9a5c640456fe15c60a6f203c5bf0cf"
+  },
+  "ifsc-2026-2-q017": {
+    "disciplina": "geografia",
+    "assunto": "trabalho-industria-e-economia",
+    "lote": 8,
+    "pagina": 15,
+    "fingerprint": "d130f6b4a30ded5c11181422dc311c1070423007cff60430e3f1e77d7df1b93d"
+  },
+  "ifsc-2026-2-q018": {
+    "disciplina": "historia",
+    "assunto": "brasil-colonial",
+    "lote": 8,
+    "pagina": 16,
+    "fingerprint": "66e624033f105c6d57929e1624d4519a039d7df00c0709f04d49c4e8d882b4f5"
+  },
+  "ifsc-2026-2-q021": {
+    "disciplina": "geografia",
+    "assunto": "biomas-e-meio-ambiente",
+    "lote": 8,
+    "pagina": 18,
+    "fingerprint": "eb0f32471abff16c3b2cff2b1e1bdf8c6112a8bd53df8f7a856fe2d1d6aef948"
+  },
+  "ifsc-2026-2-q023": {
+    "disciplina": "fisica",
+    "assunto": "astronomia-e-movimentos-celestes",
+    "lote": 8,
+    "pagina": 20,
+    "fingerprint": "deec18af689fb7812c194dd5ec8634b04683bf026216dc4ed4527b4ed056ce06"
+  },
+  "coluni-2023-q002": {
+    "disciplina": "portugues",
+    "assunto": "figuras-de-linguagem",
+    "lote": 9,
+    "pagina": 2,
+    "fingerprint": "aeee29c99baa302f6c29249aa206f1fd0ea8eb0b6edc8e2b227369ec8ec8698e"
+  },
+  "coluni-2023-q003": {
+    "disciplina": "portugues",
+    "assunto": "formacao-de-palavras",
+    "lote": 9,
+    "pagina": 2,
+    "fingerprint": "51f09f03715a840326ba49d379e9369fe11473cd54f944430bc031fbb45c016c"
+  },
+  "coluni-2023-q005": {
+    "disciplina": "portugues",
+    "assunto": "tempos-verbais",
+    "lote": 9,
+    "pagina": 3,
+    "fingerprint": "aca74fa1935fd0dae9321d10105bde429eb38380d7805da57f9befbf55f22cb5"
+  },
+  "coluni-2023-q006": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 9,
+    "pagina": 3,
+    "fingerprint": "e8ead3ba164db7c2b701a333146572e3aa43089f07e222948fa073b21d0e43c1"
+  },
+  "coluni-2023-q008": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 9,
+    "pagina": 4,
+    "fingerprint": "ba534fe03d40dc96fcdcc2a2b976be84c7191873dd9a4c773c86a8cf22a0c2ec"
+  },
+  "coluni-2023-q011": {
+    "disciplina": "matematica",
+    "assunto": "proporcionalidade",
+    "lote": 9,
+    "pagina": 5,
+    "fingerprint": "cbdd957bb1f8be5614f2c24b6cc8b465f1dc9a74aa3ea88baeeaeeaa0ae87324"
+  },
+  "coluni-2023-q012": {
+    "disciplina": "matematica",
+    "assunto": "medidas-de-massa",
+    "lote": 9,
+    "pagina": 5,
+    "fingerprint": "5fbd35921f5c52b8385eb60c6836bf7bcf605097d7ff95153d14ec61fbe21676"
+  },
+  "coluni-2023-q014": {
+    "disciplina": "matematica",
+    "assunto": "estatistica",
+    "lote": 9,
+    "pagina": 6,
+    "fingerprint": "11ceaf7f5b906c9f4fba7babb8685c15872fad2b40a0f96a461f53924688b52c"
+  },
+  "coluni-2023-q021": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 9,
+    "pagina": 9,
+    "fingerprint": "45a246b2a978aebb7f2c98186de825e247b201301709b5a70246ca2c0383d281"
+  },
+  "coluni-2023-q029": {
+    "disciplina": "biologia",
+    "assunto": "corpo-humano",
+    "lote": 9,
+    "pagina": 15,
+    "fingerprint": "b6074a0fd830f137068077c318ee8e30d1a3286a3532805080f0fff7c34bce4c"
+  },
+  "coluni-2013-q003": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 9,
+    "pagina": 3,
+    "fingerprint": "5cea3e5c7647c4e93d33d946dcdf58e44da2cbf7bb5554ef53a8d44160c221de"
+  },
+  "coluni-2013-q006": {
+    "disciplina": "portugues",
+    "assunto": "literatura",
+    "lote": 9,
+    "pagina": 5,
+    "fingerprint": "9a767532e123461a9aecb91cb27e50236922693d98bfed1b42c912099371b329"
+  },
+  "coluni-2013-q009": {
+    "disciplina": "portugues",
+    "assunto": "sinonimos",
+    "lote": 9,
+    "pagina": 6,
+    "fingerprint": "6bd6786f86fd1fc07d7e79ab086cf0e494ee4d616e448ec83ac2b1d9f2af24b8"
+  },
+  "coluni-2013-q042": {
+    "disciplina": "geografia",
+    "assunto": "estrutura-fundiaria",
+    "lote": 9,
+    "pagina": 22,
+    "fingerprint": "a8581b23492b71d6ad9033ff3ac6d0392b2224568cc5132417e91eee14755952"
+  },
+  "coluni-2013-q045": {
+    "disciplina": "geografia",
+    "assunto": "urbanizacao-brasileira",
+    "lote": 9,
+    "pagina": 24,
+    "fingerprint": "be8aefc14acf60ebf17a97527bc5018a3a185536b608cf9504394d8e8e7387c4"
+  },
+  "coluni-2025-q002": {
+    "disciplina": "portugues",
+    "assunto": "literatura",
+    "lote": 9,
+    "pagina": 2,
+    "fingerprint": "fe6f9562450c5fbf4a86bf0de3dac05839da416591b0b9577ef526ce23d4609f"
+  },
+  "coluni-2025-q004": {
+    "disciplina": "portugues",
+    "assunto": "literatura",
+    "lote": 9,
+    "pagina": 3,
+    "fingerprint": "3be7ff089289a8a8161cc8e5fedddbac512bb10b8ff3a4f51820af98d091094d"
+  },
+  "coluni-2025-q006": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 9,
+    "pagina": 4,
+    "fingerprint": "6efe0ab046303fa2a838c1f4915154e702d2168d24f099f0deb14f0642beea2c"
+  },
+  "coluni-2025-q008": {
+    "disciplina": "portugues",
+    "assunto": "tempos-verbais",
+    "lote": 9,
+    "pagina": 5,
+    "fingerprint": "e84c0aba6246a256d0b1a42ab66fce29cb255789563c5ca9311bd395c8c9bc04"
+  },
+  "coluni-2025-q009": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 9,
+    "pagina": 5,
+    "fingerprint": "6176abf7dae0b3fc0b7e21fbac8388dee76f01d9afc897c584df4ed5c182eb1c"
+  },
+  "coluni-2025-q013": {
+    "disciplina": "matematica",
+    "assunto": "matematica-financeira",
+    "lote": 9,
+    "pagina": 7,
+    "fingerprint": "a047dc89206e49b197f4fcc2acc3e89f1f7e2e4b42043463e726fe53ba238e77"
+  },
+  "coluni-2025-q021": {
+    "disciplina": "portugues",
+    "assunto": "interpretacao-de-texto",
+    "lote": 9,
+    "pagina": 11,
+    "fingerprint": "b8670dc51c40c48484f0a09ab1b7def99947189fb85a033d9f50680ee7841a54"
+  },
+  "coluni-2025-q027": {
+    "disciplina": "biologia",
+    "assunto": "tecidos-animais",
+    "lote": 9,
+    "pagina": 16,
+    "fingerprint": "c8125c9080e59b637579ad521d6a7f0a757d2cb05660730a4f216ea5c23415cb"
+  },
+  "coluni-2025-q030": {
+    "disciplina": "biologia",
+    "assunto": "classificacao-biologica",
+    "lote": 9,
+    "pagina": 17,
+    "fingerprint": "8fe81efd4df8d1cb28e0c9b63f0697919b4a73a2ae6d48574375abefd12063be"
+  },
+  "coluni-2025-q033": {
+    "disciplina": "geografia",
+    "assunto": "hidrografia",
+    "lote": 9,
+    "pagina": 19,
+    "fingerprint": "1e7a5b95b0f2686233f9e9c0a3b833eda02d894250040ac82512da49c9eb0f54"
+  },
+  "coluni-2025-q036": {
+    "disciplina": "historia",
+    "assunto": "ditadura-militar",
+    "lote": 9,
+    "pagina": 21,
+    "fingerprint": "a8b2ffe6772a65b3a3ab79871e21836235688d1762cf8b222e78b465776fbbb1"
+  },
+  "etec-2014-2-q010": {
+    "disciplina": "quimica",
+    "assunto": "sais",
+    "pagina": 7,
+    "lote": 2,
+    "conferencia": {
+      "provaSha256": "f8554abfdab7842d17f1c306b9aa104aacec5ab093b78dc94f3170910395926b",
+      "gabaritoSha256": "d324fb6b40b67db77717050dee7ce5e09d3e3f504ffc91108f28451d1645e84c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Prova_1modulo.pdf",
+      "fonteGabarito": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Gabarito_1modulo.pdf",
+      "resposta": "A"
+    },
+    "fingerprint": "1a1a200333b0ee35c3e133a5b1d99800ef02adedacd7ad26e51becdd4d365be2"
+  },
+  "etec-2014-2-q018": {
+    "disciplina": "geografia",
+    "assunto": "transportes",
+    "pagina": 9,
+    "lote": 2,
+    "conferencia": {
+      "provaSha256": "f8554abfdab7842d17f1c306b9aa104aacec5ab093b78dc94f3170910395926b",
+      "gabaritoSha256": "d324fb6b40b67db77717050dee7ce5e09d3e3f504ffc91108f28451d1645e84c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Prova_1modulo.pdf",
+      "fonteGabarito": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Gabarito_1modulo.pdf",
+      "resposta": "A"
+    },
+    "fingerprint": "740965f9bde8fe7742220360182ff068453fa4d7627541753b74125c95846b13"
+  },
+  "etec-2014-2-q019": {
+    "disciplina": "historia",
+    "assunto": "era-napoleonica",
+    "pagina": 9,
+    "lote": 2,
+    "conferencia": {
+      "provaSha256": "f8554abfdab7842d17f1c306b9aa104aacec5ab093b78dc94f3170910395926b",
+      "gabaritoSha256": "d324fb6b40b67db77717050dee7ce5e09d3e3f504ffc91108f28451d1645e84c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Prova_1modulo.pdf",
+      "fonteGabarito": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Gabarito_1modulo.pdf",
+      "resposta": "E"
+    },
+    "fingerprint": "685b7351cb18e9e42464435d62a431d00130e795aed759774567bd468c62bd7c"
+  },
+  "etec-2014-2-q038": {
+    "disciplina": "quimica",
+    "assunto": "misturas",
+    "pagina": 18,
+    "lote": 2,
+    "conferencia": {
+      "provaSha256": "f8554abfdab7842d17f1c306b9aa104aacec5ab093b78dc94f3170910395926b",
+      "gabaritoSha256": "d324fb6b40b67db77717050dee7ce5e09d3e3f504ffc91108f28451d1645e84c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Prova_1modulo.pdf",
+      "fonteGabarito": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Gabarito_1modulo.pdf",
+      "resposta": "D"
+    },
+    "fingerprint": "6862572e24a0590e2e3b49ca5b26590b0b26721dc66123a199b57fc3ab61b570"
+  },
+  "etec-2014-2-q040": {
+    "disciplina": "historia",
+    "assunto": "movimentos-sociais",
+    "pagina": 18,
+    "lote": 2,
+    "conferencia": {
+      "provaSha256": "f8554abfdab7842d17f1c306b9aa104aacec5ab093b78dc94f3170910395926b",
+      "gabaritoSha256": "d324fb6b40b67db77717050dee7ce5e09d3e3f504ffc91108f28451d1645e84c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Prova_1modulo.pdf",
+      "fonteGabarito": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20149276/Gabarito_1modulo.pdf",
+      "resposta": "B"
+    },
+    "fingerprint": "f019e5a26157ae59cb3a63fdf03e40ffa3630d7374e1b8b09f3e767a535a55b9"
+  },
+  "etec-2014-1-q023": {
+    "disciplina": "biologia",
+    "assunto": "sistema-endocrino",
+    "pagina": 11,
+    "lote": 2,
+    "conferencia": {
+      "provaSha256": "aef08331ea1cba5ae974200562c15b3684190d20ce9e560e0b8b716ea1765461",
+      "gabaritoSha256": "92bc48a22ab6b8baaa02f9e5b7c17aef731cd37f67824d327ba47a51b5eaef46",
+      "paginaGabarito": 1,
+      "fonteProva": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20147208/Prova_1modulo.pdf",
+      "fonteGabarito": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20147208/Gabarito_1modulo_retificado.pdf",
+      "resposta": "B"
+    },
+    "fingerprint": "bd76c2acb383fa3c31e18f00005ae4cdb6e80b21cdd2d988f50183f4872ab375"
+  },
+  "etec-2012-2-q030": {
+    "disciplina": "quimica",
+    "assunto": "composicao-do-ar",
+    "pagina": 14,
+    "lote": 4,
+    "conferencia": {
+      "provaSha256": "f217349ddcef0a7cf55145d70db9d84db7b1fcd18106963d9ca8ce5093d79a1d",
+      "gabaritoSha256": "f1ee501d88e3df6bc31ecf5e4f708748c7357d96b1da8bcc7b465a3ad54ccffc",
+      "paginaGabarito": 1,
+      "fonteProva": "https://vestibulinho.etec.sp.gov.br/download/prova_ant/84.pdf",
+      "fonteGabarito": "https://vestibulinho.etec.sp.gov.br/download/prova_ant/85-ret.pdf",
+      "resposta": "A"
+    },
+    "fingerprint": "02ca7959170e8075fe81f1e7fffe7cbe481b438bf14383527d1238bf8ef8372a"
+  },
+  "etec-2012-2-q032": {
+    "disciplina": "geografia",
+    "assunto": "clima-urbano",
+    "pagina": 14,
+    "lote": 4,
+    "conferencia": {
+      "provaSha256": "f217349ddcef0a7cf55145d70db9d84db7b1fcd18106963d9ca8ce5093d79a1d",
+      "gabaritoSha256": "f1ee501d88e3df6bc31ecf5e4f708748c7357d96b1da8bcc7b465a3ad54ccffc",
+      "paginaGabarito": 1,
+      "fonteProva": "https://vestibulinho.etec.sp.gov.br/download/prova_ant/84.pdf",
+      "fonteGabarito": "https://vestibulinho.etec.sp.gov.br/download/prova_ant/85-ret.pdf",
+      "resposta": "B"
+    },
+    "fingerprint": "2bb090776e53332e67693ee1b76497421b8534a62953ececb053d3416b22df7c"
+  },
+  "etec-2012-2-q038": {
+    "disciplina": "fisica",
+    "assunto": "velocidade-media",
+    "pagina": 17,
+    "lote": 4,
+    "conferencia": {
+      "provaSha256": "f217349ddcef0a7cf55145d70db9d84db7b1fcd18106963d9ca8ce5093d79a1d",
+      "gabaritoSha256": "f1ee501d88e3df6bc31ecf5e4f708748c7357d96b1da8bcc7b465a3ad54ccffc",
+      "paginaGabarito": 1,
+      "fonteProva": "https://vestibulinho.etec.sp.gov.br/download/prova_ant/84.pdf",
+      "fonteGabarito": "https://vestibulinho.etec.sp.gov.br/download/prova_ant/85-ret.pdf",
+      "resposta": "A"
+    },
+    "fingerprint": "7a548b4f9870b10292d768321022d4a75bdd266b8f85c9bbc70df5d5654788f3"
+  },
+  "ifsp-2026-1-tipo1-q017": {
+    "disciplina": "matematica",
+    "assunto": "divisibilidade",
+    "pagina": 10,
+    "lote": 5,
+    "conferencia": {
+      "provaSha256": "df148d605407005741d75a32dcc8fa12bade6feea27ecb2b7ef9ab431bbb0965",
+      "gabaritoSha256": "30ea755721c4819b541c99f705dff05956503771be1d64bf9b822a2dd0ef8391",
+      "paginaGabarito": 1,
+      "fonteProva": "https://concurso30.fundacaocefetminas.org.br/documentos/CadernodeProvaTIPO1Integrado122639008142733807990.pdf",
+      "fonteGabarito": "https://concurso30.fundacaocefetminas.org.br/documentos/GabaritoFinalIntegrado122639014208834868178.pdf",
+      "resposta": "D"
+    },
+    "fingerprint": "3327678f945c2d98a86a0f320ad8263a96e8c45665c17633c6814c66b660135a"
+  },
+  "ifsp-2026-1-tipo1-q020": {
+    "disciplina": "matematica",
+    "assunto": "proporcionalidade",
+    "pagina": 10,
+    "lote": 5,
+    "conferencia": {
+      "provaSha256": "df148d605407005741d75a32dcc8fa12bade6feea27ecb2b7ef9ab431bbb0965",
+      "gabaritoSha256": "30ea755721c4819b541c99f705dff05956503771be1d64bf9b822a2dd0ef8391",
+      "paginaGabarito": 1,
+      "fonteProva": "https://concurso30.fundacaocefetminas.org.br/documentos/CadernodeProvaTIPO1Integrado122639008142733807990.pdf",
+      "fonteGabarito": "https://concurso30.fundacaocefetminas.org.br/documentos/GabaritoFinalIntegrado122639014208834868178.pdf",
+      "resposta": "B"
+    },
+    "fingerprint": "83444a7763ccb6882a7aaf4bc7f86cb3eacbd617e6c5c15c88524efe7cc2904e"
+  },
+  "ifsc-2025-1-q012": {
+    "disciplina": "matematica",
+    "assunto": "equacoes-do-primeiro-grau",
+    "pagina": 10,
+    "lote": 7,
+    "conferencia": {
+      "provaSha256": "26c33198300780a832a19d4c68ac563c3576c3a0cd5bcc710ca27cd2aa441b5d",
+      "gabaritoSha256": "70df3dbd86a601d509e22381bc654f950740b174bcd0f47b58e869987e78cec3",
+      "paginaGabarito": 1,
+      "fonteProva": "https://www.ifsc.edu.br/documents/d/ingresso/2025-1-ec-int-prova-titular-ifsc",
+      "fonteGabarito": "https://www.ifsc.edu.br/documents/d/ingresso/integrado_-_gabarito_definitivo_2025-1_-_prova_titular_-_ifsc_assinado",
+      "resposta": "C"
+    },
+    "fingerprint": "989a31edb5702541ee205563f41703517873a0699b1e25f2a4bec5eda20ffa0d"
+  },
+  "ifsc-2017-1-q003": {
+    "disciplina": "matematica",
+    "assunto": "porcentagem",
+    "pagina": 4,
+    "lote": 7,
+    "conferencia": {
+      "provaSha256": "72be95701d65b77707d5ba2656fa025d08225f3c77bf2282c128a130f85ca918",
+      "gabaritoSha256": "b4ebfb59188643e3dc19b1b6f94cb17f2c468fa200e26e745837a1cce1bfb441",
+      "paginaGabarito": 1,
+      "fonteProva": "https://www.ifsc.edu.br/documents/177207/826711/PROVA_INTEGRADO_VersaoFinal.pdf/e35af3db-0aef-1718-f32b-430be2d95957",
+      "fonteGabarito": "https://www.ifsc.edu.br/documents/177207/826711/Gabarito_Definitivo_INTeCONC_ED0120171.pdf/4b640dbe-e8d1-b423-3cdf-28224e751eae",
+      "resposta": "E"
+    },
+    "fingerprint": "24a685722cc1716fb029b620a0839588ba5f93ae1661e1a44d7957cee720a2bf"
+  },
+  "ifsc-2017-1-q010": {
+    "disciplina": "matematica",
+    "assunto": "juros-compostos",
+    "pagina": 11,
+    "lote": 7,
+    "conferencia": {
+      "provaSha256": "72be95701d65b77707d5ba2656fa025d08225f3c77bf2282c128a130f85ca918",
+      "gabaritoSha256": "b4ebfb59188643e3dc19b1b6f94cb17f2c468fa200e26e745837a1cce1bfb441",
+      "paginaGabarito": 1,
+      "fonteProva": "https://www.ifsc.edu.br/documents/177207/826711/PROVA_INTEGRADO_VersaoFinal.pdf/e35af3db-0aef-1718-f32b-430be2d95957",
+      "fonteGabarito": "https://www.ifsc.edu.br/documents/177207/826711/Gabarito_Definitivo_INTeCONC_ED0120171.pdf/4b640dbe-e8d1-b423-3cdf-28224e751eae",
+      "resposta": "E"
+    },
+    "fingerprint": "3009988461cc7ae31f9af15e1b18c863662c6ed84974bed5659b7b2145b72159"
+  },
+  "coluni-2018-q019": {
+    "disciplina": "matematica",
+    "assunto": "conjuntos",
+    "pagina": 9,
+    "lote": 10,
+    "conferencia": {
+      "provaSha256": "18fb8efa25266ae3c808e7899bed9215c87fee503062e49d4aa35d04679aaaaf",
+      "gabaritoSha256": "79d7a457f6a5e0b33a843f647735585ba9499a81442c2b6cd80a5178b1f7de7c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://coluni.ufv.br/wp-content/uploads/2017/11/COL18-Gab_1.pdf",
+      "fonteGabarito": "https://coluni.ufv.br/wp-content/uploads/2017/12/COL18-GabaritoOficial-AposRecursos.pdf",
+      "resposta": "B"
+    },
+    "fingerprint": "66c6a79eb1e68d0fcf2199827b827d0b4eb91f27f57d9f62b77e9a454f069682"
+  },
+  "coluni-2018-q029": {
+    "disciplina": "biologia",
+    "assunto": "selecao-natural",
+    "pagina": 16,
+    "lote": 10,
+    "conferencia": {
+      "provaSha256": "18fb8efa25266ae3c808e7899bed9215c87fee503062e49d4aa35d04679aaaaf",
+      "gabaritoSha256": "79d7a457f6a5e0b33a843f647735585ba9499a81442c2b6cd80a5178b1f7de7c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://coluni.ufv.br/wp-content/uploads/2017/11/COL18-Gab_1.pdf",
+      "fonteGabarito": "https://coluni.ufv.br/wp-content/uploads/2017/12/COL18-GabaritoOficial-AposRecursos.pdf",
+      "resposta": "C"
+    },
+    "fingerprint": "63a51aa8ad34db56cb4d6b78487bd1b7ecc1e31470f194310cf1b0b729d52d29"
+  },
+  "coluni-2018-q035": {
+    "disciplina": "historia",
+    "assunto": "brasil-republica",
+    "pagina": 20,
+    "lote": 10,
+    "conferencia": {
+      "provaSha256": "18fb8efa25266ae3c808e7899bed9215c87fee503062e49d4aa35d04679aaaaf",
+      "gabaritoSha256": "79d7a457f6a5e0b33a843f647735585ba9499a81442c2b6cd80a5178b1f7de7c",
+      "paginaGabarito": 1,
+      "fonteProva": "https://coluni.ufv.br/wp-content/uploads/2017/11/COL18-Gab_1.pdf",
+      "fonteGabarito": "https://coluni.ufv.br/wp-content/uploads/2017/12/COL18-GabaritoOficial-AposRecursos.pdf",
+      "resposta": "C"
+    },
+    "fingerprint": "4e0ffe6cbc7a2542f013483fdc9bf0d4c8bab441cc0f30b33d9ddcb583c8c0dd"
+  }
+}

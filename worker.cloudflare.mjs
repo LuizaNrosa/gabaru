@@ -85,6 +85,15 @@ export default {
         && crypto.subtle.timingSafeEqual(encoder.encode(expected), encoder.encode(received));
       if (!valid) return new Response(null, { status: 401, headers: { "cache-control": "no-store" } });
     }
+    if (!restrictedStaging && ["GET", "HEAD"].includes(request.method) && request.url.startsWith("http:")) {
+      const target = new URL(request.url);
+      if (["gabaru.com.br", "www.gabaru.com.br"].includes(target.hostname)) {
+        target.protocol = "https:";
+        target.host = "gabaru.com.br";
+        target.port = "";
+        return Response.redirect(target, 301);
+      }
+    }
     let path;
     try {
       path = decodeURIComponent(new URL(request.url).pathname);

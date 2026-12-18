@@ -104,3 +104,20 @@ test('o Pix EMBRAER libera só o EMBRAER e preserva o acesso ETEC',async()=>{
  expect(records.get('embraer580/alice')?.until).toBe(0);
  expect(records.get('etec939/alice')?.until).toBe(now+10000);
 });
+
+import {summarize} from '@/lib/funil';
+test('treino, pedido, webhook repetido, confirmação e estorno',async()=>{
+ const {db,records}=fixture();
+ const session=crypto.randomUUID();
+ const key='billing_orders/'+orderId;
+ records.set(key,{...records.get(key),createdAt:now-100,status:'pending',colecao:'etec939',amountCents:1000,funnelId:session});
+ const report=()=>summarize([{product:'etec939',session,treino:now-200}],[records.get(key)!],'etec939');
+ const event={eventId:'teste1',type:'payment' as const,resourceId:'123'};
+ const pix={...snapshot,amountCents:1000};
+ expect(report().paid).toBe(0);
+ await applyBillingEvent(db,event,pix,'7',now);
+ await applyBillingEvent(db,{...event,eventId:'teste2'},pix,'7',now);
+ expect(report()).toMatchObject({paid:1,cents:1000,converted:1});
+ await applyBillingEvent(db,{...event,eventId:'teste3'},{...pix,status:'refunded'},'7',now);
+ expect(report()).toMatchObject({paid:0,cents:0,converted:0,reversed:1});
+});

@@ -1,5 +1,6 @@
 "use client";
 
+import { resetFunnel, funnelChoiceKey } from "@/lib/funil-cliente";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useSyncExternalStore } from "react";
 import { analyticsChoiceKey, gaId, setAnalyticsConsent, trackAnalytics } from "@/lib/analytics";
@@ -10,7 +11,7 @@ let temporaryChoice: Choice | null = null;
 
 function getChoice() {
   try {
-    const value = localStorage.getItem(analyticsChoiceKey);
+    const value = localStorage.getItem(funnelChoiceKey);
     return value === "accepted" || value === "declined" ? value : temporaryChoice;
   } catch {
     return temporaryChoice;
@@ -28,7 +29,8 @@ function subscribe(onChange: () => void) {
 
 function saveChoice(choice: Choice) {
   temporaryChoice = choice;
-  try { localStorage.setItem(analyticsChoiceKey, choice); } catch {}
+  if(choice==='declined')resetFunnel();
+  try { localStorage.setItem(funnelChoiceKey, choice); localStorage.setItem(analyticsChoiceKey, choice); } catch {}
   setAnalyticsConsent(choice === "accepted");
   window.dispatchEvent(new Event(eventName));
 }
@@ -40,6 +42,7 @@ export function AnalyticsConsent() {
   const enabled = Boolean(gaId && /^G-[A-Z0-9]+$/.test(gaId));
 
   useEffect(() => {
+    if(choice==="declined")resetFunnel();
     if (!enabled) return;
     setAnalyticsConsent(choice === "accepted");
     if (choice !== "accepted") {
@@ -66,11 +69,11 @@ export function AnalyticsConsent() {
     return () => document.removeEventListener("click", recordClick);
   }, [enabled]);
 
-  if (!enabled) return null;
+
   return (
     <section className="gb-container py-4" aria-labelledby="analytics-title">
       <h2 id="analytics-title" className="font-bold">Medição de uso</h2>
-      <p>Você pode permitir a medição opcional com Google Analytics. Sua escolha vale neste navegador e pode ser alterada aqui.</p>
+      <p>Com sua permissão, medimos o caminho do treino até a compra por Pix. Não registramos suas respostas nessa medição. {enabled&&"Também usamos o Google Analytics. "}Você pode mudar sua escolha aqui.</p>
       <p role="status">{choice === "accepted" ? "Medição permitida." : "Medição desativada."}</p>
       <div className="mt-2 flex flex-wrap gap-3">
         <button type="button" className="gb-button" onClick={() => saveChoice("accepted")}>Permitir medição</button>

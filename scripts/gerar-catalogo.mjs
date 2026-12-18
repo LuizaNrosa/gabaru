@@ -5,6 +5,7 @@ import { mkdirSync,existsSync } from 'node:fs';
 import { questionQuality,examQuality,contentFingerprint,N0,N1,N2 } from './lib/qualidade.mjs';
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const museTags=read('src/data/editorial/muse-vestibulinhos.json');
 const rescue=existsSync('src/data/editorial/resgate-v3.json')?read('src/data/editorial/resgate-v3.json').records:{};
 // Hash the LF form stored by Git while preserving all other source bytes.
 function editorialSourceDigest(file) {
@@ -48,6 +49,20 @@ function question(exam,id,num,statement,options,correct,extra={}) {
  if(batchEditorial[id]?.validacao?.fingerprint===contentFingerprint(q))for(const k of ['disciplina','assunto','resolucaoEstruturada'])if(batchEditorial[id][k]!==undefined)q[k]=batchEditorial[id][k];
  q.categoria=board(q.banca).categoria;
  if(editorial[id]||batchEditorial[id])q.enunciado=q.enunciado.replace(/\n+/g,' ');
+ const tag=museTags[id];
+ if(tag && tag.fingerprint===contentFingerprint(q) && q.assunto==='a-classificar'){
+  q.disciplina=tag.disciplina;
+  q.assunto=tag.assunto;
+  const doc=tag.conferencia;
+  if(doc && doc.resposta===q.correta && !q.proveniencia &&
+     [doc.provaSha256,doc.gabaritoSha256].every(h=>/^[a-f0-9]{64}$/.test(h)) &&
+     doc.fonteProva && doc.fonteGabarito && tag.pagina>0 && doc.paginaGabarito>0){
+   q.proveniencia={...doc,pagina:tag.pagina,gabaritoConferido:true,extracaoValidada:true};
+   if(id==='etec-2014-2-q010')q.enunciado=q.enunciado.replace('CaCO . 3','CaCO₃.');
+   if(id==='ifsc-2017-1-q003')q.enunciado=q.enunciado.replace('assustouse','assustou-se');
+   if(id==='etec-2014-2-q038')q.enunciado=q.enunciado.replace('Pb )','Pb)');
+  }
+ }
  const disc=q.disciplina;q.area=['matematica'].includes(disc)?'matematica':['fisica','quimica','biologia','ciencias'].includes(disc)?'ciencias-da-natureza':['historia','geografia','filosofia','sociologia','atualidades'].includes(disc)?'ciencias-humanas':disc==='a-classificar'?'a-classificar':'linguagens';
  // Only hand-curated, complete records enter the public search index and sitemaps.
  const verification=verifiedEnem.get(q.id.split('-q')[0]);

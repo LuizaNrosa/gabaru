@@ -1,3 +1,4 @@
+import { compactWorker } from "./lib/compact-worker.mjs";
 import { stat, link, copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
 
 const entry = new URL("../.open-next/worker.stage.mjs", import.meta.url);
@@ -6,7 +7,8 @@ const requireShim = 'import { createRequire as createWorkerRequire } from "node:
 
 await copyFile(new URL("../worker.cloudflare.mjs", import.meta.url), entry);
 const code = await readFile(handler, "utf8");
-if (!code.startsWith(requireShim)) await writeFile(handler, requireShim + code);
+const compact = compactWorker(code);
+await writeFile(handler, code.includes(requireShim) ? compact : requireShim + compact);
 
 const searchAssetDir = new URL("../.open-next/assets/questoes/", import.meta.url);
 await mkdir(searchAssetDir, { recursive: true });

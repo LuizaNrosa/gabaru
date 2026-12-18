@@ -38,7 +38,7 @@ for (const exam of catalog.cadernos) if (editions.has(exam.id)) paths.add(exam.h
 const enem = JSON.parse(await readFile(new URL("../src/data/enem-exams.json", import.meta.url), "utf8"));
 for (const { id } of enem) paths.add("/provas/enem/" + id);
 for (const loc of paths) {
-  if (!/^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|pre-vestibulinho|nota-de-corte\/etec|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(loc)) continue;
+  if (!/^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|etec\/questoes\/[a-z-]+|verificador|pre-vestibulinho|nota-de-corte\/etec|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(loc)) continue;
   const key = loc.slice(1);
   await mkdir(new URL("./", new URL(key, study)), {recursive:true});
   for (const ext of [".html", ".rsc"]) {

@@ -2,7 +2,7 @@ import { verificationBySlug } from "@/lib/verificacao-etec";
 import { QualityBadge } from '@/components/quality-badge';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { catalogo,questoesPublicadas,questoesIndexaveis,questaoPorSlug,nomeTaxonomia } from '@/lib/catalogo';
+import { catalogo,questoesIndexaveis,questaoPorSlug,nomeTaxonomia } from '@/lib/catalogo';
 import { metaPagina } from '@/lib/seo';
 import { schemaGraph } from '@/lib/seo/schema-graph';
 import { JsonLd } from '@/components/json-ld';
@@ -16,7 +16,16 @@ export async function generateMetadata({params}:Props){const q=questaoPorSlug.ge
 export default async function Page({params}:Props){const q=questaoPorSlug.get((await params).slug);if(!q)notFound();const exam=catalogo.cadernos.find(e=>e.id===q.edicao);const sequence=questoesIndexaveis.filter(r=>r.edicao===q.edicao).sort((a,b)=>a.numero-b.numero);
  const pos=sequence.findIndex(r=>r.id===q.id);
  const previous=sequence[pos-1], next=pos>=0?sequence[pos+1]:undefined;
- const related=q.assunto==='a-classificar'?[]:questoesPublicadas.filter(r=>r.id!==q.id&&r.assunto===q.assunto).slice(0,3);const apostilaCta=ctaApostilaParaQuestao(q);const title=`${q.banca.toUpperCase()} ${q.ano} — Questão ${q.numero}`;
+ const peers=q.assunto==='a-classificar'?[]:questoesIndexaveis.filter(r=>
+   r.assunto===q.assunto && r.disciplina===q.disciplina && r.id!==q.id &&
+   r.id!==previous?.id && r.id!==next?.id && r.enunciado!==q.enunciado
+ ).sort((a,b)=>a.slug<b.slug?-1:a.slug>b.slug?1:0);
+ // Distribui os links entre edições em vez de sempre apontar para as três primeiras.
+ const offset=peers.length ? Math.max(0,peers.findIndex(r=>r.slug>q.slug)) : 0;
+ const ordered=peers.slice(offset).concat(peers.slice(0,offset));
+ const related=[...ordered.filter(r=>r.banca===q.banca),...ordered.filter(r=>r.banca!==q.banca)]
+  .filter((r,i,list)=>list.findIndex(a=>a.enunciado===r.enunciado)===i).slice(0,3);
+ const apostilaCta=ctaApostilaParaQuestao(q);const title=`${q.banca.toUpperCase()} ${q.ano} — Questão ${q.numero}`;
  return <main tabIndex={-1} id="conteudo-principal" className="gb-container v2-page"><nav aria-label="Trilha de navegação" className="v2-breadcrumb"><Link href="/questoes">Questões</Link><span aria-hidden="true">/</span><Link href={`/banca/${q.banca}`}>{q.banca.toUpperCase()}</Link>{q.disciplina!=="a-classificar"&&<><span aria-hidden="true">/</span><Link href={`/disciplina/${q.disciplina}`}>{nomeTaxonomia(q.disciplina)}</Link></>}</nav><h1 className="gb-page-title">{title}</h1><p className="v2-lead">{q.tema}{q.assunto!=="a-classificar"&&<> · <Link className="underline" href={`/assunto/${q.assunto}`}>{nomeTaxonomia(q.assunto)}</Link></>} · Dificuldade: {nomeTaxonomia(q.dificuldade)}.</p>
  {q.nivelQualidade==='nivel-0-quarentena'&&<p className="gb-notice">Transcrição em revisão editorial. Confira textos e figuras no caderno oficial; esta página não é enviada aos buscadores no sitemap.</p>}
  <JsonLd dados={schemaGraph({path:`/questoes/${q.slug}`,title,questions:q.statusPublicacao==='completa'?[q]:[],breadcrumbs:[{name:'Início',path:'/'},{name:'Questões',path:'/questoes'},{name:title,path:`/questoes/${q.slug}`}]})}/>
@@ -53,6 +62,6 @@ export default async function Page({params}:Props){const q=questaoPorSlug.get((a
  </nav>
  {exam&&<Link className="v2-source" href={exam.href}>Abrir o caderno completo: {exam.titulo}</Link>}
  {apostilaCta&&<aside aria-label="Estude para a ETEC com a apostila" className="gb-study-cta"><p className="gb-eyebrow">APOSTILA ETEC · GABARU</p><h2 className="text-xl font-bold">{apostilaCta.titulo}</h2><p className="mt-2">{apostilaCta.descricao}</p><div className="mt-4 flex flex-wrap items-center gap-4"><Link className="gb-button gb-button-primary" href={apostilaCta.href}>{apostilaCta.ctaTexto}</Link><Link className="underline" href={apostilaCta.amostraHref}>{apostilaCta.amostraTexto}</Link></div></aside>}
- {related.length>0&&<section aria-labelledby="relacionadas-titulo"><h2 id="relacionadas-titulo" className="v2-subtitle">Continue no mesmo assunto</h2><ul className="v2-results mt-5">{related.map(r=><li className="v2-result" key={r.id}><Link href={`/questoes/${r.slug}`}>{r.banca.toUpperCase()} {r.ano} · Questão {r.numero}: {r.tema}</Link></li>)}</ul></section>}
+ {related.length>0&&<section aria-labelledby="relacionadas-titulo"><h2 id="relacionadas-titulo" className="v2-subtitle">Continue no mesmo assunto</h2><ul className="v2-results mt-5">{related.map(r=><li className="v2-result" key={r.id}><Link prefetch={false} href={`/questoes/${r.slug}`}>{tituloProva(r)} · Questão {r.numero}</Link></li>)}</ul></section>}
  </main>;
 }

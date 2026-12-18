@@ -6,6 +6,13 @@ test('Workers renderiza questões e aceita busca acentuada', async ({ page }) =>
     expect(response?.status()).toBe(200);
     await expect(page.getByRole('main').getByRole('heading', { level: 1 })).toBeVisible();
     await expect(page.locator('html#__next_error__')).toHaveCount(0);
+    if (path === '/questoes') {
+      await expect(page.locator('nav[aria-label="Questões por disciplina"] a[href="/disciplina/matematica"]')).toBeVisible();
+    }
+    if (path.includes('busca=')) {
+      await expect(page.locator('ol.v2-results li').first()).toBeVisible({timeout:20000});
+      await expect(page.locator('input[name="busca"]')).toHaveValue('fração');
+    }
   }
 });
 

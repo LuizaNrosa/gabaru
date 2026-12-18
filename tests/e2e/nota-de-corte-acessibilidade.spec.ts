@@ -80,12 +80,13 @@ test("a navegação rápida mantém fundo opaco e links acessíveis no celular",
   expect(scan.incomplete).toHaveLength(0);
 });
 
-test("a consulta ETEC oferece treino, caderno e avaliação opcional no celular", async ({ page }) => {
+test("a consulta ETEC oferece treino gratuito e avaliação opcional no celular", async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 800 });
   await page.goto("/nota-de-corte/etec");
   const treino = page.getByRole("region", { name: "Quantas você acertaria hoje?" });
-  await expect(treino.getByRole("link", { name: /Fazer a prova grátis/ })).toHaveAttribute("href", "/etec/colecao#treino");
-  await expect(treino.getByRole("link", { name: /Ver caderno/ })).toHaveAttribute("href", "/etec/colecao");
+  await expect(treino.getByRole("link", { name: /Fazer a prova grátis/ })).toHaveAttribute("href", "/provas/etec/2026-2");
+  await expect(treino).not.toContainText("R$");
+  await expect(page.locator("footer .gb-consent[data-nosnippet]")).toHaveCount(1);
   for (const path of ["/nota-de-corte/etec", "/pre-vestibulinho"]) {
     await page.goto(path);
     const summary = page.getByText("Avaliar esta página", { exact: true });

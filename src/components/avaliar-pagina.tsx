@@ -2,7 +2,7 @@ type Props = { pagina: string; pergunta: string; motivos: string[] };
 
 export function AvaliarPagina({ pagina, pergunta, motivos }: Props) {
   return (
-    <details className="my-8 border-t border-current/20 pt-4">
+    <details data-nosnippet="" className="my-8 border-t border-current/20 pt-4">
       <summary className="cursor-pointer py-3 font-semibold underline underline-offset-4">
         Avaliar esta página
       </summary>

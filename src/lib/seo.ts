@@ -21,7 +21,7 @@ export const SITE_NOME = "GABARU";
 export const OG_IMAGEM = "/og/gabaru.png";
 
 const DESCRICAO_PADRAO =
-  "Estude para vestibulinhos, ENEM e vestibulares com provas oficiais, questões, gabaritos, materiais gratuitos e ferramentas de nota de corte.";
+  "Resolva provas anteriores da ETEC, dos Institutos Federais e do COLUNI. Confira gabaritos, pratique por matéria e consulte a nota de corte da ETEC.";
 
 type OpcoesPagina = {
   /** Título já sem o sufixo " · GABARU" (o template do layout o aplica). */
@@ -70,7 +70,7 @@ export function metaPagina({
 
 /** Metadata da página inicial: título absoluto, sem o template. */
 export function metaHome(): Metadata {
-  const titulo = seoTitle("ENEM, vestibulinhos e vestibulares: provas");
+  const titulo = seoTitle("Vestibulinhos: provas anteriores e gabaritos");
   const indexar = env.NEXT_PUBLIC_INDEXAR !== "0";
   return {
     title: { absolute: titulo },

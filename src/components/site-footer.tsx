@@ -9,7 +9,7 @@ export function SiteFooter() {
         <div>
           <Wordmark />
           <p className="mt-5 max-w-xs text-sm text-n5">
-            ENEM, vestibulinhos e vestibulares: encontre provas anteriores,
+            Vestibulinhos, ENEM e vestibulares: encontre provas anteriores,
             questões e ferramentas para preparar seu próximo passo.
           </p>
           <p className="mt-3 text-xs text-n4">
@@ -57,7 +57,7 @@ export function SiteFooter() {
           Projeto independente, sem vínculo com as instituições dos exames.
         </div>
       </div>
-      <AnalyticsConsent />
+      <div data-nosnippet="" className="gb-consent"><AnalyticsConsent /></div>
     </footer>
   );
 }

@@ -45,11 +45,11 @@
   "dependencies": {
     "@t3-oss/env-nextjs": "^0.13.11",
     "@tanstack/react-query": "^5.108.7",
-    "firebase": "^13.3.0",
+    "firebase": "^13.5.0",
     "firebase-admin": "^14.6.0",
     "function-plot": "^1.26.1",
     "katex": "^0.19.1",
-    "lucide-react": "^1.89.0",
+    "lucide-react": "^1.91.0",
     "minisearch": "^7.2.0",
     "next": "^16.5.1",
     "next-sitemap": "^4.2.3",
@@ -72,8 +72,8 @@
     "@electric-sql/pglite": "^0.6.3",
     "@napi-rs/canvas": "1.2.1",
     "@next/env": "^16.4.6",
-    "@opennextjs/cloudflare": "1.20.20",
-    "@playwright/test": "^1.65.2",
+    "@opennextjs/cloudflare": "1.21.0",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/htmlhint": "^1.1.5",
     "@types/katex": "^0.16.8",
@@ -90,13 +90,13 @@
     "pagefind": "1.6.0",
     "pdfjs-dist": "6.5.438",
     "playwright": "^1.65.0",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "schema-dts": "^2.1.0",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "tailwindcss": "^4.0.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
-    "wrangler": "4.172.1"
+    "wrangler": "4.173.1"
   },
   "overrides": {
     "@grpc/grpc-js": "1.14.6",
@@ -112,7 +112,7 @@
     "linkinator": {
       "glob": "15.0.0"
     },
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "author": {
     "name": "Luiza Nascimento Rosa",

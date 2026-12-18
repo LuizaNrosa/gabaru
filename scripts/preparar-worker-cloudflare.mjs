@@ -28,11 +28,16 @@ const { families } = JSON.parse(await readFile(new URL("../src/data/seo-publico.
 const study = new URL("../.open-next/assets/_study/", import.meta.url);
 const app = new URL("../.next/server/app/", import.meta.url);
 let count = 0;
-// Include exam readers linked from public questions, retaining their editorial noindex.
-const catalog = JSON.parse(await readFile(new URL("../src/data/catalogo-v2.json", import.meta.url), "utf8"));
-const editions = new Set(catalog.questoes.filter(q => q.nivelQualidade !== "nivel-0-quarentena").map(q => q.edicao));
+// Servir também provas em revisão sem executar o Next no Worker. O HTML mantém o noindex.
 const paths = new Set(Object.values(families).flat().map(x => x.loc));
-for (const exam of catalog.cadernos) if (editions.has(exam.id)) paths.add(exam.href);
+const examsDir = new URL('provas/', app);
+const { readdir } = await import('node:fs/promises');
+for (const file of await readdir(examsDir, {recursive:true})) {
+  const route = file.replaceAll('\\','/');
+  if (/^[a-z0-9-]+(?:\/[a-z0-9-]+)?\.html$/.test(route)) {
+    paths.add('/provas/'+route.slice(0,-5));
+  }
+}
 // Os leitores antigos do ENEM usam arquivos locais indisponíveis no Worker.
 // Entregue o HTML e RSC pré-renderizados sem mudar a política de indexação.
 const enem = JSON.parse(await readFile(new URL("../src/data/enem-exams.json", import.meta.url), "utf8"));

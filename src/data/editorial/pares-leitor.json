@@ -1,0 +1,422 @@
+{
+  "coluni:2013": [
+    "c8456de63811b02de955d04472b08ef848e62ae3fa93e620c38c8818bab78c51",
+    "3a47ca3f9f04c2a88f6b1e9b73c865e401df60e70afc35f45eaad1a0a7f342b6",
+    "B|A|C|B|D|C|D|A|D|C|D|B|C|A|C|B|D|A|A|B|B|D|C|A|ANULADA|C|C|D|D|B|B|C|B|A|B|C|D|A|D|B|C|B|A|C|D|B|A|D|"
+  ],
+  "coluni:2014": [
+    "11952f85576e64880683d7c30457646890f69e7afea6487c9b38d067a267c9ad",
+    "304e64e5074bc530c3b3c5b95d44fa38a7b5c93a0e915ecbc81a8e9d6b73664d",
+    "C|D|C|B|A|A|D|D|C|ANULADA|D|D|A|A|C|A|D|A|C|A|D|B|B|C|C|D|A|A|C|B|D|C|B|D|C|A|C|B|A|D|ANULADA|A|C|D|A|B|B|D|"
+  ],
+  "coluni:2015": [
+    "e053ed3128c093e43a10886e59d3b421f4d3b802a1d9e73ef6c06b37ba8d0939",
+    "6278533aec92d1e5dd44d987519537eb5b7ccde976a84b9ca265aff16b106d57",
+    "B|B|ANULADA|C|D|A|B|A|C|B|B|C|D|C|D|A|C|D|C|B|B|D|C|A|A|A|C|B|C|C|C|D|B|C|D|D|B|ANULADA|A|C|B|ANULADA|B|A|D|B|ANULADA|A|"
+  ],
+  "coluni:2016": [
+    "d6ba1376d070c1d947cfd4ce508e1345ce244c31d51508c648b71c0afa43c9f4",
+    "96ce0f0f736a1bf8a1ebb746ade3025ad442f60a35f5caf46543a3f8ac8b3524",
+    "A|C|A|D|A|A|ANULADA|C|D|B|A|D|C|ANULADA|D|A|C|A|A|ANULADA|C|B|C|C|C|A|C|D|A|B|B|D|B|A|D|D|D|B|ANULADA|A|B|C|A|B|A|D|A|B|"
+  ],
+  "coluni:2017": [
+    "7c655ac298a49b5c6823722e1557a947a762669d6fa295272e8edf5dd3e48dd0",
+    "4d37a598794483b8a06d322bc281ea0b6b77c8e96429773a4d4664a0d77704a3",
+    "C|A|B|A|ANULADA|ANULADA|B|C|D|A|C|D|A|B|D|C|A|A|C|D|A|B|ANULADA|B|C|B|B|C|A|C|D|D|D|A|A|B|D|C|A|D|B|B|D|C|B|C|D|A|"
+  ],
+  "coluni:2018": [
+    "18fb8efa25266ae3c808e7899bed9215c87fee503062e49d4aa35d04679aaaaf",
+    "79d7a457f6a5e0b33a843f647735585ba9499a81442c2b6cd80a5178b1f7de7c",
+    "C|C|A|C|D|B|B|D|C|A|C|C|C|D|B|D|A|ANULADA|B|A|B|C|A|B|C|D|A|D|C|B|C|D|C|C|C|D|D|A|"
+  ],
+  "coluni:2019": [
+    "5428ad6e038ea8102b572b0c9ff5ef7b4c2134af48fc472332894de21c5006bf",
+    "0c9bb62884e4dd33224f5196ee3f366071a4830ae27eb55027a0156d2c81e8d6",
+    "B|D|C|B|A|D|A|C|A|C|D|A|D|A|D|B|D|A|C|C|B|A|C|B|B|D|C|B|A|A|B|D|D|B|D|B|A|C|"
+  ],
+  "coluni:2020": [
+    "96097dddfbd34f5a2ecac5ac3e327bddef5cb69f582bfc37392e96ad4cacaa99",
+    "7d262a9f5de46f1e8ad86a8c5d74acd082e0e00f5455ed2b62ecf397a1716784",
+    "A|D|ANULADA|B|C|B|D|B|C|D|B|D|A|D|C|D|C|D|A|B|B|C|D|C|D|A|B|C|B|D|C|C|ANULADA|D|B|A|C|D|"
+  ],
+  "coluni:2021": [
+    "c762a48d6e4d3fa16789016cab0750a9e127015c3369f96e00c4568930e10d02",
+    "2da5b7af62869e0d98f234501e08eccc1f22891313e1b94dac60963fb041c59c",
+    "C|B|D|C|A|D|B|ANULADA|B|C|C|B|D|A|D|A|ANULADA|B|B|A|D|C|C|D|B|A|C|B|D|C|ANULADA|C|D|B|A|C|D|C|"
+  ],
+  "coluni:2022": [
+    "05aaf0c1722551ba78c33b9936138771e8aae2cf23eaddfaf5a53348e5a9787f",
+    "cbaad634cd854ea5e1b91cce1fa14f9cc30de3111a326cf2b556926b10194297",
+    "B|C|A|B|D|D|A|C|D|C|A|A|D|D|C|D|D|A|C|B|C|A|A|B|D|A|D|C|ANULADA|B|ANULADA|D|C|A|B|C|D|B|"
+  ],
+  "coluni:2023": [
+    "c0a678922b441326ebac42755498d143067ca1c4f589dfd0d1f507b3e05ef785",
+    "bda32c9594a5289828c674faa5b9eeb1dcf91edbf16b5ae2311761716c27b660",
+    "D|C|B|A|A|B|B|D|A|C|D|A|B|D|C|B|A|A|D|C|C|D|B|D|C|B|D|B|A|D|D|C|D|ANULADA|A|C|D|B|"
+  ],
+  "coluni:2024": [
+    "2ee1d58bfb313fb00ebd6bfe2576c77e4095b5c707ca2d4b453d6d7c25d8a5bb",
+    "0aadc6f3a10ba8b968ef9bc5b73172bafe4390ba2cdd294ee45bb3ff42a93a5a",
+    "A|A|B|D|C|D|A|C|C|B|ANULADA|D|A|B|C|D|A|B|C|D|C|A|B|C|A|B|D|A|A|B|A|D|B|ANULADA|B|C|D|C|"
+  ],
+  "coluni:2025": [
+    "89f943f0b3fea5475f70342e1ed782d3e9529d7628a3963cde6b11420aa0fd23",
+    "4138c92ec4fb94ab9585a861b75e6f2e6431ac95edfc864adc00ad54fd0b7eab",
+    "B|B|D|A|D|A|C|B|C|C|A|D|C|C|A|B|D|D|B|D|C|B|D|C|B|B|D|C|ANULADA|A|ANULADA|B|D|C|ANULADA|B|D|D|"
+  ],
+  "coluni:2026": [
+    "4eb1f0cdd56bf5021e3340a14c644e4b38fc204a53fc60af9860d185c6a76927",
+    "75631e5cdd1ee2ff4aeb6d9e1adceda0fc15b998ad7056450bde670c52c19f41",
+    "A|B|B|A|A|D|ANULADA|C|C|B|B|C|D|ANULADA|B|B|A|C|C|A|D|A|ANULADA|ANULADA|C|B|ANULADA|C|B|D|C|A|A|B|C|B|A|A|"
+  ],
+  "etec:2006-1": [
+    "fa297ad0dce3fa5e5126c1182f73634dfde272cd111bb30fbe5201f20597b9cc",
+    "fb86f0c3aee25d048ded64e62afd5f83a137a37de724a3e0ccd08dd228254d9f",
+    "B|C|C|D|D|D|B|B|C|B|B|A|B|E|D|C|B|D|A|E|B|B|D|E|C|B|A|A|A|D|D|C|D|E|C|E|A|B|D|B|D|B|E|C|C|E|C|A|D|E|"
+  ],
+  "etec:2006-2": [
+    "ee30be86075b8661588032def09fd6aa970347f97b8fc6ac7d7f54dfe1d36f8a",
+    "f31741de2cff5eafbaf1f21ac663f0635b6e799ca6f18d17047a483571db092f",
+    "B|E|C|A|E|E|D|C|E|D|B|C|C|E|B|E|E|C|D|B|A|C|A|A|C|C|D|C|E|D|B|B|B|D|A|A|B|C|D|B|D|C|B|A|C|A|E|D|B|D|"
+  ],
+  "etec:2007-1": [
+    "d0c05e108864748a5d21619d54a677c22daf2ee3a6f4037a3515170ba7a34d10",
+    "d2bf8c3a33575ad7b7ce52a969b8e9899b85a5ad54dc6028a4ff15ea3bc4c1d7",
+    "E|E|A|A|A|A|C|A|B|A|A|C|D|D|C|D|E|D|E|C|D|B|D|D|C|A|D|C|C|E|B|B|C|A|B|C|B|D|D|B|A|E|C|D|A|C|E|D|C|C|"
+  ],
+  "etec:2007-2": [
+    "c672cc4d728278145f94164d2dac4544fa1ed1d1dcbca233282849b4d73fbf09",
+    "39482131195956980916b19d37c2f5a3312c329da43da0964761cef589cdd9e0",
+    "C|A|E|E|A|E|B|D|A|C|E|D|D|A|B|E|C|E|E|B|D|B|B|A|D|A|A|C|D|D|C|C|B|B|E|B|C|E|E|E|A|D|B|D|D|C|D|C|E|E|"
+  ],
+  "etec:2008-1": [
+    "51566b142f5c92f3322177ecab07e05ed83c71e5f260f5434a8cdf7bcd437bed",
+    "8b523c5860288598a0513516bf8a7ee12655b307d2c60bfa476518d17543764d",
+    "D|D|E|E|D|E|B|A|C|E|A|C|C|A|E|D|B|A|D|B|C|B|C|C|C|A|E|A|E|B|B|D|A|D|B|D|A|B|E|E|D|A|C|D|D|E|B|A|E|C|"
+  ],
+  "etec:2008-1-extra1": [
+    "3fa2529df102dc6d2c62cd4afab6ee4012a20e3d8e28b581e0a40d44155e0aa0",
+    "f38c0db0fcf6acc181b688414f8a5abe745b2545b39374cea29755117321f605",
+    "B|E|D|C|A|C|C|B|B|A|C|A|A|D|E|B|B|E|A|E|C|D|A|D|E|C|D|B|A|C|"
+  ],
+  "etec:2008-2": [
+    "987612a9abc8d85d05554d2f6bb02f46151efbe812f3dd903bd06ca9e9b913d9",
+    "207888e54ec15d7b17761a3d2af51ddf5fa2cbd064a64f8092f152e67bbaf172",
+    "A|B|A|A|E|B|D|B|C|C|D|B|A|C|C|D|A|C|D|D|D|C|A|B|D|B|E|B|E|B|E|A|E|B|A|E|A|D|E|C|E|A|D|E|C|B|E|C|C|C|"
+  ],
+  "etec:2009-1": [
+    "6d81bf00325eca801c75484a9df687ff8aeed9b9b829e27bcb78cc37bdd21b77",
+    "76e64d5e7bdaf0c4dd31e559fe59cd3c3084662297b4c3e8576d28826cf60a74",
+    "C|B|C|E|B|E|A|C|A|A|D|D|B|E|B|A|C|B|D|D|D|D|B|B|D|D|A|A|C|C|E|A|E|B|B|D|B|B|D|D|A|E|E|D|C|B|D|A|C|D|"
+  ],
+  "etec:2009-1-extra1": [
+    "701e06de9cab391bca962b0f97b9edece4bad829e4a40531c2fd4c5009a73173",
+    "d169eb5878f424ddf90c580057aa574b0ecabd60c4c2fe67ee09fe8adcd21f4f",
+    "E|C|D|C|D|A|E|A|C|B|A|D|B|E|B|E|B|D|C|A|C|D|C|A|E|E|D|B|B|A|"
+  ],
+  "etec:2009-2": [
+    "e5a0cef81087fe978d21829056bb644f6403f6442e62400aa8fc51acd9d06954",
+    "83ddf8e1f520152a112ddbf894771aaa2f50e495d226862948a2f4d314066ccb",
+    "B|E|D|E|B|C|A|A|E|E|A|A|C|E|C|E|D|B|E|A|B|D|C|D|E|A|B|C|E|B|D|C|B|B|D|E|C|B|D|A|E|B|C|C|B|A|D|A|C|C|"
+  ],
+  "etec:2009-2-extra1": [
+    "737c13b9292023708eac004ae1c84d2f73ee3e32c49e227dea5fef615739203d",
+    "e126d0220c2040d94ee25339705cdf47e4b83bf2ffa401b647c009d010e242eb",
+    "E|A|C|C|E|C|D|D|C|B|D|A|D|B|A|B|E|E|B|A|C|D|A|E|A|D|C|B|B|B|E|A|A|C|D|E|B|C|E|D|"
+  ],
+  "etec:2010-1": [
+    "0b51714761c26156a7e7a78d6dbf3967c85ec6a63de8a4b648bf6902becdeba1",
+    "416e6b0b7227715e475902e4524418edaf92e13952b514a20a61f0c2ace6720e",
+    "C|A|C|B|C|B|B|C|B|E|A|D|E|B|C|B|D|B|C|C|D|C|A|D|A|D|C|D|E|D|E|D|D|A|B|A|A|D|C|C|C|D|C|D|E|C|D|B|A|E|"
+  ],
+  "etec:2010-2": [
+    "6516472cce765f013fd3b8d1a9fb5d338e8cc912a3319922faf6a6267f355996",
+    "1dc709bdf92309f1b8ba33b33ca4cabc0341bc49ccece69d442357a60cba08ad",
+    "E|D|A|A|C|E|B|A|C|D|C|B|E|B|E|A|C|A|C|E|A|E|C|C|D|E|E|C|D|B|B|C|D|D|A|A|C|B|E|E|A|B|C|E|A|D|B|B|A|D|"
+  ],
+  "etec:2010-2-extra1": [
+    "311fcc656e3630c62843ce7c23a5b6515ab92b01ad916aa75edcf3507f840c9a",
+    "aba627e9ef46b25fd441e0fb38dda1cce0074970864501a9ad441d2b8696a866",
+    "D|B|E|C|D|A|B|B|D|A|D|C|C|E|B|B|A|A|D|A|E|E|A|D|E|D|C|D|C|B|B|D|A|D|E|C|A|A|B|B|D|E|D|E|C|A|B|B|C|C|"
+  ],
+  "etec:2011-1": [
+    "8b1598b73e23ef9b1f4c2753c5f450417295466afb9edce9e4167ffada88ea25",
+    "59170a56cd4fb063afc86a504d6f298b5d87d80458b5a65cd9abbc3928dc21d6",
+    "B|D|B|C|C|B|D|E|A|A|D|A|A|E|B|D|B|E|E|D|B|B|D|E|E|B|B|E|A|C|C|A|C|C|A|B|D|B|A|C|A|C|E|D|D|C|D|A|E|C|"
+  ],
+  "etec:2011-2": [
+    "eacadb1e4a75e7f8042851bbbf77731f63c2705c541590bbe31b10eea18eea3f",
+    "0c0a54064789490c001478934c475de0e61002de543f0faa795322dd9c665275",
+    "A|E|D|A|B|C|C|B|A|D|C|B|E|C|A|D|B|C|D|E|E|C|E|E|B|C|E|D|D|A|D|B|B|C|A|E|D|C|B|E|B|A|C|D|C|D|A|C|C|A|"
+  ],
+  "etec:2012-1": [
+    "e76d5d65de08eb6210a34d7c9146d6d3e9ab7b694f86f09779b71f52490427c2",
+    "0ccb3dc75675e91de515230b3cff5bbcdbbb37adf1f3d4a5428775e8472e3c6d",
+    "B|C|B|E|A|A|C|A|B|D|B|D|A|B|D|C|D|E|C|B|A|B|D|A|D|C|B|C|D|C|A|A|B|B|E|C|D|A|D|D|E|B|E|C|A|E|C|C|E|B|"
+  ],
+  "etec:2012-2": [
+    "f217349ddcef0a7cf55145d70db9d84db7b1fcd18106963d9ca8ce5093d79a1d",
+    "f1ee501d88e3df6bc31ecf5e4f708748c7357d96b1da8bcc7b465a3ad54ccffc",
+    "D|D|A|B|D|D|C|D|C|A|C|ANULADA|B|D|A|E|D|B|A|A|D|C|D|C|D|E|E|C|B|A|E|B|D|C|B|E|B|A|B|E|D|E|C|B|D|E|A|D|E|C|"
+  ],
+  "etec:2013-1": [
+    "72f18d275d9a88dcbb5dfc758f19b29637610b7a3b73cde35cde4517849042a4",
+    "5555efa08458df35b8e08f5836cfd6a43cbe8b31ae70f7a4a00dfef3efbf2e70",
+    "E|A|E|D|B|A|D|C|E|D|B|C|E|A|A|B|E|D|B|D|D|E|A|A|B|D|A|B|C|D|C|D|D|B|ANULADA|E|C|C|E|B|C|A|C|B|C|E|B|E|C|B|"
+  ],
+  "etec:2013-2": [
+    "41accf8702d8fc37a18919fadf17a32103b2849beb9d11ea7ba71b4c06276097",
+    "52c933069cbbb6f7ce0c1d4a8b6a36f003bd384d02b0b42e6c59a1d4ead57b31",
+    "D|C|A|C|B|C|E|D|E|C|D|B|E|B|A|C|B|B|D|C|C|E|D|A|A|E|D|E|A|E|A|C|A|D|E|A|C|C|B|C|C|B|E|C|B|B|E|D|D|B|"
+  ],
+  "etec:2014-1": [
+    "aef08331ea1cba5ae974200562c15b3684190d20ce9e560e0b8b716ea1765461",
+    "92bc48a22ab6b8baaa02f9e5b7c17aef731cd37f67824d327ba47a51b5eaef46",
+    "E|C|E|A|D|C|D|D|A|C|E|D|A|B|C|A|D|C|A|E|A|B|B|D|D|ANULADA|A|A|C|E|A|B|C|E|B|C|E|E|B|B|C|D|E|D|A|E|C|B|E|C|"
+  ],
+  "etec:2014-2": [
+    "f8554abfdab7842d17f1c306b9aa104aacec5ab093b78dc94f3170910395926b",
+    "d324fb6b40b67db77717050dee7ce5e09d3e3f504ffc91108f28451d1645e84c",
+    "E|A|E|D|D|C|E|A|D|A|E|E|A|B|C|B|C|A|E|C|B|D|D|C|E|B|C|A|C|B|D|D|E|B|B|A|A|D|D|B|B|C|A|E|E|D|D|C|A|E|"
+  ],
+  "etec:2015-1": [
+    "60041ac1e74c8d4d1c244a1d1bb21a0bd26d9debf32c4a54c3fe53eef6c424ea",
+    "81880ab430940425aa3a7907e2e7091edf78511e0ef7d615fa3ec0134f0abdca",
+    "B|D|B|B|E|D|A|E|A|B|D|A|C|E|D|C|C|E|B|D|E|B|C|C|B|E|E|D|B|D|C|A|E|C|E|D|A|A|D|C|B|D|C|A|E|E|B|A|E|D|"
+  ],
+  "etec:2015-2": [
+    "97fe6947ca46bc12bb4a98781a9c17c3a83c8b1401b4f08c9a68dc5ab33975ed",
+    "15493cee1976f1c1e07552e8fa3a67ba61dbbc8731a7f078a3d170b7bd0199c2",
+    "B|E|D|C|E|C|C|E|D|D|B|D|B|C|D|B|E|E|A|B|E|C|D|B|C|C|B|E|B|D|C|D|C|E|D|A|D|A|A|D|B|E|D|E|A|C|A|C|D|E|"
+  ],
+  "etec:2016-1": [
+    "f2d77beaa112d90a70354e447941c7646fc41f879bd7d829786dc05a622c26a1",
+    "b9f3a67b6be9efbe7a3f465627aa10ed8ee7dab7b85e6a4c6bed49c80e7fa553",
+    "C|C|E|B|E|B|D|E|E|A|E|D|A|B|B|E|A|D|B|E|C|D|A|C|A|E|A|A|E|E|A|D|A|B|B|D|C|E|B|E|D|E|C|B|D|E|D|D|E|B|"
+  ],
+  "etec:2016-2": [
+    "f27a0d0391d4bbe28f0e7fab01f8464167265680bfbb33b73bcbcb9eec997c09",
+    "70b50a08e5c08d9f3729336c4778589d5a010939002f68e71f0b4121bfa11087",
+    "C|A|A|E|E|E|A|B|B|D|E|D|C|A|A|E|B|D|D|B|B|A|E|C|A|D|E|E|D|B|C|A|E|D|B|C|E|A|B|C|A|A|D|D|E|D|D|B|E|B|"
+  ],
+  "etec:2017-1": [
+    "d1604110ff1df1dc22d67ca1e6c23a5eac22ceff5ad1f064071126c9609f4cc8",
+    "0554f61d57c2c63a9625e694cd47ee1b0ab23e6e9c3603175af041d87d0667c4",
+    "E|D|C|A|E|C|A|C|A|B|C|B|A|A|C|E|B|D|B|C|C|D|D|B|B|D|C|C|B|E|E|D|B|E|D|C|D|A|C|D|E|A|D|B|B|A|B|E|D|D|"
+  ],
+  "etec:2017-2": [
+    "cdec5bd7d83adede931224267fd333e28449fb02e9655b05ea1df07892337709",
+    "c6adb0d65cf84a298c3887e4a84038b6e97be6730a916f9c70f126dc68bdfac0",
+    "B|A|A|D|E|C|E|A|D|E|C|B|D|E|A|D|E|D|C|C|D|A|A|B|D|E|D|B|D|ANULADA|ANULADA|A|B|E|D|B|D|A|E|A|E|B|D|D|E|D|C|D|C|E|"
+  ],
+  "etec:2018-1": [
+    "9b306c938949546bece133f1b12ddb15d8f49e8d06738c6a2124d01b44306f1f",
+    "4dbb6049781eb7a061d4e6a1fbd1f9c24edd3dae21c6b0c4809495ed972cb8d0",
+    "D|A|B|C|A|E|B|D|C|D|E|B|A|A|E|E|A|B|E|D|B|A|E|C|D|D|B|E|D|B|D|A|C|E|C|D|A|A|E|E|B|D|A|D|C|E|D|D|B|C|"
+  ],
+  "etec:2018-2": [
+    "7c1bab660270d84590613ea01b2902cea211b6551c8fb2cb0147ec3030440393",
+    "e076e651b35a9f27e61f94e3b499fd471ac16e5d3fb5a26172564a4ae1843309",
+    "C|D|C|D|C|A|E|E|D|B|A|E|E|D|D|B|E|C|E|E|B|E|C|C|A|D|E|B|D|B|D|A|B|C|C|D|B|B|B|C|B|C|E|E|C|E|A|E|D|B|"
+  ],
+  "etec:2019-1": [
+    "6ac0aef09ce612768edea553c9187a8608932a08bfd7f2d489022726e0499231",
+    "051ea25b54bb0a00a31da938d5c7f6021089687b4910357fd6cff5ab3846d98f",
+    "D|E|C|D|E|D|B|D|C|E|A|A|E|D|E|A|B|B|C|C|E|A|D|A|E|D|D|D|A|B|E|B|D|C|C|D|D|D|A|B|E|B|E|A|B|D|B|A|C|E|"
+  ],
+  "etec:2019-2": [
+    "6214eaab3d242b5ad2203e7c01043244f690b1d6ee4f5b6aace504ab0d13394f",
+    "3f5d61b5edcca01a9abdc22d867780b162d36fbc4372a46e5e85e4f247ac8008",
+    "B|A|E|E|B|B|D|A|D|B|C|D|B|C|D|E|D|E|D|A|B|B|E|A|E|D|C|D|B|E|B|E|D|D|B|A|D|C|B|D|E|C|C|A|E|E|C|A|D|A|"
+  ],
+  "etec:2020-1": [
+    "2616e27c92b2ece494912fa1513e9ea7ccf59d7ef78e1bcb30518db077935baa",
+    "5d72927ab010226bdd98fa7fd72a6fd656c53e70a0090ae5d15d64d18266c032",
+    "E|D|D|A|A|B|D|A|E|D|D|E|C|D|C|B|D|D|B|B|A|B|ANULADA|B|C|A|B|E|D|D|E|B|A|C|B|D|E|A|B|B|A|B|B|C|C|B|C|C|E|D|"
+  ],
+  "etec:2022-2": [
+    "4ce97322a6ba1a98e948a11d19d8fdd62ebd40749b8b384ade71262cf891e752",
+    "0e70376fedc01865700428f8478dbd60d6771fcc3a273ed5d5a10309757c0229",
+    "D|B|D|B|E|E|B|B|C|E|A|D|C|A|C|D|B|E|B|E|A|B|B|A|B|E|E|B|C|D|C|E|C|E|C|D|E|E|A|E|C|E|E|A|E|E|E|C|C|C|"
+  ],
+  "etec:2023-1": [
+    "e88907b015c024d2e17a0f6a3580a94b286c46b24073535e277aea1cb2d07d71",
+    "648e3e9f84c1c8f056e629d635b78b89321afbe6d86a5378b7b51afd0781e88e",
+    "A|C|E|E|E|A|B|C|C|C|D|D|D|A|C|D|E|C|E|A|E|A|B|A|D|D|D|C|E|B|A|B|E|B|C|B|B|D|D|B|"
+  ],
+  "etec:2023-2": [
+    "c1f51662976e85a56c26ae6d6dc0fcb83aa3c89bf258699219280c3184d0cab7",
+    "c0e9e399b5de633d27d4935d6df8c607be543ed2e5c0db52e236510af1c90a4f",
+    "C|E|D|B|A|C|B|C|E|E|C|B|B|E|C|C|D|B|C|E|C|E|D|E|E|D|E|D|A|D|E|C|E|D|B|D|C|D|C|B|E|D|B|D|A|E|A|C|A|E|"
+  ],
+  "etec:2024-1": [
+    "e332dcb18b302241d3da3c4f8428465c332a554458ecd78f14b3efdde667498f",
+    "f26127a2b2df31eafa57a4d770035411189e276df7089f07a41fb4c6e822dfa7",
+    "B|C|B|D|D|B|C|C|D|D|E|C|B|D|D|C|D|B|E|C|D|D|B|A|D|E|B|E|B|E|E|C|E|B|C|E|D|A|C|B|C|A|D|B|D|B|B|C|C|A|"
+  ],
+  "etec:2024-2": [
+    "d057529a7101cafac67a76fd099215a0d917501e54b183ab03d23a38d798c761",
+    "c5ad8ad9ed04efae88868a419d71d06c02aaa6232b2f1151d9523c72238422c1",
+    "B|C|C|E|E|D|C|D|A|D|B|C|A|C|B|E|C|B|B|D|A|E|D|C|B|E|E|A|B|A|C|C|B|A|B|E|A|D|A|E|C|D|C|A|D|B|D|D|C|D|"
+  ],
+  "etec:2025-1": [
+    "cdae62df4be1aed5edd850f45955d1dd309b4b7ad35ce42be7ca2a6cf3dfdc82",
+    "4e0c01178868d96af15020d4e01b482b0ef602a9be6795889e20ce549072ecad",
+    "C|D|D|B|D|D|E|C|A|E|A|B|E|A|D|C|B|C|D|A|C|C|A|B|D|E|C|E|D|A|B|E|C|E|A|B|E|B|B|A|A|C|C|C|E|E|C|D|B|B|"
+  ],
+  "etec:2025-2": [
+    "b11f249ac3b1c9ec10b514af59b7e8625a6f642e4e58e0e109aa68ab178a3cf3",
+    "2121fba923a992cd12b14496e986c2fcf77c0f6f44caee34c894e61f40e5c0c9",
+    "D|A|B|B|E|D|C|C|E|A|D|A|B|E|A|C|E|C|B|D|A|E|D|C|B|D|B|E|A|C|B|C|C|A|B|B|E|C|D|C|D|D|C|B|C|B|A|D|E|D|"
+  ],
+  "etec:2026-1": [
+    "b873528ca6e0e3841512508bc57d245bdef1ff4ad95d161b093594b9ab627a68",
+    "c3b9ba04937284b6e16a94bcaf73af10b895903e316e61a6069921971669bc4c",
+    "D|C|D|E|A|E|E|D|D|E|C|D|A|D|A|B|C|A|E|C|D|E|A|C|E|E|A|E|B|D|A|E|B|A|A|D|C|E|C|E|B|C|B|C|B|C|D|D|C|E|"
+  ],
+  "etec:2026-2": [
+    "c0804a31a4f951f94668a2c4714ea085b343e6d155b81ebbd00014e635178a6a",
+    "0ad7c2544be28ea0beb22468c98333276026400ce073663bdc460c789f05c708",
+    "C|B|E|D|D|B|D|A|D|B|B|A|A|E|B|A|B|B|D|E|C|C|E|E|B|C|D|A|D|B|E|C|A|C|D|A|E|E|C|E|B|C|D|A|C|E|A|D|E|B|"
+  ],
+  "ifsc:2017-1": [
+    "72be95701d65b77707d5ba2656fa025d08225f3c77bf2282c128a130f85ca918",
+    "b4ebfb59188643e3dc19b1b6f94cb17f2c468fa200e26e745837a1cce1bfb441",
+    "E|C|E|B|ANULADA|A|E|D|C|E|B|D|A|B|D|C|A|B|A|B|"
+  ],
+  "ifsc:2017-2": [
+    "48ac4b53530c7483a423c3f94c7f146be626b2a9592aa3009fd76ba76001df13",
+    "4f111d13ebe9c793e8ed04c9785e12c90447a2c20d698536d99c08821b7a6105",
+    "E|B|D|A|C|D|C|A|E|D|B|D|E|E|B|D|A|A|C|E|"
+  ],
+  "ifsc:2018-1": [
+    "29f31c065daab4f2b8f0088ac8f684b0a2d6b03c7395061c46b1da74b64d06e0",
+    "3b7f149933254cacbca174c8e6872ed8df49474048b2401c0cee3bf8d52b96ea",
+    "E|ANULADA|D|B|B|C|D|E|A|C|C|E|A|B|D|E|A|D|B|A|"
+  ],
+  "ifsc:2018-2": [
+    "873cfb5d750ad7a8f2ab445bba3c39b6ace12d1775281454dd1ae270807253e7",
+    "a59d53caea03c5fe4a62e37404ec5b55af83b32e0909e647b9ce68190470b60b",
+    "B|C|C|E|A|D|A|D|B|E|D|C|B|A|B|B|B|C|D|E|"
+  ],
+  "ifsc:2019-1": [
+    "4b0b102e9f3bcc612d97ca0fb1a463be26f010daf7752de7bf0a43e332268da6",
+    "248f216074a4e24b2f1defce392ff75525d04cfd5eb263e5267d3258dd64b282",
+    "B|C|A|A|E|D|B|D|A|ANULADA|C|E|D|B|A|E|B|C|B|E|"
+  ],
+  "ifsc:2019-2": [
+    "2f431ae9c18df35ced22700cb9019d34c8425bb187fdcec68ddd1f1fb312c3bb",
+    "c896ade1203a392b21597844e9adc29fb616b07b8031ad47307d5de0a714d954",
+    "D|E|E|A|E|ANULADA|C|A|C|A|E|B|C|E|A|ANULADA|B|D|A|C|"
+  ],
+  "ifsc:2020-1": [
+    "689e05c1d51bbfa8fafe68eb113f0ca5a1d20e5f0104d76514eaaa620a10d749",
+    "27966e267681f29d6ad25f82b1724e6228472c4eeb5e06af54da3f6d335aa4a2",
+    "B|A|C|E|D|E|B|D|A|C|A|E|C|B|E|D|C|D|A|B|"
+  ],
+  "ifsc:2022-1": [
+    "2eb7b2ef2e7c685beb107fe3a4291e742b28e21f8c0893fc29b53d92ca584660",
+    "e5da03943e50c8e192a125f933e71cf60f49839bc221e3d97d08e087fd2a456a",
+    "C|A|B|E|A|C|D|B|E|D|A|A|D|B|C|E|E|D|C|B|"
+  ],
+  "ifsc:2022-2": [
+    "c2e097302cad7319b7b5997ed2448294c1b623d52a1df5f4ac30b4eb7d7935cb",
+    "835c53c9ee48cbc603f39d66ca4a8f21e573c9d097ba21f0fca5d4c1e127fda7",
+    "C|E|B|E|D|A|A|E|C|C|ANULADA|B|B|B|C|B|E|A|ANULADA|B|"
+  ],
+  "ifsc:2023-1": [
+    "a19a65310addb90076a7e95af6a28d0dc5388b408f250f0e1ec87cf37d868af5",
+    "b464cd114045d12b020aea99d2a7aa3e2a76f0caef074682b1b06c7213d427ad",
+    "D|C|D|E|C|B|E|B|C|C|C|B|D|D|E|A|D|C|E|B|"
+  ],
+  "ifsc:2023-2": [
+    "7a2a0e42aeb7bd4fb1e15ece686ed2ba94fa565727e40d5d0f2604a8796fc9cf",
+    "ab3f931fa6724f7776d83535e92592fb67113daf35eb968234e8a2b0716a0e4a",
+    "B|D|C|C|D|ANULADA|C|A|A|A|D|B|B|E|C|E|C|D|B|A|"
+  ],
+  "ifsc:2024-1": [
+    "71b9753d0c6e095f72e12fa1e4f3fd363cdaad869bfda29b0c6402fb911638ed",
+    "9c4615bf568c43d376cf4d911f730309350f2338fdc371cce48a3ed2a33c1802",
+    "E|D|C|C|D|B|A|E|E|C|C|A|A|D|D|B|C|A|E|C|B|D|E|D|"
+  ],
+  "ifsc:2024-1-itajai": [
+    "09f8d760510db04e81031ad6c9bdda8c250750fd7ae1edfca637086a412e48aa",
+    "2784c7e6e254a697eb0ec1d125d336ed7db0d1e51aa019bb00809972cdf0adb3",
+    "C|B|A|E|A|D|D|C|E|B|C|A|C|B|D|D|D|A|E|D|B|B|C|E|"
+  ],
+  "ifsc:2024-2": [
+    "ce4ac098275293fea6558544aff564407240b4e0b32ee909a3af735094aba4e4",
+    "cce1ae972690397553a5de159caaa41a27ecac35b14dbc3f1c634b4483936076",
+    "B|E|C|C|B|C|D|D|B|E|A|A|D|D|E|C|A|E|C|C|D|A|E|D|E|A|B|E|"
+  ],
+  "ifsc:2025-1": [
+    "26c33198300780a832a19d4c68ac563c3576c3a0cd5bcc710ca27cd2aa441b5d",
+    "70df3dbd86a601d509e22381bc654f950740b174bcd0f47b58e869987e78cec3",
+    "D|E|A|D|A|E|B|A|D|C|B|C|C|E|ANULADA|A|E|D|E|C|A|C|E|B|C|B|E|C|"
+  ],
+  "ifsc:2025-2": [
+    "8838f3533374193d3ed72d217e5bed2785a7e147dbe59481d64a80fe25de70d2",
+    "1693fdd99bbcc062ceb43695c6dd5c047746156e5cfe10cf9f224b87d2c41d85",
+    "C|B|A|C|B|D|C|C|C|B|D|C|E|D|A|E|E|A|D|B|E|C|A|A|E|B|D|E|"
+  ],
+  "ifsc:2026-1": [
+    "0bdbaabffa7774f4d28dc58e19dd50f8813f1d044c02205bf55aae7c77aa8dc6",
+    "01ac684d6378c365550a0dc67a281168be0bb72be93829bd56f49f1497e79a94",
+    "C|A|A|E|D|E|C|D|D|E|A|E|C|B|A|E|C|D|B|C|A|B|C|E|C|B|D|B|"
+  ],
+  "ifsc:2026-2": [
+    "5c4341cf8cbfcd63ec7245bc1bfe3062698f48a075ccccaa10ad7504956acf9f",
+    "647e8d90ed65211cbcafc157bd2678def71250e32acff7076974f846e055d9ad",
+    "A|D|A|D|E|C|D|E|B|C|E|C|D|C|A|D|C|B|B|C|E|B|B|B|E|A|A|A|"
+  ],
+  "ifsp:2022-1-manha": [
+    "aade2e4dfce6eb565886bef5c683c427f689d98904661d29f9ae5b1ee485e7bc",
+    "4ada65158ad503d3ee724e88d649c114f51a2ce8f118e7c0038717ab6fd7c8d3",
+    "B|C|D|D|C|B|A|A|B|C|A|D|A|C|B|D|C|A|D|C|A|C|B|D|B|D|B|A|C|B|"
+  ],
+  "ifsp:2022-1-tarde": [
+    "cd428fe602b116417be71769926072b31a0bdc3d0cfe385dddc94b5e2d1f4df9",
+    "53446f5728bab948dbbc49a78a95867caa181c9ba1ac6558482cf2d6bde692f7",
+    "B|A|D|B|A|C|D|A|C|C|C|D|B|D|ANULADA|A|C|B|D|B|D|C|B|C|A|A|A|C|D|B|"
+  ],
+  "ifsp:2023-1-a": [
+    "b0106897c67254ebb8d0ef5572b08066efb47d7d4e83917d4a9917346dfc2ac9",
+    "11d424a7aa1e08ede420398f838a8152fb440f45479de2495470858680f12253",
+    "A|B|C|B|C|D|B|A|C|A|D|D|C|D|B|B|A|C|B|C|A|C|D|B|A|C|A|D|B|D|"
+  ],
+  "ifsp:2023-1-b": [
+    "e1cc3a793e83d52420ed3729e36a51e4435728a033dda5cd6ee44cd4605505ac",
+    "11a6a18cde0c12fffc86bc3828ffc2b810deb162c702e05610a0d228a081690e",
+    "B|A|D|C|D|D|A|C|C|B|D|B|A|C|C|ANULADA|A|B|D|B|A|D|A|ANULADA|D|C|C|A|B|B|"
+  ],
+  "ifsp:2024-1-a": [
+    "61b3b98a3e48abfccf93af9831e66ce9954593bb2ee6b065ca91dbb0a9ddb995",
+    "36a225665055537e0f7c3dd7561d3cc60037a826d9184538419f9c84eb0cbe19",
+    "A|A|C|D|B|C|A|B|D|C|D|B|B|C|A|C|B|D|B|ANULADA|A|C|D|A|ANULADA|D|D|A|B|A|"
+  ],
+  "ifsp:2024-1-b": [
+    "4cfb13ae163935249dadfdab779488a05d4f62c6237a66240d6b45d8286d79f3",
+    "b02d6875d33fb7798430c01775ec621a8484367b2406db5c6907a98bb0de97ec",
+    "C|B|A|A|D|C|D|A|A|D|B|B|A|C|B|A|B|C|A|B|D|D|B|D|A|C|D|A|C|C|"
+  ],
+  "ifsp:2025-1-a": [
+    "629f84ad0a31cebf4c47822f45f8d1d10f2bf9135284ae5f8ba8d744bc7e056c",
+    "0ee8cadc94fb0ce37c9ad7d048771b25cb79c9c8ed1c7b70b2ac2dbd8c2e7073",
+    "C|A|D|A|ANULADA|D|D|B|D|B|B|A|A|C|C|D|C|B|A|D|D|A|B|B|A|A|C|C|B|D|"
+  ],
+  "ifsp:2025-1-b": [
+    "7edb90de27ab52d6e46de9808fab955542083711aa4b328a9bdf595897829d60",
+    "0e0e133086b312969f05bd5f06566d9269db94ba8e6b8eed49a0347e15a91b3a",
+    "D|D|B|A|C|A|C|D|C|B|B|C|B|B|D|D|A|C|C|D|A|B|B|D|C|A|B|C|D|B|"
+  ],
+  "ifsp:2026-1-tipo1": [
+    "df148d605407005741d75a32dcc8fa12bade6feea27ecb2b7ef9ab431bbb0965",
+    "30ea755721c4819b541c99f705dff05956503771be1d64bf9b822a2dd0ef8391",
+    "C|C|E|E|B|E|B|D|A|B|A|A|C|D|D|C|D|E|A|B|E|A|B|D|C|C|ANULADA|D|C|C|"
+  ],
+  "ifsp:2026-1-tipo2": [
+    "adbe58b9599f8f5e859860dce274e56b0b95ca094c8eb084bc4e885f38cca57a",
+    "30ea755721c4819b541c99f705dff05956503771be1d64bf9b822a2dd0ef8391",
+    "C|D|E|A|B|E|A|B|D|C|C|ANULADA|D|C|C|C|C|E|E|B|E|B|D|A|B|A|A|C|D|D|"
+  ]
+}

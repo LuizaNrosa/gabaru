@@ -19,6 +19,7 @@ const revisoes = read('src/data/editorial/revisao-92.json');
 const massive=existsSync('src/data/editorial/promocoes-massivas.json')?read('src/data/editorial/promocoes-massivas.json').records:{};
 const massiveHashes=new Map();function massiveSource(file){if(!/^src\/data\/[a-z0-9-]+\.json$/.test(file))return null;if(!massiveHashes.has(file))massiveHashes.set(file,editorialSourceDigest(file));return massiveHashes.get(file);}
 const editorial=read('src/data/editorial/resolucoes.json');
+const paresLeitor=read('src/data/editorial/pares-leitor.json');
 const bloqueios=read('src/data/editorial/bloqueios-catalogo.json');
 const ingestion=new Map();if(existsSync('src/data/ingestao'))for(const file of readdirSync('src/data/ingestao').filter(f=>f.endsWith('.json')).sort()){const d=read('src/data/ingestao/'+file);for(const [id,q]of Object.entries(d.aceitas??{}))ingestion.set(id,q);}
 const verifiedEnem=new Map(read('src/data/enem-gabaritos-conferidos.json').map(e=>[e.id,e]));
@@ -75,6 +76,13 @@ function question(exam,id,num,statement,options,correct,extra={}) {
 for(const banca of ['etec','coluni','ifsc','ifsp']){
  const file=`${banca}-exams.json`,data=read(`src/data/${file}`);fontes.push({arquivo:file,registros:data.length});
  for(const e of data){const year=Number(e.id.slice(0,4));const exam=addExam(e.id,banca,year,e.title,e.questions.length,e.source,`/provas/${banca}/${e.id}`,e.format?.durationMinutes??bancas.get(banca).duracaoMinutos);
+ // A página do leitor tem o caderno integral mesmo quando a transcrição ainda está incompleta.
+ const pair=paresLeitor[exam.id];
+ if(pair && !bloqueios[exam.id] && e.questions.length && e.examUrl && e.answerUrl &&
+    pair[0]===e.examSha256 && pair[1]===e.answerSha256 &&
+    pair[2]===e.questions.map(q=>q.answer+'|').join('') &&
+    e.questions.every((q,i)=>q.number===i+1 && /^(?:[A-E]|ANULADA)$/.test(q.answer) &&
+      e.pages.some(page=>page.number===q.page))) exam.leitorVerificado=true;
  for(const q of e.questions){const area=e.format?.areas?.find(a=>q.number>=a.from&&q.number<=a.to);const names={'lingua-portuguesa':'portugues','matematica':'matematica','historia':'historia','geografia':'geografia','ciencias':'ciencias','quimica':'quimica','fisica':'fisica','biologia':'biologia'};const disciplina=names[slug(area?.name??'')]??'a-classificar';question(exam,`${banca}-${e.id}-q${String(q.number).padStart(3,'0')}`,q.number,q.statement,q.options,q.answer,{disciplina});}}
 }
 const bank=read('src/data/treino-banco.json'),bankMap=new Map(bank.map(q=>[q.id,q]));
@@ -110,6 +118,6 @@ writeFileSync('src/data/catalogo-v2.json',JSON.stringify(catalog));
 const levels=[N0,N1,N2],count=rows=>Object.fromEntries(levels.map(n=>[n,rows.filter(r=>r.nivelQualidade===n).length]));
 const audit={cadernos:count(catalog.cadernos),questoes:count(questions),motivosRetencaoCadernos:Object.fromEntries([...new Set(catalog.cadernos.flatMap(e=>e.motivos))].map(m=>[m,catalog.cadernos.filter(e=>e.motivos.includes(m)).length])),detalhesCadernos:catalog.cadernos.map(({id,nivelQualidade,motivos})=>({id,nivelQualidade,motivos})),detalhesQuestoes:questions.map(({id,nivelQualidade,motivos})=>({id,nivelQualidade,motivos}))};
 mkdirSync('docs/engenharia/total',{recursive:true});writeFileSync('docs/engenharia/total/auditoria-qualidade.json',JSON.stringify(audit,null,2)+'\n');
-writeFileSync('src/data/editorial/provas-indexaveis.json',JSON.stringify([...new Set(catalog.cadernos.filter(e=>e.nivelQualidade!==N0).map(e=>e.href))],null,2)+'\n');
+writeFileSync('src/data/editorial/provas-indexaveis.json',JSON.stringify([...new Set(catalog.cadernos.filter(e=>e.nivelQualidade!==N0||e.leitorVerificado).map(e=>e.href))],null,2)+'\n');
 console.log('Régua de qualidade',JSON.stringify({cadernos:audit.cadernos,questoes:audit.questoes}));
 console.log(JSON.stringify({bancas:catalog.bancas.length,bancasComAcervo:new Set(catalog.cadernos.map(e=>e.banca)).size,cadernos:catalog.cadernos.length,questoes:questions.length,...catalog.inventario},null,2));

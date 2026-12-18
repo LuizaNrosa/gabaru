@@ -30,5 +30,8 @@ test('ETEC só publica páginas de disciplinas com exercícios disponíveis', ()
   assert.deepEqual(paths(catalog.questoes), materias.map(([slug]) => '/etec/questoes/' + slug).sort());
   const q = catalog.questoes.find(x => x.banca === 'etec' && x.disciplina === 'matematica' && !x.anulada && x.tier === 'tier-1-gabarito-oficial');
   assert.ok(q);
+  assert.deepEqual(paths([q]), ['/etec/questoes/matematica']);
+  assert.deepEqual(paths([{ ...q, assunto: 'a-classificar' }]), []);
+  assert.deepEqual(paths([{ ...q, banca: 'ifsp' }]), []);
   assert.deepEqual(paths([{ ...q, anulada: true }, { ...q, id: revisar[0], slug: revisar[0] }]), []);
 });

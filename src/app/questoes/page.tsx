@@ -4,7 +4,7 @@ import {schemaGraph} from '@/lib/seo/schema-graph';
 import { CatalogSearch } from '@/components/catalog-search';
 import Link from 'next/link';
 import { catalogo, nomeTaxonomia, questoesIndexaveis } from '@/lib/catalogo';
-import { getSearchIndex,searchItems,searchLabels,searchOptions } from '@/lib/catalogo/search-items';
+import { searchItems,searchLabels,searchOptions } from '@/lib/catalogo/search-items';
 import { filtersFromParams,filterParams,filterItems,PAGE_SIZE } from '@/lib/catalogo/search';
 import { metaPagina } from '@/lib/seo';
 type Props={searchParams:Promise<Record<string,string|string[]|undefined>>};
@@ -18,7 +18,7 @@ export default async function Page({searchParams}:Props){const params=await sear
  const clean=filterParams(parsed);if(Object.values(params).some(Array.isArray)||query.toString()!==clean.toString())redirect('/questoes'+(clean.size?'?'+clean:''));
  // Paginação no servidor: o HTML leva só a página pedida (30 questões), não o banco inteiro.
  // Filtros que dependem do progresso do aluno (erradas, não resolvidas, caderno de erros) são aplicados no cliente.
- const results=filterItems(searchItems,parsed.busca.trim()?getSearchIndex():null,{...parsed,status:['erradas','nao-resolvidas'].includes(parsed.status)?'':parsed.status,erros:''});
+ const results=parsed.busca.trim()?[]:filterItems(searchItems,null,{...parsed,status:['erradas','nao-resolvidas'].includes(parsed.status)?'':parsed.status,erros:''});
  const pages=Math.max(1,Math.ceil(results.length/PAGE_SIZE)),page=Math.max(1,Math.min(pages,Number(parsed.pagina)||1));
  return <main tabIndex={-1} id="conteudo-principal" className="gb-container v2-page"><JsonLd dados={schemaGraph({path:"/questoes",title:"Banco de questões",breadcrumbs:[{name:"Início",path:"/"},{name:"Questões",path:"/questoes"}]})}/><p className="gb-eyebrow">Encontre · resolva · revise</p><h1 className="gb-page-title">Uma questão de cada vez.</h1><p className="v2-lead">Cruze banca, ano, disciplina e assunto para montar seu estudo. As questões com enunciado íntegro e gabarito conferido são identificadas. Itens em quarentena ficam fora da busca e dos sitemaps.</p><CatalogSearch bancas={catalogo.bancas.map(b=>b.slug)} initial={results.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE)} initialTotal={results.length} options={searchOptions} labels={searchLabels}/>
  {clean.size===0 && <nav aria-label="Questões por disciplina" className="mt-8">

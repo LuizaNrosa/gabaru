@@ -23,7 +23,7 @@ export default function Home() {
           <h1 id="gb-title">Vestibulinho à vista? <em>Treine com provas anteriores.</em></h1>
           <p className="gb-lead">Escolha sua escola, resolva uma prova e confira o gabarito. Depois, volte às questões que errou para decidir o que revisar.</p>
           <div className="gb-actions">
-            <Link className="gb-button" href="/provas">Escolher minha prova <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
+            <a className="gb-button" href="#gb-titulo-escolha">Escolher minha prova <ArrowRight className="inline size-4" aria-hidden="true" /></a>
             <Link className="gb-text-link" href="/nota-de-corte/etec">Consultar nota de corte da ETEC <ArrowRight className="inline size-4" aria-hidden="true" /></Link>
           </div>
           <p className="gb-footnote">Consulte provas e gabaritos grátis, sem cadastro.</p>
@@ -36,7 +36,7 @@ export default function Home() {
               <p className="gb-eyebrow">ESCOLHA SEU CAMINHO</p>
               <Simbolo />
             </div>
-            <h2 id="gb-titulo-escolha">Qual é a sua próxima prova?</h2>
+            <h2 id="gb-titulo-escolha" tabIndex={-1}>Qual é a sua próxima prova?</h2>
             <div className="gb-choice-list">
               {caminhos.map((item) => <Link key={item.href} href={item.href} className="gb-choice">
                 <span><strong>{item.titulo}</strong><small>{item.texto}</small></span>

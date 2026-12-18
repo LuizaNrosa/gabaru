@@ -1,0 +1,13 @@
+{
+ "materias": [
+  ["matematica","Matemática","Antes de calcular, identifique a grandeza pedida. Em porcentagem, marque qual valor representa os 100%."],
+  ["portugues","Português","Leia o comando e encontre no texto o trecho que sustenta sua escolha. Observe como uma palavra pode mudar o sentido da frase."],
+  ["biologia","Biologia","Identifique os seres vivos envolvidos e o processo descrito. Em cadeias alimentares, acompanhe o sentido das setas."],
+  ["fisica","Física","Anote as grandezas com suas unidades. Faça uma estimativa do resultado antes de comparar as alternativas."],
+  ["quimica","Química","Separe as propriedades das substâncias das mudanças observadas. Procure evidências de formação de novos materiais."],
+  ["historia","História","Localize a época, o autor e o público de cada fonte. Compare o ponto de vista apresentado com o contexto histórico."],
+  ["geografia","Geografia","Em mapas e gráficos, confira título, legenda, escala e período. Depois compare os lugares indicados no enunciado."],
+  ["interdisciplinar","Interdisciplinar","Separe as pistas do texto das informações de tabelas e imagens. Explique como uma complementa a outra antes de responder."]
+ ],
+ "revisar": ["etec-2009-2-q005","etec-2007-1-q043","etec-2007-1-q018"]
+}

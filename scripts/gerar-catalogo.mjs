@@ -5,7 +5,7 @@ import { mkdirSync,existsSync } from 'node:fs';
 import { questionQuality,examQuality,contentFingerprint,N0,N1,N2 } from './lib/qualidade.mjs';
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const museTags=read('src/data/editorial/muse-vestibulinhos.json');
+const museTags={...read('src/data/editorial/muse-vestibulinhos.json'),...read('src/data/editorial/etec-754.json')};
 const rescue=existsSync('src/data/editorial/resgate-v3.json')?read('src/data/editorial/resgate-v3.json').records:{};
 // Hash the LF form stored by Git while preserving all other source bytes.
 function editorialSourceDigest(file) {

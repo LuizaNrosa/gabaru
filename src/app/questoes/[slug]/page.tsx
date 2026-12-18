@@ -1,3 +1,4 @@
+import temasEtec from '@/data/etec-temas.json';
 import { verificationBySlug } from "@/lib/verificacao-etec";
 import { QualityBadge } from '@/components/quality-badge';
 import Link from 'next/link';
@@ -56,6 +57,7 @@ export default async function Page({params}:Props){const q=questaoPorSlug.get((a
   </details>
  )}
  <nav className="v2-actions my-6" aria-label="Navegar pela prova">
+ {q.banca==='etec' && temasEtec.materias.filter(([slug])=>slug===q.disciplina).map(([slug,nome])=><Link className="gb-text-link" key={slug} href={'/etec/questoes/'+slug}>Mais questões de {nome} da ETEC</Link>)}
  {previous&&<Link prefetch={false} className="gb-text-link" href={`/questoes/${previous.slug}`}>← Questão {previous.numero}</Link>}
  {next&&<Link prefetch={false} className="gb-text-link" href={`/questoes/${next.slug}`}>Questão {next.numero} →</Link>}
  {['etec','ifsp','ifsc','coluni'].includes(q.banca)&&<Link className="gb-text-link" href={`/${q.banca}/colecao`}>Caderno {q.banca.toUpperCase()} por disciplina</Link>}

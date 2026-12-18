@@ -92,7 +92,7 @@
     "playwright": "^1.65.0",
     "postcss": "^8.5.35",
     "schema-dts": "^2.1.0",
-    "sharp": "0.35.6",
+    "sharp": "0.35.5",
     "tailwindcss": "^4.0.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
@@ -112,7 +112,7 @@
     "linkinator": {
       "glob": "15.0.0"
     },
-    "sharp": "0.35.6"
+    "sharp": "0.35.5"
   },
   "author": {
     "name": "Luiza Nascimento Rosa",

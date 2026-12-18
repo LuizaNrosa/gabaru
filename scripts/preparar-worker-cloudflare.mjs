@@ -31,6 +31,10 @@ const catalog = JSON.parse(await readFile(new URL("../src/data/catalogo-v2.json"
 const editions = new Set(catalog.questoes.filter(q => q.nivelQualidade !== "nivel-0-quarentena").map(q => q.edicao));
 const paths = new Set(Object.values(families).flat().map(x => x.loc));
 for (const exam of catalog.cadernos) if (editions.has(exam.id)) paths.add(exam.href);
+// Os leitores antigos do ENEM usam arquivos locais indisponíveis no Worker.
+// Entregue o HTML e RSC pré-renderizados sem mudar a política de indexação.
+const enem = JSON.parse(await readFile(new URL("../src/data/enem-exams.json", import.meta.url), "utf8"));
+for (const { id } of enem) paths.add("/provas/enem/" + id);
 for (const loc of paths) {
   if (!/^\/(?:(?:etec|ifsp|ifsc|coluni|embraer)\/colecao|verificador|pre-vestibulinho|nota-de-corte\/etec|(?:questoes|assunto|disciplina|banca|provas)\/[A-Za-z0-9-]+(?:\/[a-z0-9-]+)?)$/.test(loc)) continue;
   const key = loc.slice(1);
